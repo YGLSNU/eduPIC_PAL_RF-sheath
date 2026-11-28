@@ -1,32 +1,32 @@
 {
   "status": "running",
   "phase": "warmup",
-  "completed_RF": 2242,
+  "completed_RF": 2262,
   "measured_RF": 0,
-  "checkpoint_path": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/warmup/RF002223-002242/picdata.bin",
+  "checkpoint_path": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/warmup/RF002243-002262/picdata.bin",
   "measurement_blocks": [],
   "started_at_Asia_Seoul": "2026-11-26T18:20:40.231677+09:00",
   "controller_pid": 58656,
-  "updated_at_Asia_Seoul": "2026-11-29T07:26:29.784740+09:00",
+  "updated_at_Asia_Seoul": "2026-11-29T08:06:40.822616+09:00",
   "stationarity": {
     "e": {
-      "block_mean_span": 0.025233043781686053,
-      "fitted_drift": 0.03775633452327555,
+      "block_mean_span": 0.023629459676753728,
+      "fitted_drift": 0.03547507255255837,
       "passed": false
     },
     "i": {
-      "block_mean_span": 0.024399899268871334,
-      "fitted_drift": 0.0365154116494985,
+      "block_mean_span": 0.02283170336188092,
+      "fitted_drift": 0.03429919463501842,
       "passed": false
     },
     "passed": false
   },
   "active_RF": [
-    2243,
-    2262
+    2263,
+    2282
   ],
-  "solver_pid": 238553,
-  "electrons": 312872,
-  "ions": 323835,
-  "last_seconds_per_RF": 121.43044623739988
+  "solver_pid": 240107,
+  "electrons": 313184,
+  "ions": 324085,
+  "last_seconds_per_RF": 120.54390070380032
 }
