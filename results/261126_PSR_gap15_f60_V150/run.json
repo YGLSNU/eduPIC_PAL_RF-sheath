@@ -3,7 +3,7 @@
   "id": "261126_PSR_gap15_f60_V150",
   "branch": "results/20mTorr-60MHz-topRF",
   "date": "2026-11-26",
-  "report_updated": "2026-11-29T12:47:36+09:00",
+  "report_updated": "2026-11-29T13:02:52+09:00",
   "title": "PSR·VI harmonics · gap15 mm · 60MHz · 150V",
   "changed_conditions": "PSR/VI · 15 mm · 60 MHz · 150 V peak",
   "status": "running",
@@ -29,11 +29,11 @@
     "initialization": "Fresh preionized spatially paired uniform electron/ion positions, Maxwellian electron3eV/ion350K; not a breakdown threshold test. Changed-condition transients excluded."
   },
   "summary": "실제 상태: running; 배경 안정화/측정 진행 중. PSR 발생 또는 가열 peak를 미리 확정하지 않습니다. 13.56MHz BRH 계산과 별도 코드·폴더·결과 브랜치입니다. 과도구간 2RF 진단(정상 통계 제외): 아래 스펙트럼·쉬스·전력은 초기화 후 별도 복사본에서 얻은 예비 진단입니다. 정상상태나 PSR 발생의 증거로 사용하지 않습니다.",
-  "measurement_note": "마지막 완결 RF 2382; 정상 측정 0RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.",
+  "measurement_note": "마지막 완결 RF 2402; 정상 측정 0RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.",
   "metrics": [
     [
       "저장 RF",
-      2382
+      2402
     ],
     [
       "측정 RF",
@@ -237,9 +237,9 @@
     {
       "label": "status.json",
       "path": "status.json",
-      "bytes": 836,
-      "sha256": "f82578bf775af8f90194df202b409e312ef8698d75599a39db63c69f7cc76d28",
-      "git_blob": "6df141d7915ebe811254c67e98416dc2f4e22c28"
+      "bytes": 837,
+      "sha256": "6efb25148de05855db4efa5a6c75167c0273c5e1b6d8361bf6bd00062c4ab835",
+      "git_blob": "d2175f4af6ea7c2ac5d06a26f4ea6b055c37204d"
     },
     {
       "label": "criteria.json",
@@ -314,16 +314,16 @@
     {
       "label": "입자 수 이력",
       "path": "data/history.csv",
-      "bytes": 43845,
-      "sha256": "6ab4bbce7c653570de28adcb404dd309f926337d39162c19f4762f00069caea6",
-      "git_blob": "1ec3156d192e6573a45befd5232a860f5f31830e"
+      "bytes": 44225,
+      "sha256": "fe6589186ca34b1d24558b838ea2751f250a58324eed768d5acecf650785be25",
+      "git_blob": "e324c84214d35210b2563433324e87d5d4895e6f"
     },
     {
       "label": "RF별 입자·흡수전력 이력",
       "path": "data/RF_particle_power_history.csv",
-      "bytes": 559729,
-      "sha256": "eb4b39b0cc2ec600b98581111155fe9bd0efa164a35917b153ccb78fc0688e8e",
-      "git_blob": "8787baaff00141f61123dbf7243771384d167dc8"
+      "bytes": 564427,
+      "sha256": "0967121af729b4c1bd3ffc66e5790b64b96ab000fd156b8760a57c0c5cc354cf",
+      "git_blob": "0aa60c36f0ff048e446c3c36e180780463afd286"
     },
     {
       "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 harmonic_spectra.csv",
@@ -487,11 +487,11 @@
       "git_blob": "aa01cca20b86e2fe2261d4f00db9fa67ac3e8ef8"
     },
     {
-      "label": "재시작 입자·난수·전류 상태 RF2382",
+      "label": "재시작 입자·난수·전류 상태 RF2402",
       "path": "261126_PSR_gap15_f60_V150_restart.zip",
-      "bytes": 22735993,
-      "sha256": "a52e75ff9b9ed3524a6724b7af014c6cc0de4fef345ab05e3cf793af43e9776b",
-      "git_blob": "341f96e2ae4622980516beda39558eb10759d74d"
+      "bytes": 22753787,
+      "sha256": "37ccd0daf0fb48d9336a299d3c98c6a6a23d010e3e0c316e3176fa0d14ed2a0b",
+      "git_blob": "93010867e07d1c2c715014d44504fe7cc3066713"
     },
     {
       "label": "사용 소스·분석·설정·검증·라이선스",
