@@ -3,7 +3,7 @@
   "id": "261126_PSR_gap15_f60_V150",
   "branch": "results/20mTorr-60MHz-topRF",
   "date": "2026-11-26",
-  "report_updated": "2026-11-30T13:49:24+09:00",
+  "report_updated": "2026-11-30T13:56:20+09:00",
   "title": "PSR·VI harmonics · gap15 mm · 60MHz · 150V",
   "changed_conditions": "PSR/VI · 15 mm · 60 MHz · 150 V peak",
   "status": "running",
@@ -30,6 +30,7 @@
   },
   "summary": "실제 상태: running; 배경 안정화/측정 진행 중. PSR 발생 또는 가열 peak를 미리 확정하지 않습니다. 13.56MHz BRH 계산과 별도 코드·폴더·결과 브랜치입니다.",
   "measurement_note": "마지막 완결 RF 3102; 정상 측정 80RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.",
+  "heating_note": "PSR RF heating은 검증된 순간 전자 전력밀도 j_e E의 위상 평균입니다. 양·음의 기여는 매 step에서 나눈 뒤 평균하며, 양수는 전기장에서 전자로 전달되는 전력입니다. legacy <j><E>와 구분하고 전자 순전력은 이산 field-kick work와 교차 검증합니다. 이 값 자체는 PSR에 의한 가열 증가분이나 온도 상승률을 뜻하지 않습니다.",
   "metrics": [
     [
       "저장 RF",
@@ -56,6 +57,7 @@
     {
       "id": "convergence",
       "data_status": "available",
+      "availability": "실제 저장 RF의 입자 수·체적 평균 밀도. 과도구간을 포함합니다.",
       "text": "실제 저장 RF의 입자 수·체적 평균 밀도. 과도구간을 포함합니다.",
       "images": [
         {
@@ -83,6 +85,7 @@
     {
       "id": "heating",
       "data_status": "available",
+      "availability": "마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.",
       "text": "마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.",
       "images": [
         {
@@ -154,6 +157,7 @@
     {
       "id": "VI_harmonics",
       "data_status": "available",
+      "availability": "단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.",
       "text": "단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.",
       "images": [
         {
@@ -174,6 +178,7 @@
     {
       "id": "sheath_nonlinearity",
       "data_status": "available",
+      "availability": "공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.",
       "text": "공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.",
       "images": [
         {
@@ -186,6 +191,7 @@
     {
       "id": "PSR_diagnostics",
       "data_status": "available",
+      "availability": "원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.",
       "text": "원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.",
       "images": [
         {
@@ -209,6 +215,7 @@
     {
       "id": "numerical_sensitivity",
       "data_status": "available",
+      "availability": "다중 고조파 진공 해석해와 동일한 과도 체크포인트의 dt·격자·입자 수·stride 검증. 오른쪽 차이는 기본파 전류로 정규화한 값이며 약한 고차 자체의 상대오차율이 아닙니다. 짧은 과도 시험의 전자 순전력은 149.41–158.19 W/m²로 달랐고 확률 충돌 변동을 포함합니다. 정상 수렴이나 PSR 발생을 증명하는 결과가 아닙니다.",
       "text": "다중 고조파 진공 해석해와 동일한 과도 체크포인트의 dt·격자·입자 수·stride 검증. 오른쪽 차이는 기본파 전류로 정규화한 값이며 약한 고차 자체의 상대오차율이 아닙니다. 짧은 과도 시험의 전자 순전력은 149.41–158.19 W/m²로 달랐고 확률 충돌 변동을 포함합니다. 정상 수렴이나 PSR 발생을 증명하는 결과가 아닙니다.",
       "images": [
         {
@@ -574,15 +581,15 @@
       "label": "재시작 입자·난수·전류 상태 RF3102",
       "path": "261126_PSR_gap15_f60_V150_restart.zip",
       "bytes": 23177011,
-      "sha256": "63dcbb2ee64c7aae4158ffbaf174903384493f675d19f9a9675b32c88d9292a5",
-      "git_blob": "67cf4941c1dfd48a69272a476220c3693611ac49"
+      "sha256": "36da419334b81c744a338aac9c7cc48d7e15b06f4a400220ef8bdedf7bc93f32",
+      "git_blob": "eca2462556b684f0071afbb222eac1f5fdaecf88"
     },
     {
       "label": "사용 소스·분석·설정·검증·라이선스",
       "path": "261126_PSR_gap15_f60_V150_source.zip",
-      "bytes": 129441,
-      "sha256": "197696a65834a094a94e088678a3d27b6c9833cb8b6c4f6d4feb6182d26aa010",
-      "git_blob": "7ec9cbea10e5493ef247c5eabc358e81b3988f06"
+      "bytes": 129657,
+      "sha256": "741b7f9df8759e170d3278bcdc2b68c7fa89f7bbb649ebc5665b11b26dfc7dcd",
+      "git_blob": "f7ee705cd130b51ced9e7411bf82e7b5ebfc2a10"
     }
   ],
   "related_links": [
