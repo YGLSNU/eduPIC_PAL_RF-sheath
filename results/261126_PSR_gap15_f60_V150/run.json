@@ -3,7 +3,7 @@
   "id": "261126_PSR_gap15_f60_V150",
   "branch": "results/20mTorr-60MHz-topRF",
   "date": "2026-11-26",
-  "report_updated": "2026-11-30T10:58:01+09:00",
+  "report_updated": "2026-11-30T10:59:17+09:00",
   "title": "PSR·VI harmonics · gap15 mm · 60MHz · 150V",
   "changed_conditions": "PSR/VI · 15 mm · 60 MHz · 150 V peak",
   "status": "running",
@@ -28,16 +28,16 @@
     "revision": "source SHA256 df8ae1989d58191a70524779fa61e90b28425d93e5078fb510b3f1b9b9c4fd0b; diagnostic header 9dd45770792f8e5149a77dbe2cd3820b63ca5cd7bc8f806e8fd31601a8e28844",
     "initialization": "Fresh preionized spatially paired uniform electron/ion positions, Maxwellian electron3eV/ion350K; not a breakdown threshold test. Changed-condition transients excluded."
   },
-  "summary": "실제 상태: running; 배경 안정화/측정 진행 중. PSR 발생 또는 가열 peak를 미리 확정하지 않습니다. 13.56MHz BRH 계산과 별도 코드·폴더·결과 브랜치입니다. 과도구간 2RF 진단(정상 통계 제외): 아래 스펙트럼·쉬스·전력은 초기화 후 별도 복사본에서 얻은 예비 진단입니다. 정상상태나 PSR 발생의 증거로 사용하지 않습니다.",
-  "measurement_note": "마지막 완결 RF 3022; 정상 측정 0RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.",
+  "summary": "실제 상태: running; 배경 안정화/측정 진행 중. PSR 발생 또는 가열 peak를 미리 확정하지 않습니다. 13.56MHz BRH 계산과 별도 코드·폴더·결과 브랜치입니다.",
+  "measurement_note": "마지막 완결 RF 3042; 정상 측정 20RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.",
   "metrics": [
     [
       "저장 RF",
-      3022
+      3042
     ],
     [
       "측정 RF",
-      0
+      20
     ],
     [
       "단자 전류 정의",
@@ -72,22 +72,22 @@
       "id": "density",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "과도구간 2RF 진단(정상 통계 제외): ",
+      "text": "",
       "images": [
         {
           "path": "figures/density.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): Last validated native block RF 23–24; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3023–3042; native energy distributions are this block only"
         }
       ]
     },
     {
       "id": "heating",
       "data_status": "available",
-      "text": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.",
+      "text": "마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.",
       "images": [
         {
           "path": "figures/PSR_power.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다."
+          "caption": "마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다."
         }
       ]
     },
@@ -95,11 +95,11 @@
       "id": "fields",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "과도구간 2RF 진단(정상 통계 제외): ",
+      "text": "",
       "images": [
         {
           "path": "figures/fields.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): Last validated native block RF 23–24; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3023–3042; native energy distributions are this block only"
         }
       ]
     },
@@ -107,11 +107,11 @@
       "id": "ionization",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "과도구간 2RF 진단(정상 통계 제외): ",
+      "text": "",
       "images": [
         {
           "path": "figures/ionization.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): Last validated native block RF 23–24; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3023–3042; native energy distributions are this block only"
         }
       ]
     },
@@ -119,11 +119,11 @@
       "id": "distributions",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "과도구간 2RF 진단(정상 통계 제외): ",
+      "text": "",
       "images": [
         {
           "path": "figures/distributions.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): Last validated native block RF 23–24; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다."
+          "caption": "Last validated native block RF 3023–3042; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다."
         }
       ]
     },
@@ -131,11 +131,11 @@
       "id": "walls",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "과도구간 2RF 진단(정상 통계 제외): ",
+      "text": "",
       "images": [
         {
           "path": "figures/walls.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): Last validated native block RF 23–24; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3023–3042; native energy distributions are this block only"
         }
       ]
     },
@@ -143,30 +143,30 @@
       "id": "power",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "과도구간 2RF 진단(정상 통계 제외): ",
+      "text": "",
       "images": [
         {
           "path": "figures/power.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): Last validated native block RF 23–24; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다."
+          "caption": "Last validated native block RF 3023–3042; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다."
         }
       ]
     },
     {
       "id": "VI_harmonics",
       "data_status": "available",
-      "text": "과도구간 2RF 진단(정상 통계 제외): 단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.",
+      "text": "단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.",
       "images": [
         {
           "path": "figures/VI_waveforms.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): 단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다."
+          "caption": "단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다."
         },
         {
           "path": "figures/harmonics.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): 단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다."
+          "caption": "단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다."
         },
         {
           "path": "figures/harmonic_block_statistics.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): 단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다."
+          "caption": "단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다."
         }
       ],
       "title": "VI 고조파"
@@ -174,11 +174,11 @@
     {
       "id": "sheath_nonlinearity",
       "data_status": "available",
-      "text": "과도구간 2RF 진단(정상 통계 제외): 공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.",
+      "text": "공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.",
       "images": [
         {
           "path": "figures/sheath_QV.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): 공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다."
+          "caption": "공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다."
         }
       ],
       "title": "쉬스 비선형성"
@@ -186,15 +186,15 @@
     {
       "id": "PSR_diagnostics",
       "data_status": "available",
-      "text": "과도구간 2RF 진단(정상 통계 제외): 원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.",
+      "text": "원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.",
       "images": [
         {
           "path": "figures/PSR_synchronized.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): 원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다."
+          "caption": "원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다."
         },
         {
           "path": "figures/PSR_power.png",
-          "caption": "과도구간 2RF 진단(정상 통계 제외): 원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다."
+          "caption": "원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다."
         }
       ],
       "title": "PSR·전자 전력흡수"
@@ -223,9 +223,9 @@
     {
       "label": "진단·위상·소스·조건 메타데이터",
       "path": "run_metadata.json",
-      "bytes": 3827,
-      "sha256": "815ec3a382d789af41eb511242cc124f4e03ce0e6a03b7513061c350234d579d",
-      "git_blob": "9d3cfed79b4f75ec6b2ce16c0ddf71189f7b4bde"
+      "bytes": 3806,
+      "sha256": "31213dd093aae8ae42c918cab61a62a9a7863023deca1cb22afb805bcb8b14c8",
+      "git_blob": "f59e95760ef56a3ed6c9120afcc2e7fc78ef294b"
     },
     {
       "label": "config.json",
@@ -237,9 +237,9 @@
     {
       "label": "status.json",
       "path": "status.json",
-      "bytes": 871,
-      "sha256": "a029edc72eaa017730995a417661250dff53180425c0db6c75d347fd235e6915",
-      "git_blob": "3c733cd932f1a64e327fd3f89b4e6563b2f0734c"
+      "bytes": 1260,
+      "sha256": "506c89079bbcac445a4140a874411277a2d472be7de1a191863de9102f36149a",
+      "git_blob": "2faaf7aabf5a2231b0a2a2c962615d17ddeaa493"
     },
     {
       "label": "criteria.json",
@@ -314,163 +314,163 @@
     {
       "label": "입자 수 이력",
       "path": "data/history.csv",
-      "bytes": 56005,
-      "sha256": "12d116a8566c9773b14471c060d9d0dff622ee122d43e1e484e2a1d28f28ad12",
-      "git_blob": "66ea9b04ee6f27b7c48216dc2fac3183b06ed2b0"
+      "bytes": 56385,
+      "sha256": "e4a17f621be5b48e04b0b9840b553b7d4161ba573a2cf0fdf4794691ad3a6afe",
+      "git_blob": "b880ae808989953725d1a65baf896e985e34647e"
     },
     {
       "label": "RF별 입자·흡수전력 이력",
       "path": "data/RF_particle_power_history.csv",
-      "bytes": 710123,
-      "sha256": "41eefa40c8f425f3c1a459c47fe77891864bbbb3e51387988d272c51ad96c3d1",
-      "git_blob": "58f871ecec0e4adcc5abd3e7e67175b84dd6c956"
+      "bytes": 714922,
+      "sha256": "3b2715cff76f96c34ab4bd22d31096c300e57851b02a64c0e6cb08a773dd7424",
+      "git_blob": "c7af72af35d7f8c5c9196cf1f614d46bcf3914e1"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 harmonic_spectra.csv",
+      "label": "마지막 검증 블록 harmonic_spectra.csv",
       "path": "data/harmonic_spectra.csv",
-      "bytes": 17278,
-      "sha256": "eccf98c64c0e9f12cca2d3ee7bfee60ad74b229ee7d5af6c572951223ad21a4b",
-      "git_blob": "ff0b6050c301155792645fe4f157f3cdc848e370"
+      "bytes": 17355,
+      "sha256": "f071e1e67704b5d0a26885e22572c5dd79f1b756060aed0f69d9852d258b4ced",
+      "git_blob": "298fcbc1a8a0378bef8f0f6fe5cf6af7b2dc34f1"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 harmonic_power.csv",
+      "label": "마지막 검증 블록 harmonic_power.csv",
       "path": "data/harmonic_power.csv",
-      "bytes": 8620,
-      "sha256": "30b52e22eefa7b4aaa1145feec079820b7a5f6f77441375fcec5cf58fb3b3d21",
-      "git_blob": "2f99795433f7eceb3d797c7c7efa80f932d5070c"
+      "bytes": 8637,
+      "sha256": "94bf4b8e52ceb3f5f65956368cb9a0b1ce5ed5cc3f9b317cc661f9ff0c178756",
+      "git_blob": "fd86622d1b6fbd42b3f4b3aaf268c228dec9e4aa"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 harmonic_power_spatial.csv.gz",
+      "label": "마지막 검증 블록 harmonic_power_spatial.csv.gz",
       "path": "data/harmonic_power_spatial.csv.gz",
-      "bytes": 710636,
-      "sha256": "094a0a24036941e2db39d041f745e36d50d4c161d683f6919220f85372901834",
-      "git_blob": "75474f863c0435dbd0a961f7aece81ca3cf4cb3f"
+      "bytes": 716079,
+      "sha256": "c1020daacae736dfa6e6b8b329c58f6d411cc9ef422e74e7228736d9cc7471c4",
+      "git_blob": "8ddaa52a556e43360931070897d5549b739de59a"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 harmonic_fields_spatial.csv.gz",
+      "label": "마지막 검증 블록 harmonic_fields_spatial.csv.gz",
       "path": "data/harmonic_fields_spatial.csv.gz",
-      "bytes": 1893523,
-      "sha256": "999d58974812903374f479f027344fa5ea5c9b6bea000ef121c22c583343fa28",
-      "git_blob": "4d31f801a488cf5a623c130674a7bd3c29fba050"
+      "bytes": 1901029,
+      "sha256": "9b577d21a9f1b4f68d6cb4b53cf52fd07591b5e8f3ab2f011eb87c0bf8410b53",
+      "git_blob": "1b7c2486f7ad0d204daaa257495a13a74a78b567"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 sheath_estimates.csv.gz",
+      "label": "마지막 검증 블록 sheath_estimates.csv.gz",
       "path": "data/sheath_estimates.csv.gz",
-      "bytes": 699946,
-      "sha256": "ff987c980b4d4e2e016675f469c4726bc8a40da691766c5fdf33b00106e8fd56",
-      "git_blob": "385222b3f3fae54ffc74fedf0270d4e115a6438c"
+      "bytes": 6888886,
+      "sha256": "e2cd32907a6aaca307fe82d95b82e24932c234095f48a99c22b173270fca4c2e",
+      "git_blob": "477d43cdb01bca3dfcb392a071dfeb3e4076b304"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 sheath_harmonics.csv",
+      "label": "마지막 검증 블록 sheath_harmonics.csv",
       "path": "data/sheath_harmonics.csv",
-      "bytes": 28022,
-      "sha256": "5234c3e2ef3fe951cdcc1baa4dedad13c5ca7632a8049ff478665142a10119f6",
-      "git_blob": "2c1e26f7108dd62ff32489f1ce9a50f32e53b6ee"
+      "bytes": 28134,
+      "sha256": "1f3384f55618ef2e4226a14fa14a71efe39b7767601c0ef103176c5b10b04f36",
+      "git_blob": "8da0167db4b9f6ff687f5f2cc0a9721cf56907d0"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 sheath_QV_fits.json",
+      "label": "마지막 검증 블록 sheath_QV_fits.json",
       "path": "data/sheath_QV_fits.json",
-      "bytes": 2283,
-      "sha256": "6a30c7f9a0770ad4463460fc834cf362244538ef7cee29f9f09cfcc29f4f1c09",
-      "git_blob": "ffbc425d15230c3355587ff1e1cb0571c0143709"
+      "bytes": 2279,
+      "sha256": "d6a1ccfc6928c934a79475b078b0acfb4ebca1a542dce9dab7b623d980efa22d",
+      "git_blob": "992478f374d7182344d56cc9f9fe334f8051369a"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 마지막 검증 블록 current_spectrum_Hz.csv.gz",
+      "label": "마지막 검증 블록 current_spectrum_Hz.csv.gz",
       "path": "data/current_spectrum_Hz.csv.gz",
-      "bytes": 48643,
-      "sha256": "ae0a7d55b0bd7a0e020dda5f14126f34102b281a7a17ecf732483c2aff232d19",
-      "git_blob": "a9e61733138520de0ee879bd911581c3b2bdd46c"
+      "bytes": 490662,
+      "sha256": "b4da0aec663b716860750f2219ba3d55eef1b0c9abd0ba01e6af6ff62ae54326",
+      "git_blob": "a45de596350fba9fe4241d7f928a222f7f0678c5"
     },
     {
       "label": "마지막 검증 블록 analysis.json",
       "path": "data/analysis.json",
-      "bytes": 1501,
-      "sha256": "0615534e39a3c76821c5959c3355147f33712926412b80803f299cd73f732c25",
-      "git_blob": "936500195948f29a6ce42dfaf793ab1042d10d42"
+      "bytes": 1516,
+      "sha256": "f08b4f6eb4abfb2d287c0c427453031cc6c45628379062aa7688171d80a13a1a",
+      "git_blob": "6a95aab928a255c6faeb6401c7c81f36c062600b"
     },
     {
       "label": "마지막 검증 블록 bulk_harmonics.csv",
       "path": "data/bulk_harmonics.csv",
-      "bytes": 8349,
-      "sha256": "5626ad38ef570e5dc6eef06d92f5be917a2f00cba6e92be6d51a061e9687778d",
-      "git_blob": "fff3fc5c2c4ada7a7c00249890a4efbe1e334be5"
+      "bytes": 8458,
+      "sha256": "3fbbc3301aaedbe5ff835bb044abef9d2ff2eff5e7b5585f01602e2b21ed20d3",
+      "git_blob": "494a3399271915953cb46486cc2c78f1f1a51683"
     },
     {
       "label": "마지막 검증 블록 power_regions.json",
       "path": "data/power_regions.json",
       "bytes": 286,
-      "sha256": "c724176c4be7eab4ab0daf2d459c320bac295bf4fbf732dcd78f3de20768bb67",
-      "git_blob": "a3508a02e27988b772748460a6f167016f96fd44"
+      "sha256": "bd688849c0cb1306874164918afa7bb5b00d350edd2b2a310c3460a902c0a1ce",
+      "git_blob": "e6f0ca63d398ffdbebb0e5c30076773d7cb3f61e"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 블록별 평균·변동 block_harmonic_spectra.csv",
+      "label": "블록별 평균·변동 block_harmonic_spectra.csv",
       "path": "data/block_harmonic_spectra.csv",
-      "bytes": 16713,
-      "sha256": "e59a697050e46db4263f0e09b6edfe979838e487f2a08d3c866733a226fb560d",
-      "git_blob": "d6b186af4944960919e1feffb2dfb38c2861b4c5"
+      "bytes": 16939,
+      "sha256": "33f02fa31f97e754865133bf0cee9a6b7aea8fc8538ee7cd40a2bb9ee0318b14",
+      "git_blob": "1ef37dc54e2f9fa658b735a173cc0e3716c89cc1"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 블록별 평균·변동 block_harmonic_power.csv",
+      "label": "블록별 평균·변동 block_harmonic_power.csv",
       "path": "data/block_harmonic_power.csv",
-      "bytes": 8285,
-      "sha256": "e888eb18aaf20faaeb0434e2e906ba90a187e0331cce401e51227f4f7f134e2b",
-      "git_blob": "1653d8154c947763cd8903a1d882551a3a7339c9"
+      "bytes": 8655,
+      "sha256": "4f1119bb41dc6a0b3e8a6139f9354787b618751564b46b37b2ff0aa55f16e1c4",
+      "git_blob": "0b0603f68895c7b7a64339dde2462ed5af846c0c"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 블록별 평균·변동 harmonic_power_block_statistics.csv",
+      "label": "블록별 평균·변동 harmonic_power_block_statistics.csv",
       "path": "data/harmonic_power_block_statistics.csv",
-      "bytes": 17493,
-      "sha256": "ecd56ce18e74af8292a8ae7e190db39a159f410c67013bb8d02dcd58e4069c6d",
-      "git_blob": "a6750d970d78b50b63aa08ead41110b3bf491116"
+      "bytes": 18007,
+      "sha256": "21c869ddc3926d0dd8d28bc549d1d8619561c068f501e8302eba7bef2b0eff5e",
+      "git_blob": "e4a2c2e826a697e9f9243d2746a3aa9da2b5e55d"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 블록별 평균·변동 harmonic_block_statistics.csv",
+      "label": "블록별 평균·변동 harmonic_block_statistics.csv",
       "path": "data/harmonic_block_statistics.csv",
-      "bytes": 14252,
-      "sha256": "a04439b6a267b08e193b2cc641f299314666b24a184caa65a135f73d612e8ffb",
-      "git_blob": "279bf02c7965c171cc7e10404c6d14bf76c71711"
+      "bytes": 14397,
+      "sha256": "8b1f60fb9f7721dd60f7d846b7e0604ae0cc6b073b4bee7ba48e79c7327b8a7e",
+      "git_blob": "0226d34877bb89ee0643b4ec2af205043683a8fd"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): 블록별 평균·변동 harmonic_statistics_method.json",
+      "label": "블록별 평균·변동 harmonic_statistics_method.json",
       "path": "data/harmonic_statistics_method.json",
-      "bytes": 845,
-      "sha256": "c4cc97e2b9268442a8a27bb4af451f417dfab25b5d4131a5514a0f9a4b05cd1b",
-      "git_blob": "0b25c9d1d69997944ac9110ba90c134ce424cdec"
+      "bytes": 846,
+      "sha256": "51dd059e8952b538bb0ef764e8acd019eb49d2390b395c05cad0ceee25f69bae",
+      "git_blob": "509b6ddf9e3555dd474b7bfd134732a5786d0d8f"
     },
     {
       "label": "PSR·순가열 판단 범위",
       "path": "data/PSR_summary.json",
-      "bytes": 506,
-      "sha256": "72cfecb7300852428f7d64b394f87044f92d37364f1dc1653b1788ab26267999",
-      "git_blob": "e3aae139bce9a54712f07f17e9c64bd9a8201300"
+      "bytes": 485,
+      "sha256": "662880bcb4fdd1f803b41deebd377bfca225e84c3444e0811bb4fc03188003f6",
+      "git_blob": "6a01e1a517f2aa4b2cb40345c876d03680256d72"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): RF block transient_probe 원자료·phase필드·전력(분할 ZIP 모두 받기)",
-      "path": "blocks/transient_probe/261126_PSR_gap15_f60_V150_transient_probe_p01.zip",
-      "bytes": 3602887,
-      "sha256": "956d536357fa06904666bbabf5a95087e81ecd15adbaff4c088272f881321414",
-      "git_blob": "1ace08e4fa211112e21d7b269c9a1e7c57a983f3"
+      "label": "RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003023-003042/261126_PSR_gap15_f60_V150_RF003023-003042_p01.zip",
+      "bytes": 13237589,
+      "sha256": "d95fff52f6a61ca0bccb39b61a80dc48f9a37c3bad4d2279223fa6e312f9be69",
+      "git_blob": "b32e5c710675487f113bdd319fb1e7a2fb9d2d52"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): RF block transient_probe 원자료·phase필드·전력(분할 ZIP 모두 받기)",
-      "path": "blocks/transient_probe/261126_PSR_gap15_f60_V150_transient_probe_p02.zip",
-      "bytes": 50334814,
-      "sha256": "6815eeb840988148f21ec20c527f4a248cc0dd7b3507ecaa0df35c18d1f0857f",
-      "git_blob": "5a73d6fff339a10f532840c118248fce715a2022"
+      "label": "RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003023-003042/261126_PSR_gap15_f60_V150_RF003023-003042_p02.zip",
+      "bytes": 50334942,
+      "sha256": "864330d769595239aae47f1e09964a18ae2582b581e0cd6abf496fd918a8648f",
+      "git_blob": "b717720044535fb0bcf2c073411a5e3f3ab3085e"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): RF block transient_probe 원자료·phase필드·전력(분할 ZIP 모두 받기)",
-      "path": "blocks/transient_probe/261126_PSR_gap15_f60_V150_transient_probe_p03.zip",
-      "bytes": 50334814,
-      "sha256": "41f20193d6a36df757f79514afff882f62fb866a3e6567273371dc21237d7d09",
-      "git_blob": "0165fe0e35aae59091be061a93856dea55122352"
+      "label": "RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003023-003042/261126_PSR_gap15_f60_V150_RF003023-003042_p03.zip",
+      "bytes": 50334942,
+      "sha256": "6f3d66aa5eb3563dcc64d3d42f3f1960f33151ab9ebfd6ac44508c7a97095b92",
+      "git_blob": "4c2fde5e8a75c1c03bc6a21f472f7b94c07c7764"
     },
     {
-      "label": "과도구간 2RF 진단(정상 통계 제외): RF block transient_probe 원자료·phase필드·전력(분할 ZIP 모두 받기)",
-      "path": "blocks/transient_probe/261126_PSR_gap15_f60_V150_transient_probe_p04.zip",
-      "bytes": 5797821,
-      "sha256": "1022e5a0e8dfe54f5e847b90113c4799d08d86cb34f8bc99d5e1c3990e36664c",
-      "git_blob": "875fa82ea6543be070ea412cb694f52ae5105def"
+      "label": "RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003023-003042/261126_PSR_gap15_f60_V150_RF003023-003042_p04.zip",
+      "bytes": 21075017,
+      "sha256": "0ae5e24564bd7b56e14dad0e08cd806e04c658225124b159cad1e6d5e06b09d9",
+      "git_blob": "7ec13f7f60e970cd4f065d7dadca498ffdacad79"
     },
     {
       "label": "실험 비교 CSV(현재 빈 상태)",
@@ -487,11 +487,11 @@
       "git_blob": "aa01cca20b86e2fe2261d4f00db9fa67ac3e8ef8"
     },
     {
-      "label": "재시작 입자·난수·전류 상태 RF3022",
+      "label": "재시작 입자·난수·전류 상태 RF3042",
       "path": "261126_PSR_gap15_f60_V150_restart.zip",
-      "bytes": 23136546,
-      "sha256": "d496a186bc586316abe40074fe7b93ac3fc996c14e85f1a3fc9507df9268639f",
-      "git_blob": "4cbe074f953467ad7babbbbfbebea65587b63196"
+      "bytes": 23146445,
+      "sha256": "f5956059dd32b156211da51dd8755c65fc4360cfa9722fad2fb5679aac968b3e",
+      "git_blob": "2f4d8906014cb6048de2a74c8e7a1ab79b96e895"
     },
     {
       "label": "사용 소스·분석·설정·검증·라이선스",
