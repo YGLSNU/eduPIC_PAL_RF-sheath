@@ -20,7 +20,7 @@ from block_statistics import summarize,moments
 from export import core_plots
 
 def now():return datetime.now(ZoneInfo('Asia/Seoul')).isoformat(timespec='seconds')
-def image(section,paths,text):return {'id':section,'data_status':'available','text':text,'images':[{'path':p,'caption':text} for p in paths]}
+def image(section,paths,text):return {'id':section,'data_status':'available','availability':text,'text':text,'images':[{'path':p,'caption':text} for p in paths]}
 def report(root,out):
  root=Path(root);out=Path(out);out.mkdir(parents=True,exist_ok=True);(out/'figures').mkdir(exist_ok=True);(out/'data').mkdir(exist_ok=True)
  cfg=json.loads((root/'config.json').read_text());s=json.loads((root/'status.json').read_text());downloads=[]
@@ -160,6 +160,7 @@ def report(root,out):
   'source':{'description':'독립 C/eduPIC_psr_vi.cc · 원래 Ar PIC/MCC + 보존 전류/전력/적분 쉬스/고조파 진단; 이온 매step 갱신','revision':'source SHA256 '+cfg['source_SHA256']+'; diagnostic header '+cfg['header_SHA256'],'initialization':cfg['initialization']},
   'summary':f'실제 상태: {s["status"]}; {s.get("reason") or s.get("error") or "배경 안정화/측정 진행 중"}. PSR 발생 또는 가열 peak를 미리 확정하지 않습니다. 13.56MHz BRH 계산과 별도 코드·폴더·결과 브랜치입니다.',
   'measurement_note':f'마지막 완결 RF {s["completed_RF"]}; 정상 측정 {s["measured_RF"]}RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.',
+  'heating_note':'PSR RF heating은 검증된 순간 전자 전력밀도 j_e E의 위상 평균입니다. 양·음의 기여는 매 step에서 나눈 뒤 평균하며, 양수는 전기장에서 전자로 전달되는 전력입니다. legacy <j><E>와 구분하고 전자 순전력은 이산 field-kick work와 교차 검증합니다. 이 값 자체는 PSR에 의한 가열 증가분이나 온도 상승률을 뜻하지 않습니다.',
   'metrics':[['저장 RF',s['completed_RF']],['측정 RF',s['measured_RF']],['단자 전류 정의','RF→plasma (-x); continuum/path charge deposition + displacement; surface-charge/Ramo cross-check'],['PSR 판정','미확정; peak·LC 추정·선택대역 전력은 단독 증거가 아님'],['실험 비교','데이터 미제공; 전류밀도/정규화만 제공']],
   'sections':list(sections.values())+analysis,'downloads':downloads,'related_links':[{'label':'분석·부호·한계·실행 방법','url':'METHOD.md'},{'label':'독립 실행 코드','url':'https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/simulation/psr-vi/scripts/psr_vi'}]}
  if transient:
@@ -169,6 +170,7 @@ def report(root,out):
    if section['id'] in ['convergence','numerical_sensitivity']:continue
    if section.get('images'):
     section['text']=warning+section.get('text','')
+    if section.get('availability'):section['availability']=warning+section['availability']
     for im in section['images']:im['caption']=warning+im.get('caption','')
   for d in meta['downloads']:
    if d['path'].startswith(('data/harmonic','data/sheath','data/block','blocks/','data/current')):d['label']=warning+d['label']
