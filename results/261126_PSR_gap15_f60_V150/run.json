@@ -3,7 +3,7 @@
   "id": "261126_PSR_gap15_f60_V150",
   "branch": "results/20mTorr-60MHz-topRF",
   "date": "2026-11-26",
-  "report_updated": "2026-11-30T22:47:03+09:00",
+  "report_updated": "2026-11-30T23:03:02+09:00",
   "title": "PSR·VI harmonics · gap15 mm · 60MHz · 150V",
   "changed_conditions": "PSR/VI · 15 mm · 60 MHz · 150 V peak",
   "status": "running",
@@ -29,16 +29,16 @@
     "initialization": "Fresh preionized spatially paired uniform electron/ion positions, Maxwellian electron3eV/ion350K; not a breakdown threshold test. Changed-condition transients excluded."
   },
   "summary": "실제 상태: running; 배경 안정화/측정 진행 중. PSR 발생 또는 가열 peak를 미리 확정하지 않습니다. 13.56MHz BRH 계산과 별도 코드·폴더·결과 브랜치입니다.",
-  "measurement_note": "마지막 완결 RF 3302; 정상 측정 280RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.",
+  "measurement_note": "마지막 완결 RF 3322; 정상 측정 300RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록.",
   "heating_note": "PSR RF heating은 검증된 순간 전자 전력밀도 j_e E의 위상 평균입니다. 양·음의 기여는 매 step에서 나눈 뒤 평균하며, 양수는 전기장에서 전자로 전달되는 전력입니다. legacy <j><E>와 구분하고 전자 순전력은 이산 field-kick work와 교차 검증합니다. 이 값 자체는 PSR에 의한 가열 증가분이나 온도 상승률을 뜻하지 않습니다.",
   "metrics": [
     [
       "저장 RF",
-      3302
+      3322
     ],
     [
       "측정 RF",
-      280
+      300
     ],
     [
       "단자 전류 정의",
@@ -78,7 +78,7 @@
       "images": [
         {
           "path": "figures/density.png",
-          "caption": "Last validated native block RF 3283–3302; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3303–3322; native energy distributions are this block only"
         }
       ]
     },
@@ -102,7 +102,7 @@
       "images": [
         {
           "path": "figures/fields.png",
-          "caption": "Last validated native block RF 3283–3302; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3303–3322; native energy distributions are this block only"
         }
       ]
     },
@@ -114,7 +114,7 @@
       "images": [
         {
           "path": "figures/ionization.png",
-          "caption": "Last validated native block RF 3283–3302; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3303–3322; native energy distributions are this block only"
         }
       ]
     },
@@ -126,7 +126,7 @@
       "images": [
         {
           "path": "figures/distributions.png",
-          "caption": "Last validated native block RF 3283–3302; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다."
+          "caption": "Last validated native block RF 3303–3322; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다."
         }
       ]
     },
@@ -138,7 +138,7 @@
       "images": [
         {
           "path": "figures/walls.png",
-          "caption": "Last validated native block RF 3283–3302; native energy distributions are this block only"
+          "caption": "Last validated native block RF 3303–3322; native energy distributions are this block only"
         }
       ]
     },
@@ -150,7 +150,7 @@
       "images": [
         {
           "path": "figures/power.png",
-          "caption": "Last validated native block RF 3283–3302; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다."
+          "caption": "Last validated native block RF 3303–3322; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다."
         }
       ]
     },
@@ -244,9 +244,9 @@
     {
       "label": "status.json",
       "path": "status.json",
-      "bytes": 7088,
-      "sha256": "39fb02ca2c86d3fe1526f55164808b26a45602c0e3a01212c6e2012cc0fd0cc5",
-      "git_blob": "a6a63db91ec59e09704f1a659e9496d29de3d16c"
+      "bytes": 7174,
+      "sha256": "31ac4eb1c7e8059ee7a527f842415c6755139e6a8ad219c0ffabbe9110240029",
+      "git_blob": "a9fcc8909d383196503db547dc572b93b1554528"
     },
     {
       "label": "criteria.json",
@@ -321,135 +321,135 @@
     {
       "label": "입자 수 이력",
       "path": "data/history.csv",
-      "bytes": 61325,
-      "sha256": "edf0419bfc257f819c0a8d185fa8d52909ada7c84d3b506a10ba384f15d4e027",
-      "git_blob": "f773ffc43d3c6f663d968131e4d0d32014c378e0"
+      "bytes": 61705,
+      "sha256": "ab4b879aaefe68ccbd5e0729f9efeed535fcdac572e9ed22267ba503e17337ba",
+      "git_blob": "9d094504ee0593cfd42fad505f17f3e2ed206100"
     },
     {
       "label": "RF별 입자·흡수전력 이력",
       "path": "data/RF_particle_power_history.csv",
-      "bytes": 777321,
-      "sha256": "ee90d299ecb2fd70ac1186260efc4abbae6b103e26f34192eacb96974e09ab5a",
-      "git_blob": "fdb30089a951c12e31ffbf8c9372c9ab6b528b79"
+      "bytes": 782104,
+      "sha256": "459cfd76d73d31d770020c694020a8c6e84df0f876adc24d933933ecb290eb77",
+      "git_blob": "dc091a465f9c81b6e550fc5eda741dbb54870124"
     },
     {
       "label": "마지막 검증 블록 harmonic_spectra.csv",
       "path": "data/harmonic_spectra.csv",
-      "bytes": 17350,
-      "sha256": "6772eb92b4a0c8c65315d67378f678b095ae2eadbe3d1f20e6fc21e0639c5512",
-      "git_blob": "d3779ea737026bd015b87ddb727390e23fc8d944"
+      "bytes": 17403,
+      "sha256": "c8a9245cd1f93f3700585f8fa50c83e9281aa8f37b6223be6f206f5d996777f9",
+      "git_blob": "ceb6b80b7bb3c5c4370f44078e1f9054f7a62426"
     },
     {
       "label": "마지막 검증 블록 harmonic_power.csv",
       "path": "data/harmonic_power.csv",
-      "bytes": 8676,
-      "sha256": "8e93b319bc334ac3b435f419021f043b2e0c8b20b65bf88d0317b54a052be952",
-      "git_blob": "d3b96ddd4d4ec8bd80628f70c1055afa34e073ed"
+      "bytes": 8639,
+      "sha256": "529b9b39390f2d46a1a413e5ed425d84c2a3525555d2f8ab19396c0fc3e310e4",
+      "git_blob": "5654560b0134dac2ee871b907ca8ead3a24fb60f"
     },
     {
       "label": "마지막 검증 블록 harmonic_power_spatial.csv.gz",
       "path": "data/harmonic_power_spatial.csv.gz",
-      "bytes": 715371,
-      "sha256": "65fa8b2aa85a8b1de620106be0b017b914b4059b6ad6d215e2d1add38f01da7e",
-      "git_blob": "ac4bcd126a08dbd91ecb7d5fddbcd89fab80dfd7"
+      "bytes": 715834,
+      "sha256": "7a643a67b6e5e710947a034c015fc5782bdeb581731a697fa8fa9de31e2980b5",
+      "git_blob": "7c26b341508f98ff2e8783a2181c2d153b6e5b29"
     },
     {
       "label": "마지막 검증 블록 harmonic_fields_spatial.csv.gz",
       "path": "data/harmonic_fields_spatial.csv.gz",
-      "bytes": 1900334,
-      "sha256": "366314e6b48f7dc3ac1c27d4e79443b73133b7390480caeeab5f53ba6ecc78ba",
-      "git_blob": "590f6dfb9528ea6adfe6d0ad5f0d5d2d4e19d877"
+      "bytes": 1900922,
+      "sha256": "f32fb405df7ecbd084541e2cab361c18333e41abc0e1a3fc047114066c4bcd9d",
+      "git_blob": "9111ec4e4d985f82719f96c59bbf0edd74b4858a"
     },
     {
       "label": "마지막 검증 블록 sheath_estimates.csv.gz",
       "path": "data/sheath_estimates.csv.gz",
-      "bytes": 6891855,
-      "sha256": "5356cc78645a5fc5007ccfd33aecde9443fad323be0bf9cc1b880b9aecdeee30",
-      "git_blob": "058f9dc344d0be0e68e158547f1803ea5908aed6"
+      "bytes": 6886367,
+      "sha256": "3fe2f7d90b28b8bf45e728ec6d50937b15f2268f3acf9c83fbd144c7bd807c49",
+      "git_blob": "d4cb033fc0adb035c5775699949855391e055fb1"
     },
     {
       "label": "마지막 검증 블록 sheath_harmonics.csv",
       "path": "data/sheath_harmonics.csv",
-      "bytes": 28105,
-      "sha256": "7f2f521893ce0eb55ce128bb08dcd41965c11e8005a490a73185f29756e70789",
-      "git_blob": "22bbf3f0f6a0bc0bd27f347b7b1890fe894c51d0"
+      "bytes": 28107,
+      "sha256": "60c8f9b8ecac9f7e6986d3aa39f3c3113a7d8e878efc4b77e70db56f738d141a",
+      "git_blob": "4cea52d60104ff5f533f80b2322adcd5a178f0ce"
     },
     {
       "label": "마지막 검증 블록 sheath_QV_fits.json",
       "path": "data/sheath_QV_fits.json",
-      "bytes": 2281,
-      "sha256": "d4dad0ebd45ba2911f08adc723863cfe8afc88dbcdcdd2cde8282838cbe97e67",
-      "git_blob": "58811e5d29e0a9d9c71e4e836d2fd3f95b10910e"
+      "bytes": 2294,
+      "sha256": "0f3bed74f364b5e7fe9473a8556bedfb7d8ec73c0afdc1172f964bbe8d2ff5b6",
+      "git_blob": "9bbd124cfc3f552cab53e0a75c142de63c87fb07"
     },
     {
       "label": "마지막 검증 블록 current_spectrum_Hz.csv.gz",
       "path": "data/current_spectrum_Hz.csv.gz",
-      "bytes": 490421,
-      "sha256": "c71af90aee37fd10f81a6988d4067a3d2f8823fdd451e13be3813fc20a18a2f1",
-      "git_blob": "411d8fdae71746d89f6b624e61794af80650fef2"
+      "bytes": 489991,
+      "sha256": "e7fc0e54b3e932670b2736a848157e8619df774baf14491d3c2ee6e3710a0ed7",
+      "git_blob": "b142ff07365bdbc7df916b62e458baf5f80bfef9"
     },
     {
       "label": "마지막 검증 블록 analysis.json",
       "path": "data/analysis.json",
-      "bytes": 1516,
-      "sha256": "a28b67b9c4e91a257443943ef6cd7ed288a4bcf3096e929b952e024bb9b33e8d",
-      "git_blob": "8f49253c56fa96572c410a457eae35ffc22888d1"
+      "bytes": 1515,
+      "sha256": "cf149d205977176f0d2db8bc45c8be62d2d8c89844c04d2addb86a5c30b1be92",
+      "git_blob": "a54be0406ea013e4eec50a7dd1c8bd16774ccc14"
     },
     {
       "label": "마지막 검증 블록 bulk_harmonics.csv",
       "path": "data/bulk_harmonics.csv",
-      "bytes": 8389,
-      "sha256": "bf7374faf080f9f27b667b2b7fd3b326360a3ffb012751e969929498c4ea3e43",
-      "git_blob": "7dd2c2191bc26f8c45b05ad27a57d18c4b1402c4"
+      "bytes": 8524,
+      "sha256": "3a47b4b8d42d404e6fc46c4a5d828f631664f1ad1018e733d4dbca8e82a2087b",
+      "git_blob": "fde8924014d7d49b5c7a02a6964110d572f70477"
     },
     {
       "label": "마지막 검증 블록 power_regions.json",
       "path": "data/power_regions.json",
-      "bytes": 287,
-      "sha256": "a2b3de4951bd57054992e40d72434e77c81394f222017edca7cfa37a050baa67",
-      "git_blob": "d1238be6ab264a94a1261fb2d4da6f1bdb5cb9fd"
+      "bytes": 286,
+      "sha256": "6d6fc77c1dc13c6ae3179b171ebdc5350a20570b569910b6577973db9a5a9d3d",
+      "git_blob": "4fa1ef86ed3c6f2116e9fc433aa7b9e5af6f506f"
     },
     {
       "label": "블록별 평균·변동 block_harmonic_spectra.csv",
       "path": "data/block_harmonic_spectra.csv",
-      "bytes": 231086,
-      "sha256": "5a7217c64d66d3f2b944b7179ce096e59f98b535d0060c486a2f6dc07eadbe74",
-      "git_blob": "1bacd1ee55f10e497616fe1e76ccfb0208746774"
+      "bytes": 247621,
+      "sha256": "fe40fbfc5025852368cd0fdb29996d30ee3e4f6752cbb5a781701f458f362988",
+      "git_blob": "572b0b962837babdbc24083c94c074266742adcd"
     },
     {
       "label": "블록별 평균·변동 block_harmonic_power.csv",
       "path": "data/block_harmonic_power.csv",
-      "bytes": 119616,
-      "sha256": "9efb127c754493b36dd6f31aec873ce4ca32260e1ff99d8cb24651890d045d2c",
-      "git_blob": "83349d71f79b8f9b4d8f8ca4d77aff1510ab3c5d"
+      "bytes": 128117,
+      "sha256": "faef6454e1f6cfa443866d144199a71a5e690f6e82b5be8cf906c2940f984ebf",
+      "git_blob": "2a45e69692af96f0e630a30673f3e1fcc6985b31"
     },
     {
       "label": "블록별 평균·변동 harmonic_power_block_statistics.csv",
       "path": "data/harmonic_power_block_statistics.csv",
-      "bytes": 33157,
-      "sha256": "0f690a2c2406efd9c1cc2c0fde15d5f70c605d873f570e5dbf4cb9fe49ae862d",
-      "git_blob": "8615165e2e97a4df903793fa2571c780f4e305c5"
+      "bytes": 33176,
+      "sha256": "b53c2f68e923e94517850cd193468a8b6ae7c92bd7e7b4a90df4c4fa9ff975f6",
+      "git_blob": "1543e41e0b2c56bb56e9765a51ef2292357b6428"
     },
     {
       "label": "블록별 평균·변동 harmonic_block_statistics.csv",
       "path": "data/harmonic_block_statistics.csv",
-      "bytes": 16845,
-      "sha256": "670e3f4c450544375fd51f66a91080f5ecca20dd2a8dd3109f0e104f1b1d5273",
-      "git_blob": "ff506ead22b9b05389fd5fa7cbe51734589a1f5d"
+      "bytes": 16958,
+      "sha256": "20b10f7fbb6a30951ca72c54168b4cc0c370339591d3b5deeffda55b02361138",
+      "git_blob": "4296c2ea8c98cfe181307c0e5837831f7ec79332"
     },
     {
       "label": "블록별 평균·변동 harmonic_statistics_method.json",
       "path": "data/harmonic_statistics_method.json",
-      "bytes": 950,
-      "sha256": "98556bcdd0e6322607c1ef6c1f91817a3ee2bc943b76c144fd1983949aea5b9e",
-      "git_blob": "b375a403cb4dfae608fc8513297543927178f920"
+      "bytes": 958,
+      "sha256": "5f16a803c5b1266c066043b14eea1256c5c9942653963858670ee42655786467",
+      "git_blob": "c50ff006a7d8b72dfb30f861a2ae4565e1f98e28"
     },
     {
       "label": "PSR·순가열 판단 범위",
       "path": "data/PSR_summary.json",
-      "bytes": 489,
-      "sha256": "4508e9e1e98230160a6461f29dbbfd076a5fabcccd9237cc6cbc39a045440f55",
-      "git_blob": "1d326ff31a3fee03b6f6bfbb4076c458a6c56523"
+      "bytes": 488,
+      "sha256": "5006308cacb69969c69e0eb02432870bcaaee154ef2ebee9a12d06bce51c3ebd",
+      "git_blob": "563c2140c5d9f3ea5ee67449a2ea3ff567962553"
     },
     {
       "label": "RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기)",
@@ -844,6 +844,34 @@
       "git_blob": "a2ed0f40d393e54c00d9490854d3901c862de21b"
     },
     {
+      "label": "RF block RF003303-003322 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003303-003322/261126_PSR_gap15_f60_V150_RF003303-003322_p01.zip",
+      "bytes": 13236358,
+      "sha256": "1f3bcefb667468391fb7d0f8b64ae5a7b71134c0b963e4d37e794a58612e19f0",
+      "git_blob": "ab0ec4e8509d4bd4a001ff2e9f370321656cfc6c"
+    },
+    {
+      "label": "RF block RF003303-003322 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003303-003322/261126_PSR_gap15_f60_V150_RF003303-003322_p02.zip",
+      "bytes": 50334951,
+      "sha256": "e3cc0ae3bee92cbe83d448d80b0d50cf8bb36d4c81188bd219f304becb20ca40",
+      "git_blob": "a7a34c86cc82e227c929165813b870d3ec851200"
+    },
+    {
+      "label": "RF block RF003303-003322 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003303-003322/261126_PSR_gap15_f60_V150_RF003303-003322_p03.zip",
+      "bytes": 50334951,
+      "sha256": "bad0f353ced7b5580d0b320253fe5bd8d1cb472830290d53b1b65cfac1a02705",
+      "git_blob": "f53a837d222574ff7f9e27ec04e86beb432c0195"
+    },
+    {
+      "label": "RF block RF003303-003322 원자료·phase필드·전력(분할 ZIP 모두 받기)",
+      "path": "blocks/RF003303-003322/261126_PSR_gap15_f60_V150_RF003303-003322_p04.zip",
+      "bytes": 21096718,
+      "sha256": "24bacaa85ce8b31a6db0e45cce72fe4fb664717794aa2576870787af3517ea47",
+      "git_blob": "e4577dffde00cf0b28cb16d53c29c4278470dd68"
+    },
+    {
       "label": "실험 비교 CSV(현재 빈 상태)",
       "path": "data/comparison.csv",
       "bytes": 126,
@@ -858,11 +886,11 @@
       "git_blob": "aa01cca20b86e2fe2261d4f00db9fa67ac3e8ef8"
     },
     {
-      "label": "재시작 입자·난수·전류 상태 RF3302",
+      "label": "재시작 입자·난수·전류 상태 RF3322",
       "path": "261126_PSR_gap15_f60_V150_restart.zip",
-      "bytes": 23324802,
-      "sha256": "6b9cbf06a7f28cf507be95b8144ee890af35800e31a24b080d121e13ae974f82",
-      "git_blob": "f2ecde958b71e8e033d0e7f2cbcf5661a5e9fc62"
+      "bytes": 23359271,
+      "sha256": "ac57bc836074a3cb8f30fb414b7d242ea5a38bb48c41f7fa63a80aeab30e98a3",
+      "git_blob": "e9a9a0b3bd0585aa75ba4a3c274962dba32d6316"
     },
     {
       "label": "사용 소스·분석·설정·검증·라이선스",
