@@ -1,19 +1,20 @@
 {
   "status": "running",
   "phase": "measurement",
-  "completed_RF": 3122,
-  "measured_RF": 100,
-  "checkpoint_path": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003103-003122/picdata.bin",
+  "completed_RF": 3142,
+  "measured_RF": 120,
+  "checkpoint_path": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003123-003142/picdata.bin",
   "measurement_blocks": [
     "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003023-003042",
     "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003043-003062",
     "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003063-003082",
     "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003083-003102",
-    "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003103-003122"
+    "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003103-003122",
+    "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003123-003142"
   ],
   "started_at_Asia_Seoul": "2026-11-26T18:20:40.231677+09:00",
   "controller_pid": 58656,
-  "updated_at_Asia_Seoul": "2026-11-30T14:19:43.658672+09:00",
+  "updated_at_Asia_Seoul": "2026-11-30T15:10:27.018217+09:00",
   "stationarity": {
     "e": {
       "block_mean_span": 0.009579517982301862,
@@ -28,18 +29,18 @@
     "passed": true
   },
   "active_RF": [
-    3123,
-    3142
+    3143,
+    3162
   ],
-  "solver_pid": 305473,
-  "electrons": 322535,
-  "ions": 333522,
-  "last_seconds_per_RF": 150.32944452379888,
+  "solver_pid": 310188,
+  "electrons": 322827,
+  "ions": 333777,
+  "last_seconds_per_RF": 151.33539999314817,
   "measurement_start_RF": 3023,
   "assessment": {
     "passed": false,
     "reason": "minimum200RF_not_reached"
   },
-  "last_analysis": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003103-003122/analysis",
-  "last_measurement_path": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003103-003122"
+  "last_analysis": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003123-003142/analysis",
+  "last_measurement_path": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003123-003142"
 }
