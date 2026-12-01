@@ -2,7 +2,7 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF)
 
-**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH · gap20/25/30/35/40/45/50/55/60/65/70/75/80 mm** · 보고서 갱신 2026-11-26T23:08:51.298049+09:00
+**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH · gap20/25/30/35/40/45/50/55/60/65/70/75/80 mm** · 보고서 갱신 2026-12-01T11:42:47+09:00
 
 승인된 20–80 mm(5 mm 간격) 스캔의 모든 조건이 종료되었습니다. 20·25 mm는 전자 소멸, 30–80 mm는 각각 측정 1,000 RF 상한·전체 수렴 기준 미충족입니다. 80 mm의 최종 저장점은 누적 3,200 RF, 측정 RF 2201–3200입니다. 종료된 조건을 재계산하지 않고 미완료 체크포인트에서 이어갔으며 기존 물리 소스·수렴 기준·측정 상한을 유지했습니다. 100·120 mm는 중단 상태를 유지하고, 승인되지 않은 47.5·52.5 mm는 실행하지 않았습니다. 복구 이전 개별 native 블록이 없어 복원한 누적 평균·원시 counts와 재개 후 블록의 변동 지표를 구분합니다. 기본 1T 후보 표는 충돌을 포함하므로 별도 무충돌 연속 왕복 분석과 대상을 구분합니다. 최종 무충돌 보조 분석:전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다.
 
@@ -49,17 +49,17 @@
 | 진단 | 제공 상태 | 저장·해석 범위 |
 |---|---|---|
 | 수렴·입자 수지 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
-| 밀도 공간분포 | 부분 자료 | gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다. |
-| RF heating | 부분 자료 | gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다. |
-| 전위·전기장 | 부분 자료 | gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다. |
-| 평균 에너지·이온화 | 부분 자료 | gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다. |
-| 에너지 분포 | 부분 자료 | gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다. |
-| 전극 flux·손실 | 부분 자료 | gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다. |
-| 전력 전달·손실 | 부분 자료 | gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다. |
+| 밀도 공간분포 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| RF heating | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 전위·전기장 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 평균 에너지·이온화 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 에너지 분포 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 전극 flux·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 전력 전달·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
 
 ## Gap별 결과 요약
 
-[전자 밀도·에너지 환산 온도·쉬스 출구 에너지·흡수 전력·이온화율 및 전자 UID별 반복 횟수·에너지 변화](comparison/README.md). 측정이 추가되면 함께 갱신됩니다.
+[전자 밀도·에너지 환산 온도·쉬스 출구 에너지·흡수 전력·이온화율 및 전자 UID별 반복 횟수·에너지 변화](comparison/README.md). 승인된 모든 조건의 종료 상태와 최종 확보 측정 구간을 정리했습니다.
 
 ## 수렴·입자 수지
 
@@ -71,51 +71,107 @@
 
 ## 밀도 공간분포
 
-gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
+50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.
 
-조건별 상세 보고서: [20 mm](20mm/README.md) · [25 mm](25mm/README.md) · [30 mm](30mm/README.md) · [35 mm](35mm/README.md) · [40 mm](40mm/README.md) · [45 mm](45mm/README.md) · [50 mm](50mm/README.md) · [55 mm](55mm/README.md) · [60 mm](60mm/README.md) · [65 mm](65mm/README.md) · [70 mm](70mm/README.md) · [75 mm](75mm/README.md) · [80 mm](80mm/README.md)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#밀도-공간분포) · [35 mm](35mm/README.md#밀도-공간분포) · [40 mm](40mm/README.md#밀도-공간분포) · [45 mm](45mm/README.md#밀도-공간분포) · [50 mm](50mm/README.md#밀도-공간분포) · [55 mm](55mm/README.md#밀도-공간분포) · [60 mm](60mm/README.md#밀도-공간분포) · [65 mm](65mm/README.md#밀도-공간분포) · [70 mm](70mm/README.md#밀도-공간분포) · [75 mm](75mm/README.md#밀도-공간분포) · [80 mm](80mm/README.md#밀도-공간분포)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#밀도-공간분포) · [25 mm 기록](25mm/README.md#밀도-공간분포).
+
+![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/density.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
 
 ## RF heating
 
-gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
+50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.
 
-조건별 상세 보고서: [20 mm](20mm/README.md) · [25 mm](25mm/README.md) · [30 mm](30mm/README.md) · [35 mm](35mm/README.md) · [40 mm](40mm/README.md) · [45 mm](45mm/README.md) · [50 mm](50mm/README.md) · [55 mm](55mm/README.md) · [60 mm](60mm/README.md) · [65 mm](65mm/README.md) · [70 mm](70mm/README.md) · [75 mm](75mm/README.md) · [80 mm](80mm/README.md)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#rf-heating) · [35 mm](35mm/README.md#rf-heating) · [40 mm](40mm/README.md#rf-heating) · [45 mm](45mm/README.md#rf-heating) · [50 mm](50mm/README.md#rf-heating) · [55 mm](55mm/README.md#rf-heating) · [60 mm](60mm/README.md#rf-heating) · [65 mm](65mm/README.md#rf-heating) · [70 mm](70mm/README.md#rf-heating) · [75 mm](75mm/README.md#rf-heating) · [80 mm](80mm/README.md#rf-heating)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#rf-heating) · [25 mm 기록](25mm/README.md#rf-heating).
+
+![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/heating.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
 
 ## 전위·전기장
 
-gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
+50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.
 
-조건별 상세 보고서: [20 mm](20mm/README.md) · [25 mm](25mm/README.md) · [30 mm](30mm/README.md) · [35 mm](35mm/README.md) · [40 mm](40mm/README.md) · [45 mm](45mm/README.md) · [50 mm](50mm/README.md) · [55 mm](55mm/README.md) · [60 mm](60mm/README.md) · [65 mm](65mm/README.md) · [70 mm](70mm/README.md) · [75 mm](75mm/README.md) · [80 mm](80mm/README.md)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#전위전기장) · [35 mm](35mm/README.md#전위전기장) · [40 mm](40mm/README.md#전위전기장) · [45 mm](45mm/README.md#전위전기장) · [50 mm](50mm/README.md#전위전기장) · [55 mm](55mm/README.md#전위전기장) · [60 mm](60mm/README.md#전위전기장) · [65 mm](65mm/README.md#전위전기장) · [70 mm](70mm/README.md#전위전기장) · [75 mm](75mm/README.md#전위전기장) · [80 mm](80mm/README.md#전위전기장)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전위전기장) · [25 mm 기록](25mm/README.md#전위전기장).
+
+![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/fields.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
 
 ## 평균 에너지·이온화
 
-gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
+50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.
 
-조건별 상세 보고서: [20 mm](20mm/README.md) · [25 mm](25mm/README.md) · [30 mm](30mm/README.md) · [35 mm](35mm/README.md) · [40 mm](40mm/README.md) · [45 mm](45mm/README.md) · [50 mm](50mm/README.md) · [55 mm](55mm/README.md) · [60 mm](60mm/README.md) · [65 mm](65mm/README.md) · [70 mm](70mm/README.md) · [75 mm](75mm/README.md) · [80 mm](80mm/README.md)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#평균-에너지이온화) · [35 mm](35mm/README.md#평균-에너지이온화) · [40 mm](40mm/README.md#평균-에너지이온화) · [45 mm](45mm/README.md#평균-에너지이온화) · [50 mm](50mm/README.md#평균-에너지이온화) · [55 mm](55mm/README.md#평균-에너지이온화) · [60 mm](60mm/README.md#평균-에너지이온화) · [65 mm](65mm/README.md#평균-에너지이온화) · [70 mm](70mm/README.md#평균-에너지이온화) · [75 mm](75mm/README.md#평균-에너지이온화) · [80 mm](80mm/README.md#평균-에너지이온화)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#평균-에너지이온화) · [25 mm 기록](25mm/README.md#평균-에너지이온화).
+
+![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/ionization.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
 
 ## 에너지 분포
 
-gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
+50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.
 
-조건별 상세 보고서: [20 mm](20mm/README.md) · [25 mm](25mm/README.md) · [30 mm](30mm/README.md) · [35 mm](35mm/README.md) · [40 mm](40mm/README.md) · [45 mm](45mm/README.md) · [50 mm](50mm/README.md) · [55 mm](55mm/README.md) · [60 mm](60mm/README.md) · [65 mm](65mm/README.md) · [70 mm](70mm/README.md) · [75 mm](75mm/README.md) · [80 mm](80mm/README.md)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#에너지-분포) · [35 mm](35mm/README.md#에너지-분포) · [40 mm](40mm/README.md#에너지-분포) · [45 mm](45mm/README.md#에너지-분포) · [50 mm](50mm/README.md#에너지-분포) · [55 mm](55mm/README.md#에너지-분포) · [60 mm](60mm/README.md#에너지-분포) · [65 mm](65mm/README.md#에너지-분포) · [70 mm](70mm/README.md#에너지-분포) · [75 mm](75mm/README.md#에너지-분포) · [80 mm](80mm/README.md#에너지-분포)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#에너지-분포) · [25 mm 기록](25mm/README.md#에너지-분포).
+
+![50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](50mm/figures/distributions.png)
+
+50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
 
 ## 전극 flux·손실
 
-gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
+50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.
 
-조건별 상세 보고서: [20 mm](20mm/README.md) · [25 mm](25mm/README.md) · [30 mm](30mm/README.md) · [35 mm](35mm/README.md) · [40 mm](40mm/README.md) · [45 mm](45mm/README.md) · [50 mm](50mm/README.md) · [55 mm](55mm/README.md) · [60 mm](60mm/README.md) · [65 mm](65mm/README.md) · [70 mm](70mm/README.md) · [75 mm](75mm/README.md) · [80 mm](80mm/README.md)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#전극-flux손실) · [35 mm](35mm/README.md#전극-flux손실) · [40 mm](40mm/README.md#전극-flux손실) · [45 mm](45mm/README.md#전극-flux손실) · [50 mm](50mm/README.md#전극-flux손실) · [55 mm](55mm/README.md#전극-flux손실) · [60 mm](60mm/README.md#전극-flux손실) · [65 mm](65mm/README.md#전극-flux손실) · [70 mm](70mm/README.md#전극-flux손실) · [75 mm](75mm/README.md#전극-flux손실) · [80 mm](80mm/README.md#전극-flux손실)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전극-flux손실) · [25 mm 기록](25mm/README.md#전극-flux손실).
+
+![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/walls.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
 
 ## 전력 전달·손실
 
-gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
+50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.
 
-조건별 상세 보고서: [20 mm](20mm/README.md) · [25 mm](25mm/README.md) · [30 mm](30mm/README.md) · [35 mm](35mm/README.md) · [40 mm](40mm/README.md) · [45 mm](45mm/README.md) · [50 mm](50mm/README.md) · [55 mm](55mm/README.md) · [60 mm](60mm/README.md) · [65 mm](65mm/README.md) · [70 mm](70mm/README.md) · [75 mm](75mm/README.md) · [80 mm](80mm/README.md)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#전력-전달손실) · [35 mm](35mm/README.md#전력-전달손실) · [40 mm](40mm/README.md#전력-전달손실) · [45 mm](45mm/README.md#전력-전달손실) · [50 mm](50mm/README.md#전력-전달손실) · [55 mm](55mm/README.md#전력-전달손실) · [60 mm](60mm/README.md#전력-전달손실) · [65 mm](65mm/README.md#전력-전달손실) · [70 mm](70mm/README.md#전력-전달손실) · [75 mm](75mm/README.md#전력-전달손실) · [80 mm](80mm/README.md#전력-전달손실)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전력-전달손실) · [25 mm 기록](25mm/README.md#전력-전달손실).
+
+![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](50mm/figures/power.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
 
 ## BRH 왕복·위상·에너지 진단
 
-왕복 진단의 자료·그림·사건 통계는 조건별 상세 보고서에서 제공합니다.
+50 mm의 기존 왕복·반복 위상·궤적 그림을 표시합니다. 충돌을 포함한 기본 후보 진단이며 무충돌 보조 분석과 구분합니다.
 
-[20 mm](20mm/README.md#brh-왕복위상에너지-진단) · [25 mm](25mm/README.md#brh-왕복위상에너지-진단) · [30 mm](30mm/README.md#brh-왕복위상에너지-진단) · [35 mm](35mm/README.md#brh-왕복위상에너지-진단) · [40 mm](40mm/README.md#brh-왕복위상에너지-진단) · [45 mm](45mm/README.md#brh-왕복위상에너지-진단) · [50 mm](50mm/README.md#brh-왕복위상에너지-진단) · [55 mm](55mm/README.md#brh-왕복위상에너지-진단) · [60 mm](60mm/README.md#brh-왕복위상에너지-진단) · [65 mm](65mm/README.md#brh-왕복위상에너지-진단) · [70 mm](70mm/README.md#brh-왕복위상에너지-진단) · [75 mm](75mm/README.md#brh-왕복위상에너지-진단) · [80 mm](80mm/README.md#brh-왕복위상에너지-진단)
+30–80 mm 항목별 상세: [30 mm](30mm/README.md#brh-왕복위상에너지-진단) · [35 mm](35mm/README.md#brh-왕복위상에너지-진단) · [40 mm](40mm/README.md#brh-왕복위상에너지-진단) · [45 mm](45mm/README.md#brh-왕복위상에너지-진단) · [50 mm](50mm/README.md#brh-왕복위상에너지-진단) · [55 mm](55mm/README.md#brh-왕복위상에너지-진단) · [60 mm](60mm/README.md#brh-왕복위상에너지-진단) · [65 mm](65mm/README.md#brh-왕복위상에너지-진단) · [70 mm](70mm/README.md#brh-왕복위상에너지-진단) · [75 mm](75mm/README.md#brh-왕복위상에너지-진단) · [80 mm](80mm/README.md#brh-왕복위상에너지-진단)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#brh-왕복위상에너지-진단) · [25 mm 기록](25mm/README.md#brh-왕복위상에너지-진단).
+
+![50 mm 표시 예시 · RF 1352–2351 (1000 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조.](50mm/figures/brh_returns.png)
+
+50 mm 표시 예시 · RF 1352–2351 (1000 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조.
+
+![50 mm 표시 예시 · RF 1352–2351 (1000 RF); exploratory diagnostics; 실제 전기장 회전 시각의 위상 재현성과 연속 왕복 횟수. 기준면 재도착 위상과 구분합니다.](50mm/figures/phase_persistence.png)
+
+50 mm 표시 예시 · RF 1352–2351 (1000 RF); exploratory diagnostics; 실제 전기장 회전 시각의 위상 재현성과 연속 왕복 횟수. 기준면 재도착 위상과 구분합니다.
+
+![50 mm 표시 예시 · 첫 측정 블록의 처음5RF, 해시 추출 UID 중 기록이 긴 최대12개 궤적 예시. 집단 전체의 BRH 증거로 단독 사용하지 않습니다.](50mm/figures/trajectories.png)
+
+50 mm 표시 예시 · 첫 측정 블록의 처음5RF, 해시 추출 UID 중 기록이 긴 최대12개 궤적 예시. 집단 전체의 BRH 증거로 단독 사용하지 않습니다.
 
 ## 기본1T 반복 후보·EEDF의 gap 비교
 

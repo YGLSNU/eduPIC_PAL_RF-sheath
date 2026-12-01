@@ -3,7 +3,7 @@
   "id": "261124_BRH_gap20-80_step5",
   "branch": "results/20mTorr-topRF",
   "date": "2026-11-24",
-  "report_updated": "2026-11-26T23:08:51.298049+09:00",
+  "report_updated": "2026-12-01T11:42:47+09:00",
   "conditions": {
     "gas": "Ar",
     "pressure_mTorr": 20,
@@ -181,7 +181,7 @@
     {
       "id": "comparison_link",
       "title": "Gap별 결과 요약",
-      "text": "[전자 밀도·에너지 환산 온도·쉬스 출구 에너지·흡수 전력·이온화율 및 전자 UID별 반복 횟수·에너지 변화](comparison/README.md). 측정이 추가되면 함께 갱신됩니다.",
+      "text": "[전자 밀도·에너지 환산 온도·쉬스 출구 에너지·흡수 전력·이온화율 및 전자 UID별 반복 횟수·에너지 변화](comparison/README.md). 승인된 모든 조건의 종료 상태와 최종 확보 측정 구간을 정리했습니다.",
       "images": []
     },
     {
@@ -199,50 +199,107 @@
     {
       "id": "density",
       "data_status": "partial",
-      "availability": "gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.",
-      "images": []
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다.",
+      "images": [
+        {
+          "path": "50mm/figures/density.png",
+          "caption": "50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)"
+        }
+      ],
+      "text": "50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#밀도-공간분포) · [35 mm](35mm/README.md#밀도-공간분포) · [40 mm](40mm/README.md#밀도-공간분포) · [45 mm](45mm/README.md#밀도-공간분포) · [50 mm](50mm/README.md#밀도-공간분포) · [55 mm](55mm/README.md#밀도-공간분포) · [60 mm](60mm/README.md#밀도-공간분포) · [65 mm](65mm/README.md#밀도-공간분포) · [70 mm](70mm/README.md#밀도-공간분포) · [75 mm](75mm/README.md#밀도-공간분포) · [80 mm](80mm/README.md#밀도-공간분포)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#밀도-공간분포) · [25 mm 기록](25mm/README.md#밀도-공간분포)."
     },
     {
       "id": "heating",
       "data_status": "partial",
-      "availability": "gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.",
-      "images": []
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다.",
+      "images": [
+        {
+          "path": "50mm/figures/heating.png",
+          "caption": "50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)"
+        }
+      ],
+      "text": "50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#rf-heating) · [35 mm](35mm/README.md#rf-heating) · [40 mm](40mm/README.md#rf-heating) · [45 mm](45mm/README.md#rf-heating) · [50 mm](50mm/README.md#rf-heating) · [55 mm](55mm/README.md#rf-heating) · [60 mm](60mm/README.md#rf-heating) · [65 mm](65mm/README.md#rf-heating) · [70 mm](70mm/README.md#rf-heating) · [75 mm](75mm/README.md#rf-heating) · [80 mm](80mm/README.md#rf-heating)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#rf-heating) · [25 mm 기록](25mm/README.md#rf-heating)."
     },
     {
       "id": "fields",
       "data_status": "partial",
-      "availability": "gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.",
-      "images": []
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다.",
+      "images": [
+        {
+          "path": "50mm/figures/fields.png",
+          "caption": "50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)"
+        }
+      ],
+      "text": "50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#전위전기장) · [35 mm](35mm/README.md#전위전기장) · [40 mm](40mm/README.md#전위전기장) · [45 mm](45mm/README.md#전위전기장) · [50 mm](50mm/README.md#전위전기장) · [55 mm](55mm/README.md#전위전기장) · [60 mm](60mm/README.md#전위전기장) · [65 mm](65mm/README.md#전위전기장) · [70 mm](70mm/README.md#전위전기장) · [75 mm](75mm/README.md#전위전기장) · [80 mm](80mm/README.md#전위전기장)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전위전기장) · [25 mm 기록](25mm/README.md#전위전기장)."
     },
     {
       "id": "ionization",
       "data_status": "partial",
-      "availability": "gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.",
-      "images": []
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다.",
+      "images": [
+        {
+          "path": "50mm/figures/ionization.png",
+          "caption": "50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)"
+        }
+      ],
+      "text": "50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#평균-에너지이온화) · [35 mm](35mm/README.md#평균-에너지이온화) · [40 mm](40mm/README.md#평균-에너지이온화) · [45 mm](45mm/README.md#평균-에너지이온화) · [50 mm](50mm/README.md#평균-에너지이온화) · [55 mm](55mm/README.md#평균-에너지이온화) · [60 mm](60mm/README.md#평균-에너지이온화) · [65 mm](65mm/README.md#평균-에너지이온화) · [70 mm](70mm/README.md#평균-에너지이온화) · [75 mm](75mm/README.md#평균-에너지이온화) · [80 mm](80mm/README.md#평균-에너지이온화)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#평균-에너지이온화) · [25 mm 기록](25mm/README.md#평균-에너지이온화)."
     },
     {
       "id": "distributions",
       "data_status": "partial",
-      "availability": "gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.",
-      "images": []
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다.",
+      "images": [
+        {
+          "path": "50mm/figures/distributions.png",
+          "caption": "50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다."
+        }
+      ],
+      "text": "50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#에너지-분포) · [35 mm](35mm/README.md#에너지-분포) · [40 mm](40mm/README.md#에너지-분포) · [45 mm](45mm/README.md#에너지-분포) · [50 mm](50mm/README.md#에너지-분포) · [55 mm](55mm/README.md#에너지-분포) · [60 mm](60mm/README.md#에너지-분포) · [65 mm](65mm/README.md#에너지-분포) · [70 mm](70mm/README.md#에너지-분포) · [75 mm](75mm/README.md#에너지-분포) · [80 mm](80mm/README.md#에너지-분포)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#에너지-분포) · [25 mm 기록](25mm/README.md#에너지-분포)."
     },
     {
       "id": "walls",
       "data_status": "partial",
-      "availability": "gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.",
-      "images": []
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다.",
+      "images": [
+        {
+          "path": "50mm/figures/walls.png",
+          "caption": "50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)"
+        }
+      ],
+      "text": "50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#전극-flux손실) · [35 mm](35mm/README.md#전극-flux손실) · [40 mm](40mm/README.md#전극-flux손실) · [45 mm](45mm/README.md#전극-flux손실) · [50 mm](50mm/README.md#전극-flux손실) · [55 mm](55mm/README.md#전극-flux손실) · [60 mm](60mm/README.md#전극-flux손실) · [65 mm](65mm/README.md#전극-flux손실) · [70 mm](70mm/README.md#전극-flux손실) · [75 mm](75mm/README.md#전극-flux손실) · [80 mm](80mm/README.md#전극-flux손실)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전극-flux손실) · [25 mm 기록](25mm/README.md#전극-flux손실)."
     },
     {
       "id": "power",
       "data_status": "partial",
-      "availability": "gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.",
-      "images": []
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다.",
+      "images": [
+        {
+          "path": "50mm/figures/power.png",
+          "caption": "50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다."
+        }
+      ],
+      "text": "50 mm의 기존 진단 그림을 바로 표시합니다. 가열 최대점을 뜻하는 선택이 아닙니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#전력-전달손실) · [35 mm](35mm/README.md#전력-전달손실) · [40 mm](40mm/README.md#전력-전달손실) · [45 mm](45mm/README.md#전력-전달손실) · [50 mm](50mm/README.md#전력-전달손실) · [55 mm](55mm/README.md#전력-전달손실) · [60 mm](60mm/README.md#전력-전달손실) · [65 mm](65mm/README.md#전력-전달손실) · [70 mm](70mm/README.md#전력-전달손실) · [75 mm](75mm/README.md#전력-전달손실) · [80 mm](80mm/README.md#전력-전달손실)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전력-전달손실) · [25 mm 기록](25mm/README.md#전력-전달손실)."
     },
     {
       "id": "bounce",
       "title": "BRH 왕복·위상·에너지 진단",
-      "text": "왕복 진단의 자료·그림·사건 통계는 조건별 상세 보고서에서 제공합니다.\n\n[20 mm](20mm/README.md#brh-왕복위상에너지-진단) · [25 mm](25mm/README.md#brh-왕복위상에너지-진단) · [30 mm](30mm/README.md#brh-왕복위상에너지-진단) · [35 mm](35mm/README.md#brh-왕복위상에너지-진단) · [40 mm](40mm/README.md#brh-왕복위상에너지-진단) · [45 mm](45mm/README.md#brh-왕복위상에너지-진단) · [50 mm](50mm/README.md#brh-왕복위상에너지-진단) · [55 mm](55mm/README.md#brh-왕복위상에너지-진단) · [60 mm](60mm/README.md#brh-왕복위상에너지-진단) · [65 mm](65mm/README.md#brh-왕복위상에너지-진단) · [70 mm](70mm/README.md#brh-왕복위상에너지-진단) · [75 mm](75mm/README.md#brh-왕복위상에너지-진단) · [80 mm](80mm/README.md#brh-왕복위상에너지-진단)",
-      "images": []
+      "text": "50 mm의 기존 왕복·반복 위상·궤적 그림을 표시합니다. 충돌을 포함한 기본 후보 진단이며 무충돌 보조 분석과 구분합니다.\n\n30–80 mm 항목별 상세: [30 mm](30mm/README.md#brh-왕복위상에너지-진단) · [35 mm](35mm/README.md#brh-왕복위상에너지-진단) · [40 mm](40mm/README.md#brh-왕복위상에너지-진단) · [45 mm](45mm/README.md#brh-왕복위상에너지-진단) · [50 mm](50mm/README.md#brh-왕복위상에너지-진단) · [55 mm](55mm/README.md#brh-왕복위상에너지-진단) · [60 mm](60mm/README.md#brh-왕복위상에너지-진단) · [65 mm](65mm/README.md#brh-왕복위상에너지-진단) · [70 mm](70mm/README.md#brh-왕복위상에너지-진단) · [75 mm](75mm/README.md#brh-왕복위상에너지-진단) · [80 mm](80mm/README.md#brh-왕복위상에너지-진단)\n\n20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#brh-왕복위상에너지-진단) · [25 mm 기록](25mm/README.md#brh-왕복위상에너지-진단).",
+      "images": [
+        {
+          "path": "50mm/figures/brh_returns.png",
+          "caption": "50 mm 표시 예시 · RF 1352–2351 (1000 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조."
+        },
+        {
+          "path": "50mm/figures/phase_persistence.png",
+          "caption": "50 mm 표시 예시 · RF 1352–2351 (1000 RF); exploratory diagnostics; 실제 전기장 회전 시각의 위상 재현성과 연속 왕복 횟수. 기준면 재도착 위상과 구분합니다."
+        },
+        {
+          "path": "50mm/figures/trajectories.png",
+          "caption": "50 mm 표시 예시 · 첫 측정 블록의 처음5RF, 해시 추출 UID 중 기록이 긴 최대12개 궤적 예시. 집단 전체의 BRH 증거로 단독 사용하지 않습니다."
+        }
+      ],
+      "data_status": "partial",
+      "availability": "30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다."
     },
     {
       "id": "BRH_gap_compare",
