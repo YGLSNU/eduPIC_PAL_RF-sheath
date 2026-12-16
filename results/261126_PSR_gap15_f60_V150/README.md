@@ -2,9 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-60MHz-topRF)
 
-**계산 중** · 실행일 2026-11-26 (한국 시각) · 변경 조건: **PSR/VI · 15 mm · 60 MHz · 150 V peak** · 보고서 갱신 2026-12-16T18:07:42+09:00
+**계산 중** · 실행일 2026-11-26 (한국 시각) · 변경 조건: **PSR/VI · 15 mm · 60 MHz · 150 V peak** · 보고서 갱신 2026-12-16T19:33:18+09:00
 
-누적 RF 3,682, 측정 660 RF. 측정 진행 중이며 이 보고서는 완결된 블록까지만 포함합니다. 전자 순전력은 165.847 W/m², 2–64차 복소 평균 전류의 THD는 5.920%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다.
+누적 RF 3,702, 측정 680 RF. 측정 진행 중이며 이 보고서는 완결된 블록까지만 포함합니다. 전자 순전력은 165.786 W/m², 2–64차 복소 평균 전류의 THD는 5.920%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다.
 
 ## 실행 조건
 
@@ -20,7 +20,7 @@
 | 코드 | 독립 C/eduPIC_psr_vi.cc · 원래 Ar PIC/MCC + 보존 전류/전력/적분 쉬스/고조파 진단; 이온 매step 갱신 · RF 3643부터 동일 소스와 옵션으로 재빌드한 실행 파일을 씁니다. 이전과 다른 실행 파일 해시는 아래 재시작 검증 기록에 보존했습니다. |
 | 소스 이력 | source SHA256 df8ae1989d58191a70524779fa61e90b28425d93e5078fb510b3f1b9b9c4fd0b; diagnostic header 9dd45770792f8e5149a77dbe2cd3820b63ca5cd7bc8f806e8fd31601a8e28844 |
 | 초기·재시작 상태 | Fresh preionized spatially paired uniform electron/ion positions, Maxwellian electron3eV/ion350K; not a breakdown threshold test. Changed-condition transients excluded. |
-| 측정 구간 | 누적 RF 1–3682. RF 3022에서 초기 안정성 기준을 충족했습니다. 통계는 RF 3023–3682의 33개 20 RF 블록입니다. 마지막 블록의 공간 분포·EEPF·벽 진단은 RF 3663–3682입니다. 이력에는 안정화 구간도 포함합니다. |
+| 측정 구간 | 누적 RF 1–3702. RF 3022에서 초기 안정성 기준을 충족했습니다. 통계는 RF 3023–3702의 34개 20 RF 블록입니다. 마지막 블록의 공간 분포·EEPF·벽 진단은 RF 3683–3702입니다. 이력에는 안정화 구간도 포함합니다. |
 
 상태와 그래프는 마지막 저장 자료이며 실시간 CPU 실행 화면은 아닙니다.
 
@@ -30,8 +30,8 @@
 
 | 물리량 | 값 |
 |---|---|
-| 저장 RF | 3682 |
-| 측정 RF | 660 |
+| 저장 RF | 3702 |
+| 측정 RF | 680 |
 | 단자 전류 정의 | RF→plasma (-x); continuum/path charge deposition + displacement; surface-charge/Ramo cross-check |
 | PSR 판정 | 미확정; peak·LC 추정·선택대역 전력은 단독 증거가 아님 |
 | 실험 비교 | 데이터 미제공; 전류밀도/정규화만 제공 |
@@ -53,13 +53,13 @@
 
 [1–64차 전체 표와 PSR 해석](PSR_review.md) · [CSV](data/orders_current_voltage_power.csv)
 
-상부 RF 전극에서 플라즈마로 흐르는 전류밀도가 양입니다. 복소 평균한 전류밀도의 기본파 진폭은 **123.287 A/m²**, 3차는 **6.095 A/m²**, 7차는 **2.441 A/m²**입니다. 2차는 0.0239 A/m²이고 변동 지표는 0.0227 A/m²입니다. 단자 전류에서 개별적으로 식별된 짝수차는 없습니다. 잡음 아래의 성분까지 0으로 두지 않았습니다.
+상부 RF 전극에서 플라즈마로 흐르는 전류밀도가 양입니다. 복소 평균한 전류밀도의 기본파 진폭은 **123.285 A/m²**, 3차는 **6.094 A/m²**, 7차는 **2.440 A/m²**입니다. 2차는 0.0262 A/m²이고 변동 지표는 0.0226 A/m²입니다. 단자 전류에서 개별적으로 식별된 짝수차는 없습니다. 잡음 아래의 성분까지 0으로 두지 않았습니다.
 
-각 블록에서 구한 2차 전압 진폭의 평균은 상부 쉬스 7.922 V, 하부 쉬스 7.919 V입니다. 두 전압의 최단 위상차는 평균 179.937°이고, 두 복소 전압을 더한 뒤 크기를 구하면 평균 0.0170 V만 남습니다. 각 쉬스는 짝수차에 응답하지만 두 전압이 거의 반대 위상으로 상쇄됩니다. 상부·벌크·하부를 더하면 인가 전압이 되는 부호 규약입니다.
+각 블록에서 구한 2차 전압 진폭의 평균은 상부 쉬스 7.921 V, 하부 쉬스 7.918 V입니다. 두 전압의 최단 위상차는 평균 179.936°이고, 두 복소 전압을 더한 뒤 크기를 구하면 평균 0.0171 V만 남습니다. 각 쉬스는 짝수차에 응답하지만 두 전압이 거의 반대 위상으로 상쇄됩니다. 상부·벌크·하부를 더하면 인가 전압이 되는 부호 규약입니다.
 
-![RF 3023–3682. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.](figures/PSR_review.png)
+![RF 3023–3702. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.](figures/PSR_review.png)
 
-RF 3023–3682. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.
+RF 3023–3702. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.
 
 ## 수렴·입자 수지
 
@@ -77,9 +77,9 @@ RF 3023–3682. 단자 전류는 복소 평균의 크기이고 영역별 전압�
 
 
 
-![Last validated native block RF 3663–3682; native energy distributions are this block only](figures/density.png)
+![Last validated native block RF 3683–3702; native energy distributions are this block only](figures/density.png)
 
-Last validated native block RF 3663–3682; native energy distributions are this block only
+Last validated native block RF 3683–3702; native energy distributions are this block only
 
 ## RF heating
 
@@ -93,41 +93,41 @@ Last validated native block RF 3663–3682; native energy distributions are this
 
 
 
-![Last validated native block RF 3663–3682; native energy distributions are this block only](figures/fields.png)
+![Last validated native block RF 3683–3702; native energy distributions are this block only](figures/fields.png)
 
-Last validated native block RF 3663–3682; native energy distributions are this block only
+Last validated native block RF 3683–3702; native energy distributions are this block only
 
 ## 평균 에너지·이온화
 
 
 
-![Last validated native block RF 3663–3682; native energy distributions are this block only](figures/ionization.png)
+![Last validated native block RF 3683–3702; native energy distributions are this block only](figures/ionization.png)
 
-Last validated native block RF 3663–3682; native energy distributions are this block only
+Last validated native block RF 3683–3702; native energy distributions are this block only
 
 ## 에너지 분포
 
 
 
-![Last validated native block RF 3663–3682; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](figures/distributions.png)
+![Last validated native block RF 3683–3702; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](figures/distributions.png)
 
-Last validated native block RF 3663–3682; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
+Last validated native block RF 3683–3702; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
 
 ## 전극 flux·손실
 
 
 
-![Last validated native block RF 3663–3682; native energy distributions are this block only](figures/walls.png)
+![Last validated native block RF 3683–3702; native energy distributions are this block only](figures/walls.png)
 
-Last validated native block RF 3663–3682; native energy distributions are this block only
+Last validated native block RF 3683–3702; native energy distributions are this block only
 
 ## 전력 전달·손실
 
 
 
-![Last validated native block RF 3663–3682; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](figures/power.png)
+![Last validated native block RF 3683–3702; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](figures/power.png)
 
-Last validated native block RF 3663–3682; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
+Last validated native block RF 3683–3702; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
 
 ## VI 고조파
 
@@ -189,14 +189,14 @@ Last validated native block RF 3663–3682; native energy distributions are this
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
 | 차수별 전류·전압·전력 종합 CSV | [orders_current_voltage_power.csv](data/orders_current_voltage_power.csv) | 21.7 KiB |
-| 블록별 양쪽 쉬스와 벌크 전압 | [sheath_voltage_blocks.csv](data/sheath_voltage_blocks.csv) | 479.8 KiB |
+| 블록별 양쪽 쉬스와 벌크 전압 | [sheath_voltage_blocks.csv](data/sheath_voltage_blocks.csv) | 494.4 KiB |
 | PSR 전력 결산 및 통계 판정 | [PSR_review.json](data/PSR_review.json) | 1.6 KiB |
 | RF 3642 저장점 및 재빌드 검증 | [restart_validation.json](data/restart_validation.json) | 2.1 KiB |
 | RF 3023–3642 원시 신호 재분석 검증 | [recovery_reanalysis.json](data/recovery_reanalysis.json) | 5.6 KiB |
 | 추가 분석 재현 스크립트 | [psr_review.py](psr_review.py) | 9.6 KiB |
 | 진단·위상·소스·조건 메타데이터 | [run_metadata.json](run_metadata.json) | 4.0 KiB |
 | config.json | [config.json](config.json) | 3.4 KiB |
-| status.json | [status.json](status.json) | 8.8 KiB |
+| status.json | [status.json](status.json) | 8.9 KiB |
 | criteria.json | [criteria.json](criteria.json) | 131 B |
 | implementation_validated.json | [implementation_validated.json](implementation_validated.json) | 1.6 KiB |
 | 연속·분할 PIC 자료의 고조파 통합 검증 | [block_statistics_native_verified.json](block_statistics_native_verified.json) | 552 B |
@@ -207,25 +207,25 @@ Last validated native block RF 3663–3682; native energy distributions are this
 | 별도 수치 검증(과도구간, 정상 통계 제외) vacuum_dt_convergence.csv | [vacuum_dt_convergence.csv](data/vacuum_dt_convergence.csv) | 1.2 KiB |
 | 별도 수치 검증(과도구간, 정상 통계 제외) plasma_sensitivity.csv | [plasma_sensitivity.csv](data/plasma_sensitivity.csv) | 25.5 KiB |
 | 별도 수치 검증(과도구간, 정상 통계 제외) validation_reproduction.zip | [validation_reproduction.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/data/validation_reproduction.zip) | 23.27 MiB |
-| 입자 수 이력 | [history.csv](data/history.csv) | 66.9 KiB |
-| RF별 입자·흡수전력 이력 | [RF_particle_power_history.csv](data/RF_particle_power_history.csv) | 849.1 KiB |
+| 입자 수 이력 | [history.csv](data/history.csv) | 67.3 KiB |
+| RF별 입자·흡수전력 이력 | [RF_particle_power_history.csv](data/RF_particle_power_history.csv) | 853.8 KiB |
 | 마지막 검증 블록 harmonic_spectra.csv | [harmonic_spectra.csv](data/harmonic_spectra.csv) | 17.0 KiB |
 | 마지막 검증 블록 harmonic_power.csv | [harmonic_power.csv](data/harmonic_power.csv) | 8.5 KiB |
-| 마지막 검증 블록 harmonic_power_spatial.csv.gz | [harmonic_power_spatial.csv.gz](data/harmonic_power_spatial.csv.gz) | 699.2 KiB |
+| 마지막 검증 블록 harmonic_power_spatial.csv.gz | [harmonic_power_spatial.csv.gz](data/harmonic_power_spatial.csv.gz) | 699.1 KiB |
 | 마지막 검증 블록 harmonic_fields_spatial.csv.gz | [harmonic_fields_spatial.csv.gz](data/harmonic_fields_spatial.csv.gz) | 1.81 MiB |
 | 마지막 검증 블록 sheath_estimates.csv.gz | [sheath_estimates.csv.gz](data/sheath_estimates.csv.gz) | 6.62 MiB |
-| 마지막 검증 블록 sheath_harmonics.csv | [sheath_harmonics.csv](data/sheath_harmonics.csv) | 27.4 KiB |
+| 마지막 검증 블록 sheath_harmonics.csv | [sheath_harmonics.csv](data/sheath_harmonics.csv) | 27.5 KiB |
 | 마지막 검증 블록 sheath_QV_fits.json | [sheath_QV_fits.json](data/sheath_QV_fits.json) | 2.2 KiB |
-| 마지막 검증 블록 current_spectrum_Hz.csv.gz | [current_spectrum_Hz.csv.gz](data/current_spectrum_Hz.csv.gz) | 479.2 KiB |
+| 마지막 검증 블록 current_spectrum_Hz.csv.gz | [current_spectrum_Hz.csv.gz](data/current_spectrum_Hz.csv.gz) | 478.9 KiB |
 | 마지막 검증 블록 analysis.json | [analysis.json](data/analysis.json) | 1.5 KiB |
-| 마지막 검증 블록 bulk_harmonics.csv | [bulk_harmonics.csv](data/bulk_harmonics.csv) | 8.3 KiB |
-| 마지막 검증 블록 power_regions.json | [power_regions.json](data/power_regions.json) | 285 B |
-| 블록별 평균·변동 block_harmonic_spectra.csv | [block_harmonic_spectra.csv](data/block_harmonic_spectra.csv) | 531.0 KiB |
-| 블록별 평균·변동 block_harmonic_power.csv | [block_harmonic_power.csv](data/block_harmonic_power.csv) | 275.1 KiB |
+| 마지막 검증 블록 bulk_harmonics.csv | [bulk_harmonics.csv](data/bulk_harmonics.csv) | 8.2 KiB |
+| 마지막 검증 블록 power_regions.json | [power_regions.json](data/power_regions.json) | 286 B |
+| 블록별 평균·변동 block_harmonic_spectra.csv | [block_harmonic_spectra.csv](data/block_harmonic_spectra.csv) | 547.1 KiB |
+| 블록별 평균·변동 block_harmonic_power.csv | [block_harmonic_power.csv](data/block_harmonic_power.csv) | 283.4 KiB |
 | 블록별 평균·변동 harmonic_power_block_statistics.csv | [harmonic_power_block_statistics.csv](data/harmonic_power_block_statistics.csv) | 32.4 KiB |
 | 블록별 평균·변동 harmonic_block_statistics.csv | [harmonic_block_statistics.csv](data/harmonic_block_statistics.csv) | 16.5 KiB |
 | 블록별 평균·변동 harmonic_statistics_method.json | [harmonic_statistics_method.json](data/harmonic_statistics_method.json) | 1.1 KiB |
-| PSR·순가열 판단 범위 | [PSR_summary.json](data/PSR_summary.json) | 488 B |
+| PSR·순가열 판단 범위 | [PSR_summary.json](data/PSR_summary.json) | 487 B |
 | RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003023-003042_p01.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003023-003042/261126_PSR_gap15_f60_V150_RF003023-003042_p01.zip) | 12.62 MiB |
 | RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003023-003042_p02.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003023-003042/261126_PSR_gap15_f60_V150_RF003023-003042_p02.zip) | 48.00 MiB |
 | RF block RF003023-003042 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003023-003042_p03.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003023-003042/261126_PSR_gap15_f60_V150_RF003023-003042_p03.zip) | 48.00 MiB |
@@ -358,9 +358,13 @@ Last validated native block RF 3663–3682; native energy distributions are this
 | RF block RF003663-003682 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003663-003682_p02.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003663-003682/261126_PSR_gap15_f60_V150_RF003663-003682_p02.zip) | 48.00 MiB |
 | RF block RF003663-003682 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003663-003682_p03.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003663-003682/261126_PSR_gap15_f60_V150_RF003663-003682_p03.zip) | 48.00 MiB |
 | RF block RF003663-003682 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003663-003682_p04.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003663-003682/261126_PSR_gap15_f60_V150_RF003663-003682_p04.zip) | 27.09 MiB |
+| RF block RF003683-003702 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003683-003702_p01.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003683-003702/261126_PSR_gap15_f60_V150_RF003683-003702_p01.zip) | 5.94 MiB |
+| RF block RF003683-003702 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003683-003702_p02.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003683-003702/261126_PSR_gap15_f60_V150_RF003683-003702_p02.zip) | 48.00 MiB |
+| RF block RF003683-003702 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003683-003702_p03.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003683-003702/261126_PSR_gap15_f60_V150_RF003683-003702_p03.zip) | 48.00 MiB |
+| RF block RF003683-003702 원자료·phase필드·전력(분할 ZIP 모두 받기) | [261126_PSR_gap15_f60_V150_RF003683-003702_p04.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/blocks/RF003683-003702/261126_PSR_gap15_f60_V150_RF003683-003702_p04.zip) | 27.00 MiB |
 | 실험 비교 CSV(현재 빈 상태) | [comparison.csv](data/comparison.csv) | 126 B |
 | 실험 비교 미확인 입력 | [experiment_status.json](data/experiment_status.json) | 321 B |
-| 재시작 입자·난수·전류 상태 RF3682 | [261126_PSR_gap15_f60_V150_restart.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/261126_PSR_gap15_f60_V150_restart.zip) | 22.41 MiB |
+| 재시작 입자·난수·전류 상태 RF3702 | [261126_PSR_gap15_f60_V150_restart.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/261126_PSR_gap15_f60_V150_restart.zip) | 22.42 MiB |
 | 사용 소스·분석·설정·검증·라이선스 | [261126_PSR_gap15_f60_V150_source.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/261126_PSR_gap15_f60_V150_source.zip) | 126.6 KiB |
 
 [전체 파일 목록·SHA256](files.json)
