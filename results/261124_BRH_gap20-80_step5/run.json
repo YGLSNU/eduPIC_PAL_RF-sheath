@@ -3,7 +3,7 @@
   "id": "261124_BRH_gap20-80_step5",
   "branch": "results/20mTorr-topRF",
   "date": "2026-11-24",
-  "report_updated": "2026-12-16T15:49:33+09:00",
+  "report_updated": "2026-12-16T20:20:51+09:00",
   "conditions": {
     "gas": "Ar",
     "pressure_mTorr": 20,
@@ -39,6 +39,10 @@
     "initialization": "40mm·250V RF2001 저장 입자에서 분포 재표본·x 변환·시간 stagger 변환. gap별 초기 물리 밀도와 가중치 고정. 과도구간은 정상 측정에서 제외."
   },
   "related_links": [
+    {
+      "label": "BRH 시뮬레이션 결과 보고서 · 13쪽",
+      "url": "research_report/README.md"
+    },
     {
       "label": "BRH 물리 분석 · 왕복 순번·초기 에너지·위상·충돌",
       "url": "beam_review/README.md"
@@ -182,6 +186,13 @@
     }
   ],
   "sections": [
+    {
+      "id": "research_report",
+      "title": "전극 간격에 따른 전자 왕복 공명과 가열",
+      "data_status": "available",
+      "text": "[BRH 결과 보고서](research_report/README.md) · [PDF](research_report/BRH_report.pdf) · [편집용 Word](research_report/BRH_report.docx) · [보고서와 분석 자료](research_report/BRH_materials.zip)\n\n20–80 mm 전 조건의 종료 상태와 수렴 판정, 전체 전자 전력과 이온화, 출사 에너지별 왕복 분율, 위상과 충돌에 따른 에너지 수지, 출사 상태를 맞춘 대조군 비교를 담았습니다. 50 mm에서 반복 왕복이 가장 빈번했으며 BRH 순가열 최대점은 미확정입니다.",
+      "images": []
+    },
     {
       "id": "beam_review",
       "title": "반복 왕복과 전자 순가열",
@@ -352,6 +363,27 @@
     }
   ],
   "downloads": [
+    {
+      "label": "BRH 연구 결과 보고서 PDF",
+      "path": "research_report/BRH_report.pdf",
+      "bytes": 1942467,
+      "sha256": "b94a4597ec18d5ef346803e9113d0db48948147f4907183b53b6885815007f4f",
+      "git_blob": "9104802eea7edeba5daa8784abee056eb4385669"
+    },
+    {
+      "label": "편집용 Word 결과 보고서",
+      "path": "research_report/BRH_report.docx",
+      "bytes": 1458887,
+      "sha256": "72a89430bb2222e0bfde882bd3bad5cec331f6194c0d72e85efbbb099588a56f",
+      "git_blob": "aba08b0be71e6b3865a8d724fe80cf932a102c91"
+    },
+    {
+      "label": "BRH 결과 보고서와 분석표 20개·그림·코드",
+      "path": "research_report/BRH_materials.zip",
+      "bytes": 5437091,
+      "sha256": "4659993d0e31397a83020bcb7dc04391db408b6320dfd2f25c1e2657ebc85b44",
+      "git_blob": "278a100802f6bacf986760af1f0047afbf251e1b"
+    },
     {
       "label": "BRH 전자 에너지 및 왕복 분석 PDF",
       "path": "beam_review/BRH_gap20-80_beam.pdf",
