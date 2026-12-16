@@ -1,7 +1,7 @@
 {
   "RF_start": 3023,
-  "RF_end": 3802,
-  "measured_RF": 780,
+  "RF_end": 3822,
+  "measured_RF": 800,
   "status": "running",
   "resolved_orders": [
     1,
@@ -12,56 +12,57 @@
     11,
     13,
     15,
+    17,
     19
   ],
   "even_resolved": [],
   "resolved_orders_failing_any_stop_indicator": [
-    7,
     9,
     11,
     13,
     15,
+    17,
     19
   ],
   "controller_passed": false,
   "latest_background": {
     "e": {
-      "block_mean_span": 0.008127664361216043,
-      "fitted_drift": 0.012080091980139773,
+      "block_mean_span": 0.007475867104246621,
+      "fitted_drift": 0.011364774719958054,
       "passed": true
     },
     "i": {
-      "block_mean_span": 0.007892655454981216,
-      "fitted_drift": 0.01172781483998707,
+      "block_mean_span": 0.00725366908277351,
+      "fitted_drift": 0.011027743701817711,
       "passed": true
     },
     "passed": true
   },
-  "THD_all_2_to_64_coherent_percent": 5.929403070753572,
-  "THD_resolved_only_percent": 5.927160841193299,
-  "P_e_direct_Wm2": 165.6980643856917,
-  "P_e_positive_Wm2": 648.1832700101204,
-  "P_e_negative_Wm2": -482.4852056244288,
-  "P_e_DC_Wm2": -334.3758224517828,
-  "P_e_fundamental_Wm2": 500.03628331307016,
-  "P_e_n2_to_64_Wm2": 0.02284246056399093,
-  "P_e_remainder_Wm2": 0.01476106384032505,
+  "THD_all_2_to_64_coherent_percent": 5.928998469629781,
+  "THD_resolved_only_percent": 5.928477932843892,
+  "P_e_direct_Wm2": 165.70191080678046,
+  "P_e_positive_Wm2": 648.2111249292054,
+  "P_e_negative_Wm2": -482.5092141224249,
+  "P_e_DC_Wm2": -334.3751718818869,
+  "P_e_fundamental_Wm2": 500.0365664614976,
+  "P_e_n2_to_64_Wm2": 0.02557137363117315,
+  "P_e_remainder_Wm2": 0.014944853538565894,
   "P_e_n2_to_64_ground_bulk_powered_Wm2": [
-    0.5900785515987504,
-    -1.17334880705103,
-    0.6061127160162697
+    0.5916955613666955,
+    -1.1727041414777093,
+    0.6065799537421868
   ],
-  "n2_sheath_phase_separation_deg_mean": 179.93718204605779,
-  "n2_sheath_sum_magnitude_V_mean": 0.01631351577969741,
+  "n2_sheath_phase_separation_deg_mean": 179.93761664757227,
+  "n2_sheath_sum_magnitude_V_mean": 0.016083731054344932,
   "n2_sheath_magnitude_V_mean_powered_ground": [
-    7.920768135156124,
-    7.918602787795483
+    7.920864961553292,
+    7.918669885585008
   ],
-  "LC_median_of_block_time_medians_MHz": 460.8378509692093,
-  "LC_blocks": 39,
-  "valid_sheath_blocks": 39,
-  "P_e_block_width_Wm2": 0.5134269234015306,
-  "P_e_first_last_drift_Wm2": 0.4713086001238196,
-  "P_e_stop_tolerance_Wm2": 8.284903219284585,
+  "LC_median_of_block_time_medians_MHz": 460.8672619417937,
+  "LC_blocks": 40,
+  "valid_sheath_blocks": 40,
+  "P_e_block_width_Wm2": 0.5005048558234467,
+  "P_e_first_last_drift_Wm2": 0.4733696131738725,
+  "P_e_stop_tolerance_Wm2": 8.285095540339023,
   "PSR_inference": "not_established"
 }
