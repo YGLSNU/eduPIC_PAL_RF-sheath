@@ -2,9 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-60MHz-topRF)
 
-**계산 중** · 실행일 2026-11-26 (한국 시각) · 변경 조건: **PSR/VI · 15 mm · 60 MHz · 150 V peak** · 보고서 갱신 2026-12-01T14:39:07+09:00
+**계산 중** · 실행일 2026-11-26 (한국 시각) · 변경 조건: **PSR/VI · 15 mm · 60 MHz · 150 V peak** · 보고서 갱신 2026-12-16T15:46:21+09:00
 
-실제 상태: running; 배경 안정화/측정 진행 중. PSR 발생 또는 가열 peak를 미리 확정하지 않습니다. 13.56MHz BRH 계산과 별도 코드·폴더·결과 브랜치입니다.
+누적 RF 3,642, 측정 620 RF. 측정 진행 중이며 이 보고서는 완결된 블록까지만 포함합니다. 전자 순전력은 166.034 W/m², 2–64차 복소 평균 전류의 THD는 5.912%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다.
 
 ## 실행 조건
 
@@ -17,14 +17,14 @@
 | 면적 / 형상 | 1D3V 동일면적 정전 PIC/MCC; A_sim=1cm², A_eff 미제공; 회로/self-bias/측벽 없음 |
 | 표면 / 충돌 모델 | 흡수벽, SEE/재료반사 없음; Ar optical-depth electron MCC, Ar+ elastic MCC; binary Coulomb 없음 |
 | 격자 / 시간간격 / 입자 가중치 | 481점 / RF당 4000 전자 step / 56000 |
-| 코드 | 독립 C/eduPIC_psr_vi.cc · 원래 Ar PIC/MCC + 보존 전류/전력/적분 쉬스/고조파 진단; 이온 매step 갱신 |
+| 코드 | 독립 C/eduPIC_psr_vi.cc · 원래 Ar PIC/MCC + 보존 전류/전력/적분 쉬스/고조파 진단; 이온 매step 갱신 · RF 3643부터 동일 소스와 옵션으로 재빌드한 실행 파일을 씁니다. 이전과 다른 실행 파일 해시는 아래 재시작 검증 기록에 보존했습니다. |
 | 소스 이력 | source SHA256 df8ae1989d58191a70524779fa61e90b28425d93e5078fb510b3f1b9b9c4fd0b; diagnostic header 9dd45770792f8e5149a77dbe2cd3820b63ca5cd7bc8f806e8fd31601a8e28844 |
 | 초기·재시작 상태 | Fresh preionized spatially paired uniform electron/ion positions, Maxwellian electron3eV/ion350K; not a breakdown threshold test. Changed-condition transients excluded. |
-| 측정 구간 | 마지막 완결 RF 3642; 정상 측정 620RF. 안정화는 마지막600RF 입자 수 span<1%, drift<2%; 정상 측정 최소200RF, 상한1000RF. 고조파별 블록 평균·변동과 PIC 검증을 별도 기록. |
+| 측정 구간 | 누적 RF 1–3642. RF 3022에서 초기 안정성 기준을 충족했습니다. 통계는 RF 3023–3642의 31개 20 RF 블록입니다. 마지막 블록의 공간 분포·EEPF·벽 진단은 RF 3623–3642입니다. 이력에는 안정화 구간도 포함합니다. |
 
 상태와 그래프는 마지막 저장 자료이며 실시간 CPU 실행 화면은 아닙니다.
 
-[분석·부호·한계·실행 방법](METHOD.md) · [독립 실행 코드](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/simulation/psr-vi/scripts/psr_vi)
+[PSR 해석과 1–64차 전체 표](PSR_review.md) · [분석·부호·한계·실행 방법](METHOD.md) · [독립 실행 코드](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/simulation/psr-vi/scripts/psr_vi)
 
 ## 핵심 수치
 
@@ -48,6 +48,18 @@
 | 에너지 분포 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
 | 전극 flux·손실 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
 | 전력 전달·손실 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
+
+## 차수별 전류·쉬스·전력 해석
+
+[1–64차 전체 표와 PSR 해석](PSR_review.md) · [CSV](data/orders_current_voltage_power.csv)
+
+상부 RF 전극에서 플라즈마로 흐르는 전류밀도가 양입니다. 복소 평균한 전류밀도의 기본파 진폭은 **123.287 A/m²**, 3차는 **6.095 A/m²**, 7차는 **2.432 A/m²**입니다. 2차는 0.0222 A/m²이고 변동 지표는 0.0229 A/m²입니다. 단자 전류에서 개별적으로 식별된 짝수차는 없습니다. 잡음 아래의 성분까지 0으로 두지 않았습니다.
+
+각 블록에서 구한 2차 전압 진폭의 평균은 상부 쉬스 7.925 V, 하부 쉬스 7.922 V입니다. 두 전압의 최단 위상차는 평균 179.940°이고, 두 복소 전압을 더한 뒤 크기를 구하면 평균 0.0171 V만 남습니다. 각 쉬스는 짝수차에 응답하지만 두 전압이 거의 반대 위상으로 상쇄됩니다. 상부·벌크·하부를 더하면 인가 전압이 되는 부호 규약입니다.
+
+![RF 3023–3642. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.](figures/PSR_review.png)
+
+RF 3023–3642. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.
 
 ## 수렴·입자 수지
 
@@ -176,9 +188,15 @@ Last validated native block RF 3623–3642; native energy distributions are this
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
-| 진단·위상·소스·조건 메타데이터 | [run_metadata.json](run_metadata.json) | 3.7 KiB |
+| 차수별 전류·전압·전력 종합 CSV | [orders_current_voltage_power.csv](data/orders_current_voltage_power.csv) | 21.7 KiB |
+| 블록별 양쪽 쉬스와 벌크 전압 | [sheath_voltage_blocks.csv](data/sheath_voltage_blocks.csv) | 450.7 KiB |
+| PSR 전력 결산 및 통계 판정 | [PSR_review.json](data/PSR_review.json) | 1.6 KiB |
+| RF 3642 저장점 및 재빌드 검증 | [restart_validation.json](data/restart_validation.json) | 2.1 KiB |
+| RF 3023–3642 원시 신호 재분석 검증 | [recovery_reanalysis.json](data/recovery_reanalysis.json) | 5.6 KiB |
+| 추가 분석 재현 스크립트 | [psr_review.py](psr_review.py) | 9.6 KiB |
+| 진단·위상·소스·조건 메타데이터 | [run_metadata.json](run_metadata.json) | 4.0 KiB |
 | config.json | [config.json](config.json) | 3.4 KiB |
-| status.json | [status.json](status.json) | 8.3 KiB |
+| status.json | [status.json](status.json) | 8.6 KiB |
 | criteria.json | [criteria.json](criteria.json) | 131 B |
 | implementation_validated.json | [implementation_validated.json](implementation_validated.json) | 1.6 KiB |
 | 연속·분할 PIC 자료의 고조파 통합 검증 | [block_statistics_native_verified.json](block_statistics_native_verified.json) | 552 B |

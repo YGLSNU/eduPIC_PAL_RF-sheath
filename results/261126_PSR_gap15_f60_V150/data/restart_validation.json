@@ -1,0 +1,44 @@
+{
+  "source_commit": "90e11ac42ac84a247f97f0360aa74c91cb8d7416",
+  "source_path": "results/261126_PSR_gap15_f60_V150",
+  "input_checkpoint": {
+    "cycle": 3642,
+    "time_seconds": 6.069999998934418e-05,
+    "electrons": 327069,
+    "ions": 338077,
+    "sha256": "5bd94d3f5d8a79d0b634241e5602ece2c09af1b1046799030e645eab26fc74b3"
+  },
+  "restart_zip_sha256": "ad8dd8baea27055e7b52348bf3e469416488a363ff8f256406a70b01e3a6a5a6",
+  "recompiled_binary_sha256": "7964cc9813f38dd4a1342ca26aba7da132ce54de705bd4010bab8accd5e415dd",
+  "original_binary_sha256": "535db0844f1f1501280294a15f7fb882de83f12b435819ac611d49d39b232b58",
+  "matched_binary": false,
+  "validated_companion_hashes": {
+    "picdata.bin": "5bd94d3f5d8a79d0b634241e5602ece2c09af1b1046799030e645eab26fc74b3",
+    "psr_rng.txt": "07c06d7c6723d2616f855210e28f1400aa542cb8eeb28349b265a79b21809dbb",
+    "psr_state.bin": "0e9e5a1a352d42f5b3f47a2941bc7ebb35f62793f8ba4d68c96d48969e9972c6"
+  },
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "RF_history_verified": [
+    1,
+    3642
+  ],
+  "validated_at": "2026-12-16T15:31:07.061065+09:00",
+  "verified_block_chain": [
+    3023,
+    3642
+  ],
+  "blocks": 31,
+  "background_history_reloaded": true,
+  "verified_assessment": true,
+  "harmonic_data_source": "31 archived spectrum/power tables, published block products and terminal samples, compared to original stopping assessment",
+  "continuation": "measurement RF 3643 onward, same 20 RF blocks, 1,000 RF cap; no repeated RF",
+  "restart_first_RF": 3643,
+  "last_completed_RF": 3642,
+  "last_completed_restart_members": {
+    "picdata.bin": "5bd94d3f5d8a79d0b634241e5602ece2c09af1b1046799030e645eab26fc74b3",
+    "psr_rng.txt": "07c06d7c6723d2616f855210e28f1400aa542cb8eeb28349b265a79b21809dbb",
+    "psr_state.bin": "0e9e5a1a352d42f5b3f47a2941bc7ebb35f62793f8ba4d68c96d48969e9972c6"
+  },
+  "scope": "Original binary identifier in config.json applies through RF3642. From RF3643 the archived sources and flags are identical, binary hash differs. Bitwise identity across builds was not established.",
+  "same_source_and_diagnostic_hash": true
+}

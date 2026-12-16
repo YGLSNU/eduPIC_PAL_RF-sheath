@@ -38,8 +38,7 @@
     "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003623-003642"
   ],
   "started_at_Asia_Seoul": "2026-11-26T18:20:40.231677+09:00",
-  "controller_pid": 355392,
-  "updated_at_Asia_Seoul": "2026-12-01T14:31:15.726109+09:00",
+  "updated_at_Asia_Seoul": "2026-12-16T15:31:41.259204+09:00",
   "stationarity": {
     "e": {
       "block_mean_span": 0.009579517982301862,
@@ -275,11 +274,21 @@
     "electron_power_first_last_drift_Wm2": 0.5523194955509609,
     "scope": "Exploratory 20RF block indicators, not certified total error; discretization/seed checks remain separate."
   },
-  "last_analysis": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003623-003642/analysis",
   "last_measurement_path": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003623-003642",
-  "active_RF": [
-    3643,
-    3662
-  ],
-  "solver_pid": 381020
+  "last_analysis": "/workspace/edupic-psr/261126_PSR_gap15_f60_V150/measurement/RF003623-003642/analysis",
+  "latest_background_window": {
+    "e": {
+      "block_mean_span": 0.011264535018054772,
+      "fitted_drift": 0.01688110280785671,
+      "passed": false
+    },
+    "i": {
+      "block_mean_span": 0.010974400614831577,
+      "fitted_drift": 0.01645618148227523,
+      "passed": false
+    },
+    "passed": false
+  },
+  "start_gate_RF": 3022,
+  "stationarity_note": "stationarity stores initial measurement gate. latest_background_window uses latest 600 completed RF."
 }

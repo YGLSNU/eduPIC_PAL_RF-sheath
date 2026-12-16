@@ -83,5 +83,10 @@
   "data_scope": "stationary_measurement",
   "analysis_SHA256": "789b500e79e0b3aac1cbc2e1c2dd730f23150ef06eabddfb4232dff4f7dbbc4b",
   "phasor_convention": "peak 2/N; DC mean; exp(-i n omega t); actual timestamps",
-  "terminal_current_positive": "RF(L) into plasma (-x)"
+  "terminal_current_positive": "RF(L) into plasma (-x)",
+  "restart_lineage": {
+    "see": "data/restart_validation.json",
+    "prior_binary_sha256": "535db0844f1f1501280294a15f7fb882de83f12b435819ac611d49d39b232b58",
+    "from_RF_3643_sha256": "7964cc9813f38dd4a1342ca26aba7da132ce54de705bd4010bab8accd5e415dd"
+  }
 }
