@@ -33,11 +33,11 @@
   "harmonic_data_source": "31 archived spectrum/power tables, published block products and terminal samples, compared to original stopping assessment",
   "continuation": "measurement RF 3643 onward, same 20 RF blocks, 1,000 RF cap; no repeated RF",
   "restart_first_RF": 3643,
-  "last_completed_RF": 3882,
+  "last_completed_RF": 3902,
   "last_completed_restart_members": {
-    "picdata.bin": "26582b7d36b8638f61783d9de7ded5b7b8bd9f3675d97e38c7d766958fa61faa",
-    "psr_rng.txt": "97edcd12e5f7adcbbbdc115eabae1a36ceade08abb8c3a8d58de6634e4c586ee",
-    "psr_state.bin": "d5a373a9c6f127108d21becf7b14a69587c13238ad9af3c60ca37dda0261852e"
+    "picdata.bin": "0292a8c3cbf48521d2d140f27fbf8fd3d4ef822682b63217d23ca9ec6b1a709c",
+    "psr_rng.txt": "680f175312eea1e0282cc4733b2bedbc61e4440691164e4d3cb036bbf639c931",
+    "psr_state.bin": "607bfacb04d7974b6cdb443074cd0c96a90bfbaf446318f81f19389812107acb"
   },
   "scope": "Original binary identifier in config.json applies through RF3642. From RF3643 the archived sources and flags are identical, binary hash differs. Bitwise identity across builds was not established.",
   "same_source_and_diagnostic_hash": true
