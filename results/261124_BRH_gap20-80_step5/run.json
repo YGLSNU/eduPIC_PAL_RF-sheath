@@ -3,7 +3,7 @@
   "id": "261124_BRH_gap20-80_step5",
   "branch": "results/20mTorr-topRF",
   "date": "2026-11-24",
-  "report_updated": "2026-12-16T15:43:25+09:00",
+  "report_updated": "2026-12-16T15:49:33+09:00",
   "conditions": {
     "gas": "Ar",
     "pressure_mTorr": 20,
@@ -186,7 +186,7 @@
       "id": "beam_review",
       "title": "반복 왕복과 전자 순가열",
       "data_status": "available",
-      "text": "[물리 해석과 표 15개](beam_review/README.md) · [PDF 보고서](beam_review/BRH_gap20-80_beam.pdf)\n\n50 mm에서 약 1 RF의 무충돌 연속 왕복 63개 구간을 검출했습니다. 처음 두 번 모두 가열된 구간은 15개, 전기장 일의 부호가 바뀐 구간은 36개입니다. 45·50 mm의 전체 전자 순전력은 27.620·27.586 W/m²로 차이가 블록 변동보다 작습니다. BRH 순가열 최대점은 미확정입니다.",
+      "text": "[물리 해석과 표 17개](beam_review/README.md) · [PDF 보고서](beam_review/BRH_gap20-80_beam.pdf)\n\n50 mm에서 약 1 RF의 무충돌 연속 왕복 63개 구간을 검출했습니다. 처음 두 번 모두 가열된 구간은 15개, 전기장 일의 부호가 바뀐 구간은 36개입니다. 출사 상태를 맞춘 62쌍에서 두 번째 왕복의 평균 일과 대조 왕복의 차이는 −0.099 eV이며 재표집 범위에 0이 포함됩니다. 45·50 mm의 전체 전자 순전력은 27.620·27.586 W/m²로 차이가 블록 변동보다 작습니다. BRH 순가열 최대점은 미확정입니다.",
       "images": [
         {
           "path": "beam_review/figures/gap.png",
@@ -355,16 +355,16 @@
     {
       "label": "BRH 전자 에너지 및 왕복 분석 PDF",
       "path": "beam_review/BRH_gap20-80_beam.pdf",
-      "bytes": 1097635,
-      "sha256": "c7fdc9786264b96c088fbf8712ab89c20ea7ceaa6b458dd55417b8964867ed66",
-      "git_blob": "81ad8b8e3db3c34a787b580f2b159ec8261d92ac"
+      "bytes": 1239046,
+      "sha256": "3b2214e6bfe15167c9c336322542156a98df5b65de2bddb94ac1438a7b66970b",
+      "git_blob": "821fe520b141d8c2245bcf75e3420acfc99edefe"
     },
     {
       "label": "BRH 물리 분석과 그림·CSV·재현 스크립트",
       "path": "beam_review/BRH_gap20-80_analysis.zip",
-      "bytes": 1574032,
-      "sha256": "eb69564fd533a1c11f0f14497b7246f24bac6bd1e1cc4b006ca7ae9d5dee6c4e",
-      "git_blob": "247ac211e77619b1edac60e28d954e0138f65d25"
+      "bytes": 1825772,
+      "sha256": "74f703b8d3bf8d33ef0c3768db456fdb834842769609b30b23f5f490c1ac71a9",
+      "git_blob": "92a82f5f62b903230435f4cabe09a04b4facbd3f"
     },
     {
       "label": "조건별 진행 요약 CSV",

@@ -156,13 +156,41 @@ Ar 20 mTorr, 350 K, 상부 250 V peak·13.56 MHz, 하부 접지 조건에서 간
 
 전체 상부 출사 3,570,302건과 왕복 끝점을 대조했다. 시작점이 누락된 337건의 총에너지는 K₁−ΔK로 역산하고 축방향 통계에서는 제외했다. ΔK = W + ΔK충돌의 최대 잔차는 1.11 × 10⁻¹⁰ eV 미만이다. UID 재표집의 2.5–97.5 백분위는 독립 시드나 수치해상도 오차를 포함하지 않는다.
 
-> 현 기록은 왕복별 충돌 수와 합산 에너지 변화를 제공한다. 개별 Ar 충돌 순번별 변화에는 별도 충돌 시각·종류·직전과 직후 속도의 기록이 필요하다. BRH 가열 최대점 검증에는 위상과 초기 에너지를 맞춘 비교군과 독립 반복 검증이 우선이다.
+> 현 기록은 왕복별 충돌 수와 합산 에너지 변화를 제공한다. 개별 Ar 충돌 순번별 변화에는 별도 충돌 시각·종류·직전과 직후 속도의 기록이 필요하다. 다음 쪽에서 위상과 초기 에너지를 맞춘 비교 결과를 제시한다.
 
 연결 자료 &nbsp; [return_groups](data/return_groups.csv) · [candidate_matched](data/candidate_matched.csv) · [sheath_proxy](data/sheath_proxy.csv) · [checks](data/checks.csv)
 
+## 7. 비슷한 조건으로 출사한 전자와 비교하면
+
+**출사 상태를 맞추면 반복 왕복의 추가 가열은 뚜렷하지 않다.**
+
+무충돌 1T가 두 번 이어진 각 구간에서 **정확히 두 번째 왕복**을 골랐다. 대조군도 현재 왕복이 무충돌 1T이고 직전 왕복이 측정돼 있어야 한다. 다만 직전에는 두 조건을 함께 충족하지 않았고, 기록 중 무충돌 1T를 연속으로 보인 적이 없는 다른 전자로 한정했다.
+
+![왼쪽의 한 점은 출사 상태가 비슷한 두 전자의 왕복 한 쌍이다. 점선 위에서는 반복한 전자가 더 큰 일을 받았다. 오른쪽 막대는 고정된 쌍을 10,000회 재표집해 얻은 2.5–97.5 백분위다.](figures/control.png)
+
+왼쪽의 한 점은 출사 상태가 비슷한 두 전자의 왕복 한 쌍이다. 점선 위에서는 반복한 전자가 더 큰 일을 받았다. 오른쪽 막대는 고정된 쌍을 10,000회 재표집해 얻은 2.5–97.5 백분위다.
+
+| 간격 | 비교 가능 | 두 번째 왕복 | 대조 왕복 | 평균 차이 | 재표집 범위 |
+| --- | --- | --- | --- | --- | --- |
+| 45 mm | 33 / 33 | +0.300 | +0.334 | −0.034 | −0.276~+0.218 |
+| 50 mm | 62 / 63 | +0.135 | +0.234 | −0.099 | −0.395~+0.188 |
+| 55 mm | 22 / 22 | +0.525 | +0.314 | +0.210 | −0.427~+0.828 |
+
+단위는 eV/왕복이다. 50 mm에서 출사 상태를 맞추기 전에는 두 번째 왕복 63회의 평균이 +0.098 eV, 대조 후보 1,037회의 평균이 −0.076 eV였다. 짝을 맞춘 뒤에는 **62쌍 중 30쌍**에서만 두 번째 왕복의 일이 더 컸다. 세 간격 모두 평균 차이의 재표집 범위가 0을 포함한다.
+
+### 해석할 수 있는 범위
+
+출사 위상 차이 0.025 T, 축방향 에너지 차이 0.25 eV, 총에너지 차이 0.50 eV 이내에서 중복 없이 짝지었다. 50 mm의 실제 평균 절대 차이는 0.0056 T, 0.046 eV, 0.092 eV다. 허용폭을 절반과 두 배로 바꿔도 평균 차이는 각각 −0.139, −0.113 eV이고 재표집 범위는 모두 0을 포함했다.
+
+> 두 번째 출사 상태에는 이미 첫 왕복의 효과가 반영돼 있다. 이 비교는 같은 상태에서 시작한 이번 왕복의 일만 묻는다. 앞선 왕복이 특정 위상으로 전자를 모으는 효과나 전체 방전의 BRH 기여량을 추정하지 않는다. 직전 왕복이 관측되지 않은 대조군까지 허용하면 차이가 −0.317 eV로 달라져 대조군 선택에도 민감하다.
+
+연결 자료 &nbsp; [control_sensitivity](data/control_sensitivity.csv) · [control_pairs](data/control_pairs.csv) · [strict_pairs](data/strict_pairs.csv)
+
 ## 원자료와 재현 방법
 
-분석일은 2026-12-16이다. [원자료 고정본](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/ff5dc6b9032635023997638547323f45127429ec/results/261124_BRH_gap20-80_step5/README.md)과 [소스 및 초기화 기록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/ff5dc6b9032635023997638547323f45127429ec/results/261124_BRH_gap20-80_step5/run.json)을 사용했다. 분석 ZIP에는 파생 표 15개, 그림 4개, 이 문서와 PDF, 재현용 스크립트 4개가 있다. 원본 PIC 산출물은 원래 간격별 폴더에서 받는다.
+분석일은 2026-12-16이다. [원자료 고정본](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/ff5dc6b9032635023997638547323f45127429ec/results/261124_BRH_gap20-80_step5/README.md)과 [소스 및 초기화 기록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/ff5dc6b9032635023997638547323f45127429ec/results/261124_BRH_gap20-80_step5/run.json)을 사용했다. 분석 ZIP에는 파생 표 17개, 그림 5개, 이 문서와 PDF, 재현용 스크립트 5개가 있다. 원본 PIC 산출물은 원래 간격별 폴더에서 받는다.
+
+출사 조건의 비교는 기존 자료를 이용한 탐색적 분석이다. 대조군 UID당 한 번만 사용하며, 허용폭 안에서 짝의 수를 최대화한 뒤 세 차이를 각 허용폭으로 나눈 제곱합이 최소가 되도록 배정한다. 전기장 일은 배정에 사용하지 않았다. observed_previous는 직전 왕복을 기록한 경우다. all_isolated는 이 조건만 풀었다. 후자의 50 mm 평균 차이는 −0.317 eV이며 재표집 범위는 −0.622~−0.018 eV다. 대조군의 이력 조건에 따라 결론이 달라질 수 있고, 재표집은 짝 선택의 불확실성을 포함하지 않는다. 궤적을 사후에 골랐으므로 인과효과를 판정할 수 없다.
 
 상부 1T 무충돌 조건은 탄성·여기·이온화가 모두 0회이며 이전 왕복의 끝과 다음 왕복의 시작이 같은 UID에서 이어져야 한다. [허용폭 비교](data/thresholds.csv)의 all은 두 시각을 직접 연결한 비교용 집계다. 원래 충돌 포함 후보는 중간에 유효 반전이 없는 통과로도 계수가 초기화되는 코드의 consecutive_returns를 적용한다. 따라서 50 mm에서 전자는 355건, 후자는 323건이다. 또 충돌 포함 323건 중 해당 왕복이 무충돌인 120건과 앞 왕복까지 무충돌인 64건을 구분한다.
 
@@ -170,17 +198,18 @@ Ar 20 mTorr, 350 K, 상부 250 V peak·13.56 MHz, 하부 접지 조건에서 간
 
 각 구간 처음 두 회의 합과 두 번째 이후 왕복 평균에 대해 UID를 각각 10,000회와 4,000회 복원 추출했다. 시드와 격자 오차, 시간 상관, 선택 조건의 민감도는 이 범위에 포함되지 않는다. 전력 변동량은 [기존 40 RF 변동 지표](../collisionfree_review/README.md)를 인용했다.
 
-Python 3.11 이상, NumPy, pandas, Matplotlib와 한글 글꼴 환경에서 이 폴더를 기준으로 실행한다. 첫 번째 인수는 기존 결과 폴더다. 파일 목록과 ZIP 내부 명세의 해시를 확인하고 전체 1,000 RF 분할본을 간격당 한 번만 읽는다.
+Python 3.11 이상, NumPy, pandas, SciPy, Matplotlib와 한글 글꼴 환경에서 이 폴더를 기준으로 실행한다. 첫 번째 인수의 ..는 기존 결과 폴더다. 파일 목록과 ZIP 내부 명세의 해시를 확인하고 전체 1,000 RF 분할본만 집계한다.
 
 ~~~bash
 python beam_review.py .. derived
 python reflection_review.py .. derived
 python work_by_phase.py derived
 python beam_figures.py derived figures
+python control_review.py .. derived figures
 ~~~
 
 전체 자료 목록은 다음과 같다. 공란은 표본이 없거나 해당 요약량을 정의할 수 없는 경우다.
 
-[candidate_matched](data/candidate_matched.csv) · [checks](data/checks.csv) · [first_exit](data/first_exit.csv) · [gap](data/gap.csv) · [k2_collision](data/k2_collision.csv) · [matched_k3](data/matched_k3.csv) · [pair_balance](data/pair_balance.csv) · [phase](data/phase.csv) · [phase_balance](data/phase_balance.csv) · [reflection_work](data/reflection_work.csv) · [return_groups](data/return_groups.csv) · [sheath_proxy](data/sheath_proxy.csv) · [sheath_sensitivity](data/sheath_sensitivity.csv) · [strict_pairs](data/strict_pairs.csv) · [thresholds](data/thresholds.csv)
+[candidate_matched](data/candidate_matched.csv) · [checks](data/checks.csv) · [control_pairs](data/control_pairs.csv) · [control_sensitivity](data/control_sensitivity.csv) · [first_exit](data/first_exit.csv) · [gap](data/gap.csv) · [k2_collision](data/k2_collision.csv) · [matched_k3](data/matched_k3.csv) · [pair_balance](data/pair_balance.csv) · [phase](data/phase.csv) · [phase_balance](data/phase_balance.csv) · [reflection_work](data/reflection_work.csv) · [return_groups](data/return_groups.csv) · [sheath_proxy](data/sheath_proxy.csv) · [sheath_sensitivity](data/sheath_sensitivity.csv) · [strict_pairs](data/strict_pairs.csv) · [thresholds](data/thresholds.csv)
 
-[beam_figures.py](beam_figures.py) · [beam_review.py](beam_review.py) · [reflection_review.py](reflection_review.py) · [work_by_phase.py](work_by_phase.py)
+[beam_figures.py](beam_figures.py) · [beam_review.py](beam_review.py) · [control_review.py](control_review.py) · [reflection_review.py](reflection_review.py) · [work_by_phase.py](work_by_phase.py)

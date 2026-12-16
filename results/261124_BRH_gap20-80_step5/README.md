@@ -2,7 +2,7 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF)
 
-**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH · gap20/25/30/35/40/45/50/55/60/65/70/75/80 mm** · 보고서 갱신 2026-12-16T15:43:25+09:00
+**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH · gap20/25/30/35/40/45/50/55/60/65/70/75/80 mm** · 보고서 갱신 2026-12-16T15:49:33+09:00
 
 승인된 20–80 mm(5 mm 간격) 스캔의 모든 조건이 종료되었습니다. 20·25 mm는 전자 소멸, 30–80 mm는 각각 측정 1,000 RF 상한·전체 수렴 기준 미충족입니다. 80 mm의 최종 저장점은 누적 3,200 RF, 측정 RF 2201–3200입니다. 종료된 조건을 재계산하지 않고 미완료 체크포인트에서 이어갔으며 기존 물리 소스·수렴 기준·측정 상한을 유지했습니다. 100·120 mm는 중단 상태를 유지하고, 승인되지 않은 47.5·52.5 mm는 실행하지 않았습니다. 복구 이전 개별 native 블록이 없어 복원한 누적 평균·원시 counts와 재개 후 블록의 변동 지표를 구분합니다. 기본 1T 후보 표는 충돌을 포함하므로 별도 무충돌 연속 왕복 분석과 대상을 구분합니다. 최종 무충돌 보조 분석:전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다.
 
@@ -59,9 +59,9 @@
 
 ## 반복 왕복과 전자 순가열
 
-[물리 해석과 표 15개](beam_review/README.md) · [PDF 보고서](beam_review/BRH_gap20-80_beam.pdf)
+[물리 해석과 표 17개](beam_review/README.md) · [PDF 보고서](beam_review/BRH_gap20-80_beam.pdf)
 
-50 mm에서 약 1 RF의 무충돌 연속 왕복 63개 구간을 검출했습니다. 처음 두 번 모두 가열된 구간은 15개, 전기장 일의 부호가 바뀐 구간은 36개입니다. 45·50 mm의 전체 전자 순전력은 27.620·27.586 W/m²로 차이가 블록 변동보다 작습니다. BRH 순가열 최대점은 미확정입니다.
+50 mm에서 약 1 RF의 무충돌 연속 왕복 63개 구간을 검출했습니다. 처음 두 번 모두 가열된 구간은 15개, 전기장 일의 부호가 바뀐 구간은 36개입니다. 출사 상태를 맞춘 62쌍에서 두 번째 왕복의 평균 일과 대조 왕복의 차이는 −0.099 eV이며 재표집 범위에 0이 포함됩니다. 45·50 mm의 전체 전자 순전력은 27.620·27.586 W/m²로 차이가 블록 변동보다 작습니다. BRH 순가열 최대점은 미확정입니다.
 
 ![각 1,000 RF 측정 구간. 무충돌 반복 관측 수와 전체 전자의 전기장 일, 면적당 전자 수 및 전자당 한 주기의 에너지를 비교했습니다.](beam_review/figures/gap.png)
 
@@ -233,8 +233,8 @@
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
-| BRH 전자 에너지 및 왕복 분석 PDF | [BRH_gap20-80_beam.pdf](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/beam_review/BRH_gap20-80_beam.pdf) | 1.05 MiB |
-| BRH 물리 분석과 그림·CSV·재현 스크립트 | [BRH_gap20-80_analysis.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/beam_review/BRH_gap20-80_analysis.zip) | 1.50 MiB |
+| BRH 전자 에너지 및 왕복 분석 PDF | [BRH_gap20-80_beam.pdf](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/beam_review/BRH_gap20-80_beam.pdf) | 1.18 MiB |
+| BRH 물리 분석과 그림·CSV·재현 스크립트 | [BRH_gap20-80_analysis.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/beam_review/BRH_gap20-80_analysis.zip) | 1.74 MiB |
 | 조건별 진행 요약 CSV | [summary.csv](summary.csv) | 2.9 KiB |
 | 공통 설정 | [config.json](config.json) | 10.7 KiB |
 | 수렴·중단 기준 | [criteria.json](criteria.json) | 2.3 KiB |
