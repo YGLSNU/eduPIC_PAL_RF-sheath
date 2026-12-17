@@ -14,7 +14,7 @@
 
 | 실행일 KST | 실행 / 바꾼 조건 | 주요 조건 | 상태 | 결과 |
 |---|---|---|---|---|
-| 2026-11-26 | **261126_PSR_gap15_f60_V150**<br>PSR/VI · 15 mm · 60 MHz · 150 V peak | 20 mTorr · 15 mm · 150 V peak | 계산 중 | [보고서·그림·파일](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/README.md) |
+| 2026-11-26 | **261126_PSR_gap15_f60_V150**<br>PSR/VI · 15 mm · 60 MHz · 150 V peak | 20 mTorr · 15 mm · 150 V peak | 측정 상한·기준 미충족 | [보고서·그림·파일](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/README.md) |
 
 각 보고서 첫 화면에서 조건표·평균 구간·종료 이유를 확인할 수 있습니다. 소멸·미완료는 정상 방전의 통계 수렴과 다르게 표시합니다.
 
