@@ -486,7 +486,7 @@
     "branch": "results/20mTorr-60MHz-topRF",
     "date": "2026-11-26",
     "title": "PSR·VI harmonics · gap15 mm · 60MHz · 150V",
-    "status": "running",
+    "status": "measurement_limit_reached",
     "changed_conditions": "PSR/VI · 15 mm · 60 MHz · 150 V peak",
     "conditions": {
       "gas": "Ar",
@@ -504,6 +504,6 @@
       "surface_model": "흡수벽, SEE/재료반사 없음; Ar optical-depth electron MCC, Ar+ elastic MCC; binary Coulomb 없음",
       "geometry": "1D3V 동일면적 정전 PIC/MCC; A_sim=1cm², A_eff 미제공; 회로/self-bias/측벽 없음"
     },
-    "summary": "누적 RF 4,002, 측정 980 RF. 측정 진행 중이며 이 보고서는 완결된 블록까지만 포함합니다. 전자 순전력은 165.669 W/m², 2–64차 복소 평균 전류의 THD는 5.922%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다."
+    "summary": "누적 RF 4,022, 측정 1,000 RF. 측정 1,000 RF 상한에서 종료했습니다. 지정한 수렴 조건이 모두 충족되지는 않았습니다. 전자 순전력은 165.624 W/m², 2–64차 복소 평균 전류의 THD는 5.924%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다."
   }
 ]
