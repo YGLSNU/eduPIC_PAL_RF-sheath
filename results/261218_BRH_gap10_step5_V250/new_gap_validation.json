@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "run_id": "261218_BRH_gap10_step5_V250",
+  "gap_mm": 10,
+  "RF_cycles": 1,
+  "source_SHA256": "56f17f3374fa130237c1fc0724e8e00db9cd9d089b42c9629c343c8095ee5edd",
+  "header_SHA256": "01386a6acae318458b431f66c38e8d0eb004cc06aece551daedf70d768362d6d",
+  "native_byte_identity": {
+    "picdata.bin": true,
+    "conv.dat": true,
+    "particle_balance.csv": true,
+    "ne_xt.dat": true,
+    "ni_xt.dat": true,
+    "ioniz_xt.dat": true,
+    "powere_xt.dat": true
+  },
+  "numeric_validation_before_and_after_lossless_storage": {
+    "passed": true,
+    "finite_shapes": true,
+    "histogram_count_conservation": true,
+    "fieldwork_native_consistent": true,
+    "roundtrip_energy_ledger_max_eV": 2.7711166694643907e-13,
+    "native_stability": {
+      "omega_pe_dt": {
+        "value": 0.006,
+        "limit": 0.2
+      },
+      "dx_lambdaD": {
+        "value": 0.202,
+        "limit": 1.0
+      },
+      "nu_e_dt": {
+        "value": 0.0,
+        "limit": 0.05
+      },
+      "nu_i_dt": {
+        "value": 0.001,
+        "limit": 0.05
+      }
+    }
+  },
+  "compiler_flags": [
+    "g++",
+    "-std=c++11",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-DEDUPIC_GAP_M=0.010000000",
+    "-DEDUPIC_GRID_POINTS=161",
+    "-DEDUPIC_WEIGHT=112000.0"
+  ],
+  "checked_at_Asia_Seoul": "2026-12-18T17:12:57.926713+09:00",
+  "scope": "Separate one-RF validation at 10 mm, 60 MHz. Excluded from statistics. Exact restart tests at the same settings in diagnostics_validated.json."
+}

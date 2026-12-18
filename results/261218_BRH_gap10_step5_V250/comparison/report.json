@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "261218_BRH_gap10_step5_V250",
+  "branch": "results/20mTorr-60MHz-topRF",
+  "date": "2026-12-18",
+  "report_updated": "2026-12-18T17:19:53+09:00",
+  "conditions": {
+    "gas": "Ar",
+    "pressure_mTorr": 20,
+    "temperature_K": 350,
+    "frequency_MHz": 60.0,
+    "voltage_peak_V": [
+      250
+    ],
+    "gap_mm": [
+      10
+    ],
+    "steps_per_RF": 8000,
+    "grid_points": "10 mm (161)",
+    "weight": 112000,
+    "electrodes": "상부 x=L RF / 하부 x=0 접지",
+    "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
+  },
+  "source": {
+    "description": "60 MHz BRH · 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단",
+    "revision": "control SHA256 051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조",
+    "initialization": "13.56 MHz의 40 mm·250 V 기준 입자에서 분포 재표본·x 변환·시간 stagger 변환. gap별 초기 물리 밀도와 가중치 고정. 과도구간은 정상 측정에서 제외."
+  },
+  "related_links": [
+    {
+      "label": "전체 gap 진행·개별 결과",
+      "url": "../README.md"
+    },
+    {
+      "label": "진단 정의·수렴 기준",
+      "url": "../METHOD.md"
+    }
+  ],
+  "title": "Gap별 플라즈마 파라미터·전자별 BRH 후보 요약",
+  "status": "running",
+  "changed_conditions": "BRH · 250 V · 10 mm부터 5 mm 간격",
+  "report_directory": "results/261218_BRH_gap10_step5_V250/comparison",
+  "summary": "60 MHz, 250 V에서 10 mm까지 종료된 조건을 정리했습니다. 계산 중인 조건은 결과 표에서 제외합니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다.",
+  "measurement_note": "아래 gap별 RF 구간 표. 원래 측정 epoch만 사용; warmup·pilot·폐기된 epoch 제외.",
+  "sections": [
+    {
+      "id": "convergence",
+      "data_status": "partial",
+      "text": "| Gap mm | 상태 | 측정 RF 구간 | 배경 기준 | BRH 포함 전체 기준 |\n|---:|---|---|---|---|\n| [10](../10mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |\n\n배경 기준 충족과 BRH 통계 기준 충족은 별도입니다. 상한 종료를 수렴 완료로 표시하지 않습니다. 소멸·미측정 gap은 비교 그래프에서 0으로 채우지 않습니다.",
+      "images": []
+    },
+    {
+      "id": "density",
+      "data_status": "partial",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md)",
+      "images": []
+    },
+    {
+      "id": "heating",
+      "data_status": "partial",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md)",
+      "images": []
+    },
+    {
+      "id": "fields",
+      "data_status": "partial",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md)",
+      "images": []
+    },
+    {
+      "id": "ionization",
+      "data_status": "partial",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md)",
+      "images": []
+    },
+    {
+      "id": "distributions",
+      "data_status": "partial",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md)",
+      "images": []
+    },
+    {
+      "id": "walls",
+      "data_status": "partial",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md)",
+      "images": []
+    },
+    {
+      "id": "power",
+      "data_status": "partial",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md)",
+      "images": []
+    }
+  ],
+  "downloads": [
+    {
+      "label": "gap별 파라미터 CSV",
+      "path": "data/gap_parameters.csv",
+      "bytes": 157,
+      "sha256": "a795e5392bef7e5b6d67efccb56fddf81e4373742dbfc27c8cb9bf6760633802",
+      "git_blob": "f17913edf50f9587961466b646f0565d52004524"
+    },
+    {
+      "label": "계획 gap 전체 상태 CSV",
+      "path": "data/gap_status.csv",
+      "bytes": 121,
+      "sha256": "d24be56483bfd3e8f2c27bf7b7dcb7e1a3f206f4ed46557d6a20c92374a8c392",
+      "git_blob": "de75cec66b34430286b05c2b99f7a4d8d7cbcd71"
+    },
+    {
+      "label": "전자별 횟수·episode 에너지·선택 궤적 CSV 모음",
+      "path": "261218_BRH_comparison.zip",
+      "bytes": 1120,
+      "sha256": "8523baeb87c24b95edd38f2fb08e145c6618f45f2dbeeeec9cf29025387e53f7",
+      "git_blob": "4cfe3a2d0d449f988190007e85bc4db85e01fb46"
+    },
+    {
+      "label": "원자료 구간·SHA·에너지 장부 검증",
+      "path": "analysis_provenance.json",
+      "bytes": 694,
+      "sha256": "75422202509ea4608615302a13fb76d1cba73bdfea2f316941dd7fb9ef3520fb",
+      "git_blob": "214a839b744c77c3d387bd10de2f8bd37d89928a"
+    }
+  ]
+}

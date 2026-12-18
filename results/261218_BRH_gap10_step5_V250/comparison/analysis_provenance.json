@@ -1,0 +1,22 @@
+{
+  "analysis_script_sha256": "97fc379041ba708a0505c6ae3d33cf2e965dd9ac2435b48976834bdfd6c990e9",
+  "snapshots": [],
+  "conditions": {
+    "gas": "Ar",
+    "pressure_mTorr": 20,
+    "temperature_K": 350,
+    "frequency_MHz": 60.0,
+    "voltage_peak_V": [
+      250
+    ],
+    "gap_mm": [
+      10
+    ],
+    "steps_per_RF": 8000,
+    "grid_points": "10 mm 161",
+    "weight": 112000,
+    "electrodes": "상부 x=L RF / 하부 x=0 접지",
+    "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
+  },
+  "control_source_SHA256": "051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8"
+}
