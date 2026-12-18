@@ -505,5 +505,44 @@
       "geometry": "1D3V 동일면적 정전 PIC/MCC; A_sim=1cm², A_eff 미제공; 회로/self-bias/측벽 없음"
     },
     "summary": "누적 RF 4,022, 측정 1,000 RF. 측정 1,000 RF 상한에서 종료했습니다. 지정한 수렴 조건이 모두 충족되지는 않았습니다. 전자 순전력은 165.624 W/m², 2–64차 복소 평균 전류의 THD는 5.924%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다."
+  },
+  {
+    "id": "261218_BRH_gap10_step5_V250",
+    "branch": "results/20mTorr-60MHz-topRF",
+    "date": "2026-12-18",
+    "title": "60 MHz BRH · 250 V · 간극 스캔",
+    "status": "running",
+    "changed_conditions": "BRH · 250 V · 10 mm부터 5 mm 간격",
+    "conditions": {
+      "gas": "Ar",
+      "pressure_mTorr": 20,
+      "temperature_K": 350,
+      "frequency_MHz": 60.0,
+      "voltage_peak_V": [
+        250
+      ],
+      "gap_mm": [
+        10
+      ],
+      "steps_per_RF": 8000,
+      "grid_points": "10 mm (161)",
+      "weight": 112000,
+      "electrodes": "상부 x=L RF / 하부 x=0 접지",
+      "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
+    },
+    "cases": [
+      {
+        "gap_mm": 10,
+        "voltage_V": 250,
+        "status": "extinguished",
+        "total_rf": 106,
+        "measurement_rf": 0,
+        "ne_mean_m3": null,
+        "path": "10mm/README.md"
+      }
+    ],
+    "scan_parameter": "gap_mm",
+    "comparison_path": "comparison/README.md",
+    "summary": "60 MHz, 250 V에서 10 mm까지 종료된 조건을 정리했습니다. 계산 중인 조건은 결과 표에서 제외합니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다."
   }
 ]
