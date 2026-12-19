@@ -14,7 +14,7 @@
 
 | 실행일 KST | 실행 / 바꾼 조건 | 주요 조건 | 상태 | 결과 |
 |---|---|---|---|---|
-| 2026-12-18 | **261218_BRH_gap10_step5_V250**<br>BRH · 250 V · 10 mm부터 5 mm 간격 | 20 mTorr · [10] mm · 250 V peak | 계산 중 | [보고서·그림·파일](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261218_BRH_gap10_step5_V250/README.md) |
+| 2026-12-18 | **261218_BRH_gap10_step5_V250**<br>BRH · 250 V · 10 mm부터 5 mm 간격 | 20 mTorr · [10, 15] mm · 250 V peak | 계산 중 | [보고서·그림·파일](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261218_BRH_gap10_step5_V250/README.md) |
 | 2026-11-26 | **261126_PSR_gap15_f60_V150**<br>PSR/VI · 15 mm · 60 MHz · 150 V peak | 20 mTorr · 15 mm · 150 V peak | 측정 상한·기준 미충족 | [보고서·그림·파일](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/README.md) |
 | 2026-11-24 | **261124_BRH_gap20-80_step5**<br>BRH · gap20/25/30/35/40/45/50/55/60/65/70/75/80 mm | 20 mTorr · [20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80] mm · 250 V peak | 측정 상한·기준 미충족 | [보고서·그림·파일](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md) |
 | 2026-11-23 | **261123_BRH_gap25-120**<br>BRH · gap25/30/40/50/60/80/100/120 mm | 20 mTorr · [25, 30, 40, 50, 60, 80, 100, 120] mm · 250 V peak | 체크포인트 중단 | [보고서·그림·파일](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261123_BRH_gap25-120/README.md) |
