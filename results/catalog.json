@@ -522,10 +522,11 @@
         250
       ],
       "gap_mm": [
-        10
+        10,
+        15
       ],
       "steps_per_RF": 8000,
-      "grid_points": "10 mm (161)",
+      "grid_points": "10 mm (161), 15 mm (721)",
       "weight": 112000,
       "electrodes": "상부 x=L RF / 하부 x=0 접지",
       "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
@@ -539,10 +540,19 @@
         "measurement_rf": 0,
         "ne_mean_m3": null,
         "path": "10mm/README.md"
+      },
+      {
+        "gap_mm": 15,
+        "voltage_V": 250,
+        "status": "criteria_met",
+        "total_rf": 3120,
+        "measurement_rf": 220,
+        "ne_mean_m3": 2.5907764023426724e+16,
+        "path": "15mm/README.md"
       }
     ],
     "scan_parameter": "gap_mm",
     "comparison_path": "comparison/README.md",
-    "summary": "60 MHz, 250 V에서 10 mm까지 종료된 조건을 정리했습니다. 계산 중인 조건은 결과 표에서 제외합니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다."
+    "summary": "60 MHz, 250 V에서 15 mm까지 종료된 조건을 정리했습니다. 계산 중인 조건은 결과 표에서 제외합니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다."
   }
 ]
