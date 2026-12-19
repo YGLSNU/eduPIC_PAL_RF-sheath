@@ -5,7 +5,7 @@
   "confirmation_gap_mm": null,
   "heating_peak_established": false,
   "reason": "continue",
-  "next_gap_mm": 15,
+  "next_gap_mm": 20,
   "completed": [
     {
       "gap_mm": 10,
@@ -16,6 +16,42 @@
       "terminal_time_KST": "2026-12-18T17:13:11.858936+09:00",
       "checkpoint_SHA256": "0292bc164005a09be35493e1c23ab2cacaf465f1ffb55a502cac901ecb6ad304",
       "usable_for_scan": false
+    },
+    {
+      "gap_mm": 15,
+      "status": "criteria_met",
+      "completed_RF": 3120,
+      "measured_RF": 220,
+      "grid_points": 721,
+      "terminal_time_KST": "2026-12-20T06:03:21.200154+09:00",
+      "checkpoint_SHA256": "f5c87de4a3fb0451135966db4777c747ca66324d9008bada73f935271d6171b4",
+      "usable_for_scan": true,
+      "all_upper_returns": 168779,
+      "distinct_return_UIDs": 20050,
+      "near_1T_returns": 21812,
+      "collisionfree_near_1T_returns": 9032,
+      "collisionfree_observed_runs_ge2": 791,
+      "collisionfree_returns_in_runs_ge2": 1697,
+      "collisionfree_second_plus_returns": 906,
+      "distinct_strict_UIDs": 773,
+      "strict_positive_net_runs": 608,
+      "strict_negative_net_runs": 183,
+      "strict_first_two_positive": 437,
+      "strict_mean_signed_work_eV": 1.0193541609573444,
+      "strict_negative_work_returns": 281,
+      "strict_sum_work_eV": 923.534869827354,
+      "RF_first": 2901,
+      "RF_last": 3120,
+      "ne_volume_m3": 2.5907764023426724e+16,
+      "Te_energy_equiv_eV": 1.2419339459026288,
+      "central_fraction_E_ge20eV": 0.004164742573739739,
+      "electron_field_power_Wm2": 362.8198702015117,
+      "electron_power_eV_per_particle_per_RF": 0.0971199011143947,
+      "ionization_volume_m3s": 3.6729110881964466e+21,
+      "background_criteria_passed": true,
+      "all_criteria_passed": true,
+      "collisionfree_near_1T_runs_ge2_per_1000_RF": 3595.4545454545455,
+      "strict_power_Wm2": 0.7231531160610738
     }
   ]
 }
