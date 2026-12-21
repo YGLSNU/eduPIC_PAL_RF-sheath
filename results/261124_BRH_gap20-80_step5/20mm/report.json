@@ -3,7 +3,7 @@
   "id": "261124_BRH_gap20-80_step5",
   "branch": "results/20mTorr-topRF",
   "date": "2026-11-24",
-  "report_updated": "2026-11-25T23:17:36+09:00",
+  "report_updated": "2026-12-21T15:30:04+09:00",
   "conditions": {
     "gas": "Ar",
     "pressure_mTorr": 20,
@@ -34,14 +34,14 @@
   "status": "extinguished",
   "changed_conditions": "BRH gap 20 mm",
   "report_directory": "results/261124_BRH_gap20-80_step5/20mm",
-  "summary": "RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니다. 정상 EEDF/BRH를 정의하지 않습니다. 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.",
+  "summary": "**[20 mm 그래프 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)\n\nRF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니다. 정상 EEDF/BRH를 정의하지 않습니다. 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.",
   "measurement_note": "아직 phase 측정 없음",
   "sections": [
     {
       "id": "convergence",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)  ·  `Particles` · `MeanDensity`",
       "images": [
         {
           "path": "figures/convergence.png",
@@ -100,6 +100,13 @@
     }
   ],
   "downloads": [
+    {
+      "label": "20 mm 그래프 데이터 · Excel (.xlsx)",
+      "path": "BRH_20mm.xlsx",
+      "bytes": 13468,
+      "sha256": "969cc2d12ca184029e38d026c4047816de9f43952f2a96d9094edd5a53ffac95",
+      "git_blob": "00320c5708706bef9c31fb2c0a991abc6ff7f38b"
+    },
     {
       "label": "저장된 실행 상태·실제 RF·종료 사유",
       "path": "status.json",

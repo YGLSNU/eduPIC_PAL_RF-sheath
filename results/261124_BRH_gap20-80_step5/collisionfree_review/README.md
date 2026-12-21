@@ -1,10 +1,16 @@
 # 무충돌 약1RF 연속 왕복과 signed 전력
 
+**[그래프 데이터 Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)** · [간극별 파일과 사용법](../origin/README.md)
+
+`Index`에서 **복사 범위**를 클릭한 뒤 `Ctrl+C`로 복사하고 Origin에 `Ctrl+V`로 붙여넣으세요. 선·점·막대 그래프는 2행부터, 행렬은 B2부터 값이 시작됩니다.
+
 기존 BRH 원자료를 다시 읽은 보조 분석입니다. 솔버·기존 수렴 기준·측정 상한·승인 gap은 변경하지 않습니다.
 
 종료된 측정 조건 중 관측 연속 구간 수 최대: 50 mm (63개). **BRH 순가열 최대점은 미확정입니다.**
 
 ![관측 수와 전력의 구분](collisionfree_gap_review.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `FreeRuns` · `FreeWork` · `RF_windows`
 
 | gap mm | 상태 | 측정 RF | 관측 연속 구간 ≥2 | 두 번째 이후 왕복 수 | 음의 field work 수 |
 |---:|---|---:|---:|---:|---:|

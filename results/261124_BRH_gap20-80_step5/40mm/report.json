@@ -3,7 +3,7 @@
   "id": "261124_BRH_gap20-80_step5",
   "branch": "results/20mTorr-topRF",
   "date": "2026-11-24",
-  "report_updated": "2026-11-25T23:17:36+09:00",
+  "report_updated": "2026-12-21T15:30:04+09:00",
   "conditions": {
     "gas": "Ar",
     "pressure_mTorr": 20,
@@ -42,14 +42,14 @@
   "status": "measurement_limit_reached",
   "changed_conditions": "BRH gap 40 mm",
   "report_directory": "results/261124_BRH_gap20-80_step5/40mm",
-  "summary": "기존 동일 조건 실행을 재사용합니다. 새 독립 seed 반복 계산이 아닙니다. Measurement cap reached; background/BRH criteria not all satisfied. Retain checkpoint for extension. 검출된 상부 기준 왕복 212801개, 고유 UID 15773개. 위상 반복 후보 488개(고유 UID 455개). 검출 왕복 중 후보 비율 0.229%. 후보의 평균 signed field work 4.257 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 0.9672 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.",
+  "summary": "**[40 mm 그래프 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)\n\n기존 동일 조건 실행을 재사용합니다. 새 독립 seed 반복 계산이 아닙니다. Measurement cap reached; background/BRH criteria not all satisfied. Retain checkpoint for extension. 검출된 상부 기준 왕복 212801개, 고유 UID 15773개. 위상 반복 후보 488개(고유 UID 455개). 검출 왕복 중 후보 비율 0.229%. 후보의 평균 signed field work 4.257 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 0.9672 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.",
   "measurement_note": "Measurement RF 603–1602 (1000 RF)",
   "sections": [
     {
       "id": "convergence",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `Particles` · `MeanDensity`",
       "images": [
         {
           "path": "figures/convergence.png",
@@ -61,7 +61,7 @@
       "id": "density",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `Density`",
       "images": [
         {
           "path": "figures/density.png",
@@ -73,7 +73,7 @@
       "id": "heating",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `Heat_e` · `Heat_i` · `Grid`",
       "images": [
         {
           "path": "figures/heating.png",
@@ -85,7 +85,7 @@
       "id": "fields",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `Potential` · `E_Field` · `Grid`",
       "images": [
         {
           "path": "figures/fields.png",
@@ -97,7 +97,7 @@
       "id": "ionization",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `MeanEnergy` · `Ionization` · `Grid`",
       "images": [
         {
           "path": "figures/ionization.png",
@@ -109,7 +109,7 @@
       "id": "distributions",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `EEPF` · `IonEnergy`",
       "images": [
         {
           "path": "figures/distributions.png",
@@ -121,7 +121,7 @@
       "id": "walls",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `WallFlux`",
       "images": [
         {
           "path": "figures/walls.png",
@@ -133,7 +133,7 @@
       "id": "power",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `Power`",
       "images": [
         {
           "path": "figures/power.png",
@@ -145,7 +145,7 @@
       "id": "bounce",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "검출된 상부 기준 왕복 212801개, 고유 UID 15773개. 위상 반복 후보 488개(고유 UID 455개). 검출 왕복 중 후보 비율 0.229%. 후보의 평균 signed field work 4.257 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 0.9672 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.",
+      "text": "검출된 상부 기준 왕복 212801개, 고유 UID 15773개. 위상 반복 후보 488개(고유 UID 455개). 검출 왕복 중 후보 비율 0.229%. 후보의 평균 signed field work 4.257 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 0.9672 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.\n\n[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `FlightHist` · `PhasePair` · `FlightWork` · `GroupWork` · `TurnPair` · `Streak` · `Path_x` · `Path_K` · `Path_W`",
       "images": [
         {
           "path": "figures/brh_returns.png",
@@ -166,7 +166,7 @@
       "id": "spatial_eepf",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `EEPF_x` · `Axial_x` · `EnergyBins` · `EEDF_log` · `EEDF_linear`",
       "images": [
         {
           "path": "figures/eepf_positions.png",
@@ -183,7 +183,7 @@
       "id": "instantaneous_work",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "",
+      "text": "[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx)  ·  `KickWork`",
       "images": [
         {
           "path": "figures/instantaneous_work.png",
@@ -194,6 +194,13 @@
     }
   ],
   "downloads": [
+    {
+      "label": "40 mm 그래프 데이터 · Excel (.xlsx)",
+      "path": "BRH_40mm.xlsx",
+      "bytes": 10491114,
+      "sha256": "afd2ec3fab360d3b860668a954d69c582b2fb2ac289dca071b0abebbdc3e45b4",
+      "git_blob": "5bd1b68d7845c578c2643cb33a55edb0d785de9b"
+    },
     {
       "label": "저장된 실행 상태·실제 RF·종료 사유",
       "path": "status.json",

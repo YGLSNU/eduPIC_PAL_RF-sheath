@@ -2,7 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md)
 
-**전자 소멸** · 원 실행일 2026-11-23 · 이번 스캔 등록일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap 25 mm** · 보고서 갱신 2026-11-25T23:17:36+09:00
+**전자 소멸** · 원 실행일 2026-11-23 · 이번 스캔 등록일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap 25 mm** · 보고서 갱신 2026-12-21T15:30:04+09:00
+
+**[25 mm 그래프 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)
 
 기존 동일 조건 실행을 재사용합니다. 새 독립 seed 반복 계산이 아닙니다. RF245에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니다. 정상 EEDF/BRH를 정의하지 않습니다. 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.
 
@@ -51,7 +53,7 @@
 
 ## 수렴·입자 수지
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `Particles` · `MeanDensity`
 
 ![저장된 이력 RF1–245. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.](figures/convergence.png)
 
@@ -59,7 +61,7 @@
 
 ## 밀도 공간분포
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `Density`
 
 ![Warmup snapshot RF 200–200 (transient, not stationary)](figures/density.png)
 
@@ -67,7 +69,7 @@ Warmup snapshot RF 200–200 (transient, not stationary)
 
 ## RF heating
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `Heat_e` · `Heat_i` · `Grid`
 
 ![Warmup snapshot RF 200–200 (transient, not stationary)](figures/heating.png)
 
@@ -75,7 +77,7 @@ Warmup snapshot RF 200–200 (transient, not stationary)
 
 ## 전위·전기장
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `Potential` · `E_Field` · `Grid`
 
 ![Warmup snapshot RF 200–200 (transient, not stationary)](figures/fields.png)
 
@@ -83,7 +85,7 @@ Warmup snapshot RF 200–200 (transient, not stationary)
 
 ## 평균 에너지·이온화
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `MeanEnergy` · `Ionization` · `Grid`
 
 ![Warmup snapshot RF 200–200 (transient, not stationary)](figures/ionization.png)
 
@@ -91,7 +93,7 @@ Warmup snapshot RF 200–200 (transient, not stationary)
 
 ## 에너지 분포
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `EEPF` · `IonEnergy`
 
 ![Warmup snapshot RF 200–200 (transient, not stationary); 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](figures/distributions.png)
 
@@ -99,7 +101,7 @@ Warmup snapshot RF 200–200 (transient, not stationary); 정규화된 서로 �
 
 ## 전극 flux·손실
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `WallFlux`
 
 ![Warmup snapshot RF 200–200 (transient, not stationary)](figures/walls.png)
 
@@ -107,7 +109,7 @@ Warmup snapshot RF 200–200 (transient, not stationary)
 
 ## 전력 전달·손실
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx)  ·  `Power`
 
 ![Warmup snapshot RF 200–200 (transient, not stationary); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](figures/power.png)
 
@@ -128,6 +130,7 @@ Warmup snapshot RF 200–200 (transient, not stationary); 이산 field work와 �
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
+| 25 mm 그래프 데이터 · Excel (.xlsx) | [BRH_25mm.xlsx](BRH_25mm.xlsx) | 3.20 MiB |
 | 저장된 실행 상태·실제 RF·종료 사유 | [status.json](status.json) | 1.6 KiB |
 | 표준 진단 원시 수치·이력: Warmup snapshot RF 200–200 (transient, not stationary) | [261123_25mm_core.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/261123_25mm_core.zip) | 3.54 MiB |
 | 입자 수 이력 CSV | [history.csv](history.csv) | 3.4 KiB |

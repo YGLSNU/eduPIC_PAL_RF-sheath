@@ -2,7 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md)
 
-**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap 75 mm** · 보고서 갱신 2026-11-26T23:05:08+09:00
+**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap 75 mm** · 보고서 갱신 2026-12-21T15:30:04+09:00
+
+**[75 mm 그래프 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)
 
 Measurement cap reached; background/BRH criteria not all satisfied. Retain checkpoint for extension. GitHub의 입자·UID·MCC optical depth·RNG 상태와 누적 원시 counts를 복원했습니다. 이전 개별 20RF native 행렬은 백업되지 않아 누적 평균/사건 통계는 합치되 블록 불확실도는 재개 후 구간에서 별도 평가합니다. 검출된 상부 기준 왕복 135918개, 고유 UID 17715개. 위상 반복 후보 1개(고유 UID 1개). 검출 왕복 중 후보 비율 0.001%. 후보의 평균 signed field work -4.764 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 -4.768 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.
 
@@ -51,7 +53,7 @@ Measurement cap reached; background/BRH criteria not all satisfied. Retain check
 
 ## 수렴·입자 수지
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `Particles` · `MeanDensity`
 
 ![저장된 이력 RF1–2800. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.](figures/convergence.png)
 
@@ -59,7 +61,7 @@ Measurement cap reached; background/BRH criteria not all satisfied. Retain check
 
 ## 밀도 공간분포
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `Density`
 
 ![Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty assessed separately after resume](figures/density.png)
 
@@ -67,7 +69,7 @@ Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty
 
 ## RF heating
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `Heat_e` · `Heat_i` · `Grid`
 
 ![Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty assessed separately after resume](figures/heating.png)
 
@@ -75,7 +77,7 @@ Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty
 
 ## 전위·전기장
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `Potential` · `E_Field` · `Grid`
 
 ![Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty assessed separately after resume](figures/fields.png)
 
@@ -83,7 +85,7 @@ Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty
 
 ## 평균 에너지·이온화
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `MeanEnergy` · `Ionization` · `Grid`
 
 ![Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty assessed separately after resume](figures/ionization.png)
 
@@ -91,7 +93,7 @@ Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty
 
 ## 에너지 분포
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `EEPF` · `IonEnergy`
 
 ![Last native block RF 2781–2800 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](figures/distributions.png)
 
@@ -99,7 +101,7 @@ Last native block RF 2781–2800 only (20 RF); pooled EEDF uses raw new histogra
 
 ## 전극 flux·손실
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `WallFlux`
 
 ![Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty assessed separately after resume](figures/walls.png)
 
@@ -107,7 +109,7 @@ Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty
 
 ## 전력 전달·손실
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `Power`
 
 ![Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty assessed separately after resume; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](figures/power.png)
 
@@ -116,6 +118,8 @@ Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty
 ## BRH 왕복·위상·에너지 진단
 
 검출된 상부 기준 왕복 135918개, 고유 UID 17715개. 위상 반복 후보 1개(고유 UID 1개). 검출 왕복 중 후보 비율 0.001%. 후보의 평균 signed field work -4.764 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 -4.768 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `FlightHist` · `PhasePair` · `FlightWork` · `GroupWork` · `TurnPair` · `Streak` · `Path_x` · `Path_K` · `Path_W`
 
 ![RF 1801–2800 (1000 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조.](figures/brh_returns.png)
 
@@ -131,7 +135,7 @@ RF 1801–2800 (1000 RF); exploratory diagnostics; 실제 전기장 회전 시�
 
 ## 위치별 EEPF·Ex 및 위상별 EEDF
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `EEPF_x` · `Axial_x` · `EnergyBins` · `EEDF_log` · `EEDF_linear`
 
 ![RF 1801–2800 (1000 RF); exploratory diagnostics; 전체 E와 Ex를 구분합니다. 각 위치에서 E<500eV 사건으로 정규화.](figures/eepf_positions.png)
 
@@ -143,7 +147,7 @@ RF 1801–2800 (1000 RF); exploratory diagnostics; 중앙10%의 위상별 EEDF.
 
 ## 순간 전기장 일 지도
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx)  ·  `KickWork`
 
 ![RF 1801–2800 (1000 RF); exploratory diagnostics; 순간 kick 에너지의 평균. 표준 heating의 <j>×<E>와 다릅니다.](figures/instantaneous_work.png)
 
@@ -160,6 +164,7 @@ RF 1801–2800 (1000 RF); exploratory diagnostics; 순간 kick 에너지의 평�
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
+| 75 mm 그래프 데이터 · Excel (.xlsx) | [BRH_75mm.xlsx](BRH_75mm.xlsx) | 17.28 MiB |
 | 저장된 실행 상태·실제 RF·종료 사유 | [status.json](status.json) | 12.1 KiB |
 | 표준 진단 원시 수치·이력: Measurement RF 1801–2800 (1000 RF); pre-resume aggregate restored; uncertainty assessed separately after resume | [261124_75mm_core.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/261124_75mm_core.zip) | 14.08 MiB |
 | 입자 수 이력 CSV | [history.csv](history.csv) | 50.9 KiB |

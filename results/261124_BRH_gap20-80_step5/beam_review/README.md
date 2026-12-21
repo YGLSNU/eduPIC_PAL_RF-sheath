@@ -1,5 +1,9 @@
 # BRH 왕복과 전자 가열의 간격 의존성
 
+**[그래프 데이터 Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)** · [간극별 파일과 사용법](../origin/README.md)
+
+`Index`에서 **복사 범위**를 클릭한 뒤 `Ctrl+C`로 복사하고 Origin에 `Ctrl+V`로 붙여넣으세요. 선·점·막대 그래프는 2행부터, 행렬은 B2부터 값이 시작됩니다.
+
 [PDF 보고서](BRH_gap20-80_beam.pdf) · [전체 간격 결과](../README.md) · [왕복 검출 방법](../METHOD.md) · [전자별 왕복 자료](../comparison/README.md)
 
 ## 1. 50 mm에서 반복 왕복이 가장 많았다
@@ -9,6 +13,8 @@
 Ar 20 mTorr, 350 K, 상부 250 V peak·13.56 MHz, 하부 접지 조건에서 간격을 5 mm씩 바꿨다. 상부에서 출발해 하부 쉬스에서 반사된 뒤 다시 상부로 돌아온 **1,669,453회**를 분석했다. 같은 전자가 충돌 없이 약 한 주기에 맞춰 두 번 이상 연속 왕복한 구간은 50 mm에서 가장 많았다.
 
 ![각 간격에서 1,000 RF씩 측정했다. 왼쪽 위는 추적 표본의 관측 구간 수다. 오른쪽 위와 아래 두 패널은 전체 전자 기준이다. 오른쪽 아래 세로축은 로그 눈금이다.](figures/gap.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Beam_gap`
 
 각 간격에서 1,000 RF씩 측정했다. 왼쪽 위는 추적 표본의 관측 구간 수다. 오른쪽 위와 아래 두 패널은 전체 전자 기준이다. 오른쪽 아래 세로축은 로그 눈금이다.
 
@@ -62,6 +68,8 @@ Ar 20 mTorr, 350 K, 상부 250 V peak·13.56 MHz, 하부 접지 조건에서 간
 
 ![위는 위상별 평균 밀도에서 구한 상부 쉬스 두께다. 아래 점은 두 번째 이후 무충돌 1T 왕복 64회의 전체 전기장 일이다. 점의 가로 위치는 왕복 끝의 상부 반사 시점이고 굵은 선은 해당 위상대의 평균이다.](figures/phase.png)
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Sheath_50` · `Reflection_50` · `PhaseMeans`
+
 위는 위상별 평균 밀도에서 구한 상부 쉬스 두께다. 아래 점은 두 번째 이후 무충돌 1T 왕복 64회의 전체 전기장 일이다. 점의 가로 위치는 왕복 끝의 상부 반사 시점이고 굵은 선은 해당 위상대의 평균이다.
 
 | 상부 반사 위상 | 횟수 | 양의 일 | 상부 접근·이탈 | 하부 접근·이탈 | 나머지 | 전체 일 |
@@ -83,6 +91,8 @@ Ar 20 mTorr, 350 K, 상부 250 V peak·13.56 MHz, 하부 접지 조건에서 간
 여기부터는 왕복 시간과 충돌 수를 제한하지 않았다. 전자마다 측정 중 처음 관측된 상부 출사를 k=0으로 잡았다. 왼쪽은 초기 에너지 구간별 도달률, 오른쪽은 그 단계까지 도달한 전자들의 평균 Kₖ − K₀다. 각 칸의 n은 도달한 표본 수다.
 
 ![50 mm, RF 1352–2351. 세로축은 총 운동에너지다. K₀ ≥ 24 eV인 49개는 그림에서 생략하고 전체 표와 CSV에 포함했다. k는 연속 왕복 순번이다. 한 왕복 중 기체와 여러 번 충돌할 수 있다.](figures/beam.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Reach_50` · `DeltaK_50` · `Reached_N` · `Beam_cells`
 
 50 mm, RF 1352–2351. 세로축은 총 운동에너지다. K₀ ≥ 24 eV인 49개는 그림에서 생략하고 전체 표와 CSV에 포함했다. k는 연속 왕복 순번이다. 한 왕복 중 기체와 여러 번 충돌할 수 있다.
 
@@ -106,6 +116,8 @@ Ar 20 mTorr, 350 K, 상부 250 V peak·13.56 MHz, 하부 접지 조건에서 간
 **45 → 55 mm에서 전기장이 더 많은 일을 해도 전자에 남는 에너지는 줄었다.**
 
 ![각 간격 안에서 세 번째 왕복까지 관측한 동일 전자들을 비교했다. 간격 간에는 서로 다른 표본이다. 여기에는 1T 밖의 왕복과 충돌이 있는 왕복이 모두 포함된다.](figures/matched.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Same_UID` · `Same_UID_k3`
 
 각 간격 안에서 세 번째 왕복까지 관측한 동일 전자들을 비교했다. 간격 간에는 서로 다른 표본이다. 여기에는 1T 밖의 왕복과 충돌이 있는 왕복이 모두 포함된다.
 
@@ -167,6 +179,8 @@ Ar 20 mTorr, 350 K, 상부 250 V peak·13.56 MHz, 하부 접지 조건에서 간
 무충돌 1T가 두 번 이어진 각 구간에서 **정확히 두 번째 왕복**을 골랐다. 대조군도 현재 왕복이 무충돌 1T이고 직전 왕복이 측정돼 있어야 한다. 다만 직전에는 두 조건을 함께 충족하지 않았고, 기록 중 무충돌 1T를 연속으로 보인 적이 없는 다른 전자로 한정했다.
 
 ![왼쪽의 한 점은 출사 상태가 비슷한 두 전자의 왕복 한 쌍이다. 점선 위에서는 반복한 전자가 더 큰 일을 받았다. 오른쪽 막대는 고정된 쌍을 10,000회 재표집해 얻은 2.5–97.5 백분위다.](figures/control.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Pair_50` · `Pair_error`
 
 왼쪽의 한 점은 출사 상태가 비슷한 두 전자의 왕복 한 쌍이다. 점선 위에서는 반복한 전자가 더 큰 일을 받았다. 오른쪽 막대는 고정된 쌍을 10,000회 재표집해 얻은 2.5–97.5 백분위다.
 

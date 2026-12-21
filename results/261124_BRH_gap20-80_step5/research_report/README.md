@@ -1,5 +1,9 @@
 # eduPIC BRH 시뮬레이션 결과 보고서 · 전극 간격에 따른 전자 왕복 공명과 가열
 
+**[그래프 데이터 Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)** · [간극별 파일과 사용법](../origin/README.md)
+
+`Index`에서 **복사 범위**를 클릭한 뒤 `Ctrl+C`로 복사하고 Origin에 `Ctrl+V`로 붙여넣으세요. 선·점·막대 그래프는 2행부터, 행렬은 B2부터 값이 시작됩니다.
+
 [PDF로 보기](BRH_report.pdf) · [편집용 Word](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/research_report/BRH_report.docx) · [기존 스캔 결과](../README.md) · [궤적 분석과 재현 자료](../beam_review/README.md)
 
 ## 1. 전극 간격에 따른 전자 왕복 공명과 가열
@@ -89,6 +93,8 @@ Ar 20 mTorr, 350 K의 평행평판 방전에서 상부 전극에 13.56 MHz, 250 
 
 ![속이 빈 점은 배경 기준 미충족 또는 누적 오차 평가가 제한된 간격이다. 중앙 10%는 0.45 ≤ x/L < 0.55이다. 고에너지 분율은 이 영역의 전체 에너지 히스토그램에서 20 eV 이상인 표본 비율이다.](discharge.png)
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Discharge`
+
 속이 빈 점은 배경 기준 미충족 또는 누적 오차 평가가 제한된 간격이다. 중앙 10%는 0.45 ≤ x/L < 0.55이다. 고에너지 분율은 이 영역의 전체 에너지 히스토그램에서 20 eV 이상인 표본 비율이다.
 
 40 → 70 mm에서 평균 전자 밀도는 1.286 → 2.002 × 10¹⁵ m⁻³로 증가했다. 같은 구간에서 중앙의 20 eV 이상 전자 표본 비율은 0.206%에서 0.060%로 낮아졌다. 입자 밀도가 높아져도 고에너지 전자의 상대적인 비중이 함께 커지지는 않았다.
@@ -109,6 +115,8 @@ Ar 20 mTorr, 350 K의 평행평판 방전에서 상부 전극에 13.56 MHz, 250 
 
 ![각 간격에서 1,000 RF씩 측정했다. 왼쪽 위는 추적 표본의 관측 구간 수다. 오른쪽 위와 아래 두 패널은 전체 전자 기준이다. 오른쪽 아래 세로축은 로그 눈금이다.](../beam_review/figures/gap.png)
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Beam_gap`
+
 각 간격에서 1,000 RF씩 측정했다. 왼쪽 위는 추적 표본의 관측 구간 수다. 오른쪽 위와 아래 두 패널은 전체 전자 기준이다. 오른쪽 아래 세로축은 로그 눈금이다.
 
 ### 같은 전력을 더 많은 전자가 나눠 받는다
@@ -126,6 +134,8 @@ Ar 20 mTorr, 350 K의 평행평판 방전에서 상부 전극에 13.56 MHz, 250 
 **전자는 양쪽 전극 근처에서 순에너지를 얻고 중앙 절반에서는 일부를 전기장에 돌려줬다.**
 
 ![50 mm의 RF 1352–2351을 200개 위상 구간으로 나눴다. 왼쪽은 전기장이 전자에 공급한 전력밀도다. 적색은 양수, 청색은 음수다. 오른쪽은 전자 충돌 이온화율이다. 점선은 고정 기준면이다. 색 범위를 넘는 값은 끝 색으로 표시했다.](phase.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Work_50` · `Ionization_50` · `Integrated_50`
 
 50 mm의 RF 1352–2351을 200개 위상 구간으로 나눴다. 왼쪽은 전기장이 전자에 공급한 전력밀도다. 적색은 양수, 청색은 음수다. 오른쪽은 전자 충돌 이온화율이다. 점선은 고정 기준면이다. 색 범위를 넘는 값은 끝 색으로 표시했다.
 
@@ -185,6 +195,8 @@ Ar 20 mTorr, 350 K의 평행평판 방전에서 상부 전극에 13.56 MHz, 250 
 
 ![위는 위상별 평균 밀도에서 구한 상부 쉬스 두께다. 아래쪽 점은 두 번째 이후 무충돌 1T 왕복 64회의 전체 전기장 일이다. 점의 가로 위치는 왕복 끝의 상부 반사 시점이고 굵은 선은 해당 위상대의 평균이다.](../beam_review/figures/phase.png)
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Sheath_50` · `Reflection_50` · `PhaseMeans`
+
 위는 위상별 평균 밀도에서 구한 상부 쉬스 두께다. 아래쪽 점은 두 번째 이후 무충돌 1T 왕복 64회의 전체 전기장 일이다. 점의 가로 위치는 왕복 끝의 상부 반사 시점이고 굵은 선은 해당 위상대의 평균이다.
 
 | 상부 반사 위상 | 횟수 | 양의 일 | 상부 접근·이탈 | 하부 접근·이탈 | 나머지 | 전체 일 |
@@ -206,6 +218,8 @@ Ar 20 mTorr, 350 K의 평행평판 방전에서 상부 전극에 13.56 MHz, 250 
 무충돌 1T가 두 번 이어진 각 구간에서 **정확히 두 번째 왕복**을 골랐다. 대조군도 현재 왕복이 무충돌 1T이고 직전 왕복이 측정돼 있어야 한다. 다만 직전에는 두 조건을 함께 충족하지 않았고, 기록 중 무충돌 1T를 연속으로 보인 적이 없는 다른 전자로 한정했다.
 
 ![왼쪽의 한 점은 출사 상태가 비슷한 두 전자의 왕복 한 쌍이다. 점선 위에서는 반복한 전자가 더 큰 일을 받았다. 오른쪽 막대는 고정된 쌍을 10,000회 재표집해 얻은 2.5–97.5 백분위다.](../beam_review/figures/control.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Pair_50` · `Pair_error`
 
 왼쪽의 한 점은 출사 상태가 비슷한 두 전자의 왕복 한 쌍이다. 점선 위에서는 반복한 전자가 더 큰 일을 받았다. 오른쪽 막대는 고정된 쌍을 10,000회 재표집해 얻은 2.5–97.5 백분위다.
 
@@ -233,6 +247,8 @@ Ar 20 mTorr, 350 K의 평행평판 방전에서 상부 전극에 13.56 MHz, 250 
 
 ![50 mm, RF 1352–2351. 세로축은 총 운동에너지다. K₀ ≥ 24 eV인 49개는 그림에서 생략하고 전체 표와 CSV에 포함했다. k는 연속 왕복 순번이다. 한 왕복 중 기체와 여러 번 충돌할 수 있다.](../beam_review/figures/beam.png)
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Reach_50` · `DeltaK_50` · `Reached_N` · `Beam_cells`
+
 50 mm, RF 1352–2351. 세로축은 총 운동에너지다. K₀ ≥ 24 eV인 49개는 그림에서 생략하고 전체 표와 CSV에 포함했다. k는 연속 왕복 순번이다. 한 왕복 중 기체와 여러 번 충돌할 수 있다.
 
 ### 두 왕복 동안 높은 초기 에너지군에서 충돌 손실이 커졌다
@@ -255,6 +271,8 @@ Ar 20 mTorr, 350 K의 평행평판 방전에서 상부 전극에 13.56 MHz, 250 
 **45 → 55 mm에서 전기장이 더 많은 일을 해도 전자에 남는 에너지는 줄었다.**
 
 ![각 간격 안에서 세 번째 왕복까지 관측한 동일 전자들을 비교했다. 간격 간에는 서로 다른 표본이다. 여기에는 1T 밖의 왕복과 충돌이 있는 왕복이 모두 포함된다.](../beam_review/figures/matched.png)
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Same_UID` · `Same_UID_k3`
 
 각 간격 안에서 세 번째 왕복까지 관측한 동일 전자들을 비교했다. 간격 간에는 서로 다른 표본이다. 여기에는 1T 밖의 왕복과 충돌이 있는 왕복이 모두 포함된다.
 

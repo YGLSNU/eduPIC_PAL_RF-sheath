@@ -2,7 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md)
 
-**전자 소멸** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap 20 mm** · 보고서 갱신 2026-11-25T23:17:36+09:00
+**전자 소멸** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap 20 mm** · 보고서 갱신 2026-12-21T15:30:04+09:00
+
+**[20 mm 그래프 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)
 
 RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니다. 정상 EEDF/BRH를 정의하지 않습니다. 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.
 
@@ -51,7 +53,7 @@ RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니�
 
 ## 수렴·입자 수지
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)  ·  `Particles` · `MeanDensity`
 
 ![저장된 이력 RF1–95. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.](figures/convergence.png)
 
@@ -100,6 +102,7 @@ RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니�
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
+| 20 mm 그래프 데이터 · Excel (.xlsx) | [BRH_20mm.xlsx](BRH_20mm.xlsx) | 13.2 KiB |
 | 저장된 실행 상태·실제 RF·종료 사유 | [status.json](status.json) | 1.5 KiB |
 | 입자 수 이력 CSV | [history.csv](history.csv) | 1.3 KiB |
 | 재시작 입자·동반 상태 (저장 RF 95; 보고서의 최신 RF와 다를 수 있음) | [261124_20mm_restart.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/261124_20mm_restart.zip) | 39.3 KiB |

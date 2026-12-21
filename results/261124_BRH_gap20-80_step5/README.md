@@ -2,7 +2,7 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF)
 
-**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH · gap20/25/30/35/40/45/50/55/60/65/70/75/80 mm** · 보고서 갱신 2026-12-16T20:20:51+09:00
+**측정 상한·기준 미충족** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH · gap20/25/30/35/40/45/50/55/60/65/70/75/80 mm** · 보고서 갱신 2026-12-21T15:30:04+09:00
 
 승인된 20–80 mm(5 mm 간격) 스캔의 모든 조건이 종료되었습니다. 20·25 mm는 전자 소멸, 30–80 mm는 각각 측정 1,000 RF 상한·전체 수렴 기준 미충족입니다. 80 mm의 최종 저장점은 누적 3,200 RF, 측정 RF 2201–3200입니다. 종료된 조건을 재계산하지 않고 미완료 체크포인트에서 이어갔으며 기존 물리 소스·수렴 기준·측정 상한을 유지했습니다. 100·120 mm는 중단 상태를 유지하고, 승인되지 않은 47.5·52.5 mm는 실행하지 않았습니다. 복구 이전 개별 native 블록이 없어 복원한 누적 평균·원시 counts와 재개 후 블록의 변동 지표를 구분합니다. 기본 1T 후보 표는 충돌을 포함하므로 별도 무충돌 연속 왕복 분석과 대상을 구분합니다. 최종 무충돌 보조 분석:전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다.
 
@@ -24,7 +24,7 @@
 
 상태와 그래프는 마지막 저장 자료이며 실시간 CPU 실행 화면은 아닙니다.
 
-[BRH 시뮬레이션 결과 보고서 · 13쪽](research_report/README.md) · [BRH 물리 분석 · 왕복 순번·초기 에너지·위상·충돌](beam_review/README.md) · [Gap별 파라미터·전자별 반복 가열 요약](comparison/README.md) · [BRH 진단·판정·재시작](METHOD.md) · [실행 코드와 명령](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/simulation/20mTorr-topRF/scripts/brh_scan/README.md)
+[간극 비교·빔 분석 Excel 다운로드 (4.1 MB)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx) · [간극별 Excel 13개와 사용법](origin/README.md) · [BRH 시뮬레이션 결과 보고서 · 13쪽](research_report/README.md) · [BRH 물리 분석 · 왕복 순번·초기 에너지·위상·충돌](beam_review/README.md) · [Gap별 파라미터·전자별 반복 가열 요약](comparison/README.md) · [BRH 진단·판정·재시작](METHOD.md) · [실행 코드와 명령](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/simulation/20mTorr-topRF/scripts/brh_scan/README.md)
 
 ## 조건별 결과
 
@@ -57,6 +57,18 @@
 | 전극 flux·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
 | 전력 전달·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
 
+## 그래프 데이터 · Excel
+
+**[간극 비교·빔 분석 통합 Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)** · [전체 파일 및 시트 찾기](origin/README.md)
+
+`Index`에서 **복사 범위**를 클릭한 뒤 `Ctrl+C`로 복사하고 Origin에 `Ctrl+V`로 붙여넣으세요. 선·점·막대 그래프는 2행부터, 행렬은 B2부터 값이 시작됩니다.
+
+**간극별 다운로드**
+
+[20 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx) · [25 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/25mm/BRH_25mm.xlsx) · [30 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/30mm/BRH_30mm.xlsx) · [35 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/35mm/BRH_35mm.xlsx) · [40 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/40mm/BRH_40mm.xlsx) · [45 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/45mm/BRH_45mm.xlsx) · [50 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx) · [55 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/55mm/BRH_55mm.xlsx) · [60 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/60mm/BRH_60mm.xlsx) · [65 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/65mm/BRH_65mm.xlsx) · [70 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/70mm/BRH_70mm.xlsx) · [75 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/75mm/BRH_75mm.xlsx) · [80 mm](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/80mm/BRH_80mm.xlsx)
+
+20 mm 파일은 소멸까지의 이력만, 25 mm 파일은 이력과 RF 200의 과도구간 진단을 제공합니다. 30–80 mm의 비교 분포는 측정 1,000 RF, 개별 중앙 EEPF와 이온 에너지 분포는 마지막 20 RF를 사용합니다.
+
 ## 전극 간격에 따른 전자 왕복 공명과 가열
 
 [BRH 결과 보고서](research_report/README.md) · [PDF](research_report/BRH_report.pdf) · [편집용 Word](research_report/BRH_report.docx) · [보고서와 분석 자료](research_report/BRH_materials.zip)
@@ -68,6 +80,8 @@
 [물리 해석과 표 17개](beam_review/README.md) · [PDF 보고서](beam_review/BRH_gap20-80_beam.pdf)
 
 50 mm에서 약 1 RF의 무충돌 연속 왕복 63개 구간을 검출했습니다. 처음 두 번 모두 가열된 구간은 15개, 전기장 일의 부호가 바뀐 구간은 36개입니다. 출사 상태를 맞춘 62쌍에서 두 번째 왕복의 평균 일과 대조 왕복의 차이는 −0.099 eV이며 재표집 범위에 0이 포함됩니다. 45·50 mm의 전체 전자 순전력은 27.620·27.586 W/m²로 차이가 블록 변동보다 작습니다. BRH 순가열 최대점은 미확정입니다.
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Beam_gap` · `Reach_50` · `DeltaK_50` · `Reached_N` · `Beam_cells`
 
 ![각 1,000 RF 측정 구간. 무충돌 반복 관측 수와 전체 전자의 전기장 일, 면적당 전자 수 및 전자당 한 주기의 에너지를 비교했습니다.](beam_review/figures/gap.png)
 
@@ -83,7 +97,7 @@
 
 ## 수렴·입자 수지
 
-
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `RF_density` · `RF_ratio`
 
 ![체적 평균 밀도·입자 수의 진행 이력. 안정화 과도구간 포함.](figures/progress.png)
 
@@ -97,6 +111,8 @@
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#밀도-공간분포) · [25 mm 기록](25mm/README.md#밀도-공간분포).
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Density`
+
 ![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/density.png)
 
 50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
@@ -108,6 +124,8 @@
 30–80 mm 항목별 상세: [30 mm](30mm/README.md#rf-heating) · [35 mm](35mm/README.md#rf-heating) · [40 mm](40mm/README.md#rf-heating) · [45 mm](45mm/README.md#rf-heating) · [50 mm](50mm/README.md#rf-heating) · [55 mm](55mm/README.md#rf-heating) · [60 mm](60mm/README.md#rf-heating) · [65 mm](65mm/README.md#rf-heating) · [70 mm](70mm/README.md#rf-heating) · [75 mm](75mm/README.md#rf-heating) · [80 mm](80mm/README.md#rf-heating)
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#rf-heating) · [25 mm 기록](25mm/README.md#rf-heating).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Heat_e` · `Heat_i` · `Grid`
 
 ![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/heating.png)
 
@@ -121,6 +139,8 @@
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전위전기장) · [25 mm 기록](25mm/README.md#전위전기장).
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Potential` · `E_Field` · `Grid`
+
 ![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/fields.png)
 
 50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
@@ -132,6 +152,8 @@
 30–80 mm 항목별 상세: [30 mm](30mm/README.md#평균-에너지이온화) · [35 mm](35mm/README.md#평균-에너지이온화) · [40 mm](40mm/README.md#평균-에너지이온화) · [45 mm](45mm/README.md#평균-에너지이온화) · [50 mm](50mm/README.md#평균-에너지이온화) · [55 mm](55mm/README.md#평균-에너지이온화) · [60 mm](60mm/README.md#평균-에너지이온화) · [65 mm](65mm/README.md#평균-에너지이온화) · [70 mm](70mm/README.md#평균-에너지이온화) · [75 mm](75mm/README.md#평균-에너지이온화) · [80 mm](80mm/README.md#평균-에너지이온화)
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#평균-에너지이온화) · [25 mm 기록](25mm/README.md#평균-에너지이온화).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `MeanEnergy` · `Ionization` · `Grid`
 
 ![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/ionization.png)
 
@@ -145,6 +167,8 @@
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#에너지-분포) · [25 mm 기록](25mm/README.md#에너지-분포).
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `EEPF` · `IonEnergy`
+
 ![50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](50mm/figures/distributions.png)
 
 50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
@@ -156,6 +180,8 @@
 30–80 mm 항목별 상세: [30 mm](30mm/README.md#전극-flux손실) · [35 mm](35mm/README.md#전극-flux손실) · [40 mm](40mm/README.md#전극-flux손실) · [45 mm](45mm/README.md#전극-flux손실) · [50 mm](50mm/README.md#전극-flux손실) · [55 mm](55mm/README.md#전극-flux손실) · [60 mm](60mm/README.md#전극-flux손실) · [65 mm](65mm/README.md#전극-flux손실) · [70 mm](70mm/README.md#전극-flux손실) · [75 mm](75mm/README.md#전극-flux손실) · [80 mm](80mm/README.md#전극-flux손실)
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전극-flux손실) · [25 mm 기록](25mm/README.md#전극-flux손실).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `WallFlux`
 
 ![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](50mm/figures/walls.png)
 
@@ -169,6 +195,8 @@
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#전력-전달손실) · [25 mm 기록](25mm/README.md#전력-전달손실).
 
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Power`
+
 ![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](50mm/figures/power.png)
 
 50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
@@ -180,6 +208,8 @@
 30–80 mm 항목별 상세: [30 mm](30mm/README.md#brh-왕복위상에너지-진단) · [35 mm](35mm/README.md#brh-왕복위상에너지-진단) · [40 mm](40mm/README.md#brh-왕복위상에너지-진단) · [45 mm](45mm/README.md#brh-왕복위상에너지-진단) · [50 mm](50mm/README.md#brh-왕복위상에너지-진단) · [55 mm](55mm/README.md#brh-왕복위상에너지-진단) · [60 mm](60mm/README.md#brh-왕복위상에너지-진단) · [65 mm](65mm/README.md#brh-왕복위상에너지-진단) · [70 mm](70mm/README.md#brh-왕복위상에너지-진단) · [75 mm](75mm/README.md#brh-왕복위상에너지-진단) · [80 mm](80mm/README.md#brh-왕복위상에너지-진단)
 
 20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](20mm/README.md#brh-왕복위상에너지-진단) · [25 mm 기록](25mm/README.md#brh-왕복위상에너지-진단).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `FlightHist` · `PhasePair` · `FlightWork` · `GroupWork` · `TurnPair` · `Streak` · `Path_x` · `Path_K` · `Path_W`
 
 ![50 mm 표시 예시 · RF 1352–2351 (1000 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조.](50mm/figures/brh_returns.png)
 
@@ -196,6 +226,8 @@
 ## 기본1T 반복 후보·EEDF의 gap 비교
 
 600RF 배경 안정화 뒤 수집한 측정 구간만 비교하며, 별도20RF pilot은 제외합니다. 단일gap이나 통계 중단 기준 전 자료만으로 BRH를 확정하지 않습니다. error bar는20/40RF 블록 불확실도 지표이며, 막대가 없는 점은 아직 블록 추정이 없습니다.
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Candidate` · `CandidateWork` · `CenterEEPF` · `CenterEx`
 
 ![검출 왕복 사건 중 기본1T 후보의 비율과 signed field work. 전체 전자의 BRH 밀도 분율이 아닙니다. 검은×는 전체 검출 왕복의 평균입니다.](figures/brh_gap_compare.png)
 
@@ -224,9 +256,13 @@
 
 전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다. [정의·표·원자료·한계](collisionfree_review/README.md).
 
-![전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다. [정의·표·원자료·한계](collisionfree_review/README.md).](collisionfree_review/collisionfree_gap_review.png)
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `FreeRuns` · `FreeWork` · `RF_windows`
 
-전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다. [정의·표·원자료·한계](collisionfree_review/README.md).
+[정의·표·원자료·한계](collisionfree_review/README.md)
+
+![전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다.](collisionfree_review/collisionfree_gap_review.png)
+
+전체 승인 gap 종료 후 원자료 재검토. 무충돌 약1RF 왕복이 관측상 연속2회 이상인 구간 수 최대는 50 mm입니다. 이 관측 수와 전체 전자 순전력·선택된 왕복의 signed 일을 구분하며 BRH 가열 peak는 미확정입니다.
 
 ## 읽는 기준
 
@@ -239,6 +275,7 @@
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
+| 간극 비교·빔 분석 데이터 · Excel (.xlsx) | [BRH_20-80mm.xlsx](BRH_20-80mm.xlsx) | 4.11 MiB |
 | BRH 연구 결과 보고서 PDF | [BRH_report.pdf](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/research_report/BRH_report.pdf) | 1.85 MiB |
 | 편집용 Word 결과 보고서 | [BRH_report.docx](research_report/BRH_report.docx) | 1.39 MiB |
 | BRH 결과 보고서와 분석표 20개·그림·코드 | [BRH_materials.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/research_report/BRH_materials.zip) | 5.19 MiB |
@@ -255,7 +292,7 @@
 | 복원 누적 자료·새 측정 합산 검증 | [recovery_pool_validated.json](recovery_pool_validated.json) | 529 B |
 | gap별 BRH 사건·에너지·불확실도 요약 CSV | [brh_gap_summary.csv](brh_gap_summary.csv) | 1.8 KiB |
 | 실행 소스·진단·설정·원본40mm 기준 입자 | [261124_BRH_source.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/261124_BRH_source.zip) | 2.87 MiB |
-| 무충돌 보조 분석 README.md | [README.md](collisionfree_review/README.md) | 3.3 KiB |
+| 무충돌 보조 분석 README.md | [README.md](collisionfree_review/README.md) | 3.9 KiB |
 | 무충돌 보조 분석 collisionfree_gap_summary.csv | [collisionfree_gap_summary.csv](collisionfree_review/collisionfree_gap_summary.csv) | 3.5 KiB |
 | 무충돌 보조 분석 analysis_provenance.json | [analysis_provenance.json](collisionfree_review/analysis_provenance.json) | 10.2 KiB |
 | 무충돌 보조 분석 collisionfree_gap_review.png | [collisionfree_gap_review.png](collisionfree_review/collisionfree_gap_review.png) | 115.7 KiB |
