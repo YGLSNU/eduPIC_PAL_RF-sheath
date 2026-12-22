@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "id": "261222_BRH_gap10-20_step1_V250",
+  "branch": "results/20mTorr-60MHz-topRF",
+  "date": "2026-12-22",
+  "report_updated": "2026-12-23T08:01:01+09:00",
+  "conditions": {
+    "gas": "Ar",
+    "pressure_mTorr": 20,
+    "temperature_K": 350,
+    "frequency_MHz": 60.0,
+    "voltage_peak_V": [
+      250
+    ],
+    "gap_mm": 11,
+    "steps_per_RF": 8000,
+    "grid_points": 529,
+    "weight": 112000,
+    "electrodes": "상부 x=L RF / 하부 x=0 접지",
+    "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
+  },
+  "source": {
+    "description": "60 MHz BRH · 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단",
+    "revision": "control SHA256 051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조",
+    "initialization": "60 MHz 12 mm RF 3020에서 양쪽 벽 부근을 보존하고 벌크를 변환했습니다. 초기 입자 SHA256 e36d2b483a89d386fd96bcf09512a3a61916129d3b6b276476714cdbc787e6fc."
+  },
+  "related_links": [
+    {
+      "label": "BRH 진단·판정 기준",
+      "url": "../METHOD.md"
+    }
+  ],
+  "title": "BRH · gap 11 mm · 250 V",
+  "status": "extinguished",
+  "changed_conditions": "BRH gap 11 mm",
+  "report_directory": "results/261222_BRH_gap10-20_step1_V250/11mm",
+  "summary": "RF 472에서 전자가 소멸했습니다. 정상 측정 구간이 없으므로 공진 지표를 산출하지 않았습니다. 아래의 분포와 전력은 소멸 전 과도 상태의 진단입니다.",
+  "measurement_note": "Warmup RF 400–400 (transient)",
+  "sections": [
+    {
+      "id": "convergence",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/convergence.png",
+          "caption": "저장된 이력 RF1–472. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다."
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/density.png",
+          "caption": "Warmup RF 400–400 (transient)"
+        }
+      ]
+    },
+    {
+      "id": "heating",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/heating.png",
+          "caption": "Warmup RF 400–400 (transient)"
+        }
+      ]
+    },
+    {
+      "id": "fields",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/fields.png",
+          "caption": "Warmup RF 400–400 (transient)"
+        }
+      ]
+    },
+    {
+      "id": "ionization",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/ionization.png",
+          "caption": "Warmup RF 400–400 (transient)"
+        }
+      ]
+    },
+    {
+      "id": "distributions",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/distributions.png",
+          "caption": "Warmup RF 400–400 (transient); 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다."
+        }
+      ]
+    },
+    {
+      "id": "walls",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/walls.png",
+          "caption": "Warmup RF 400–400 (transient)"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/power.png",
+          "caption": "Warmup RF 400–400 (transient); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다."
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "data_status": "unavailable",
+      "reason": "과도 상태의 신호는 마지막 진단 RF에 해당합니다. 왕복 통계와 정상 상태 EEDF는 제외했습니다.",
+      "images": [],
+      "title": "BRH 왕복·위상·에너지 진단"
+    }
+  ],
+  "downloads": [
+    {
+      "label": "저장된 실행 상태·실제 RF·종료 사유",
+      "path": "status.json",
+      "bytes": 2058,
+      "sha256": "6e14731280f7daab6cd15752b25c3399e4513a4bd1d0144f99577e66fe621af8",
+      "git_blob": "c5aba5a607f46e5c48500eb47fc18c9e18968c52"
+    },
+    {
+      "label": "초기 입자 상태와 변환 기록",
+      "path": "261222_11mm_initial.zip",
+      "bytes": 1296893,
+      "sha256": "a4e7434e6a5de7c588914e912ee602e34d2bda4780a79053cb2ab58fdd26780e",
+      "git_blob": "94b2420da05c6708f7615a732322e9e29f886a03"
+    },
+    {
+      "label": "표준 진단 원시 수치·이력: Warmup RF 400–400 (transient)",
+      "path": "261222_11mm_core.zip",
+      "bytes": 4866303,
+      "sha256": "80e972ef8caecdfcbdb1e0b2cb70a187375fb71281e4a88f056a1514f77bc565",
+      "git_blob": "ee02d5ef0f63a09cc792854715a1f2b30aa8e866"
+    },
+    {
+      "label": "입자 수 이력 CSV",
+      "path": "history.csv",
+      "bytes": 6907,
+      "sha256": "0feb2ba754346235f2f9e3a22b48733db53e2227f51c7fbcab4e34bb374b691d",
+      "git_blob": "b6d75988b46cd9353de108506921d25d9e5e86a7"
+    },
+    {
+      "label": "재시작 입자·동반 상태 (저장 RF 472; 보고서의 최신 RF와 다를 수 있음)",
+      "path": "261222_11mm_restart.zip",
+      "bytes": 90416,
+      "sha256": "5706f08d67d76d01e276ea176bd9e1e17ec374b29c74be8d3b36a2d841c0d150",
+      "git_blob": "894ad5037966478362c16811e248d794f35817a0"
+    },
+    {
+      "label": "재시작 파일 provenance",
+      "path": "restart_manifest.json",
+      "bytes": 189,
+      "sha256": "19a0e12f29cb0ba38c60fb5b06a944f722e257c3d4d0c9c92fed0f5ab4573e03",
+      "git_blob": "59717b4beac18f673bf4887a23299df1659d2c4c"
+    },
+    {
+      "label": "종료 상태와 측정값",
+      "path": "completed_result.json",
+      "bytes": 290,
+      "sha256": "9bec597e4592c98cd67fcd84e19cf86aa8aa88a0c8826403331b992c3c2b0331",
+      "git_blob": "952330184c7aaca2e3f6332fd09c46d35428400f"
+    }
+  ],
+  "metrics": [
+    [
+      "저장 체크포인트",
+      "RF 472"
+    ],
+    [
+      "정상 측정 누적",
+      "0 RF"
+    ],
+    [
+      "현재 단계",
+      "warmup"
+    ],
+    [
+      "안정성 확인",
+      "{\"passed\": false, \"available_RF\": 449, \"required_RF\": 600}"
+    ],
+    [
+      "진행 상태 갱신",
+      "2026-12-23T08:00:50.713662+09:00"
+    ],
+    [
+      "실제 격자 간격",
+      "20.83 µm"
+    ]
+  ]
+}

@@ -2,7 +2,6 @@
   "metric": "collisionfree_near_1T_runs_ge2_per_1000_RF",
   "stop": false,
   "pending": [
-    11,
     13,
     14,
     16,
@@ -26,6 +25,16 @@
       "grid_points": 161,
       "terminal_time_KST": "2026-12-18T17:13:11.858936+09:00",
       "checkpoint_SHA256": "0292bc164005a09be35493e1c23ab2cacaf465f1ffb55a502cac901ecb6ad304",
+      "usable_for_scan": false
+    },
+    {
+      "gap_mm": 11,
+      "status": "extinguished",
+      "completed_RF": 472,
+      "measured_RF": 0,
+      "grid_points": 529,
+      "terminal_time_KST": "2026-12-23T08:00:50.713662+09:00",
+      "checkpoint_SHA256": "47b39d926de3116c416b05ffa24620a06df9a51b4c8bd38be37c3d2dd875244b",
       "usable_for_scan": false
     },
     {
