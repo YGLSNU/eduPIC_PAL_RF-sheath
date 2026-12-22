@@ -1,0 +1,146 @@
+{
+  "measurement_blocks": [
+    "20mm/measurement_epoch1/RF003152-003171",
+    "20mm/measurement_epoch1/RF003172-003191",
+    "20mm/measurement_epoch1/RF003192-003211",
+    "20mm/measurement_epoch1/RF003212-003231",
+    "20mm/measurement_epoch1/RF003232-003251",
+    "20mm/measurement_epoch1/RF003252-003271",
+    "20mm/measurement_epoch1/RF003272-003291",
+    "20mm/measurement_epoch1/RF003292-003311",
+    "20mm/measurement_epoch1/RF003312-003331",
+    "20mm/measurement_epoch1/RF003332-003351",
+    "20mm/measurement_epoch1/RF003352-003371"
+  ],
+  "pooled_data_path": "20mm/brh_pooled_RF003371",
+  "first_RF": 3152,
+  "last_RF": 3371,
+  "measured_RF": 220,
+  "duration_s": 3.6666666718924296e-06,
+  "background_and_BRH_assessment": {
+    "passed": true,
+    "measurement_cycles": 220,
+    "completed_blocks": 11,
+    "particle_count_stationarity": {
+      "e": {
+        "block_mean_span": 0.006450118245997039,
+        "fitted_drift": 0.009557046585584369,
+        "passed": true
+      },
+      "i": {
+        "block_mean_span": 0.006348007219514299,
+        "fitted_drift": 0.0094057934329783,
+        "passed": true
+      },
+      "passed": true
+    },
+    "ready": true,
+    "background_passed": true,
+    "BRH": {
+      "powered_side_returns": 132046,
+      "candidate_returns": 450,
+      "distinct_return_UIDs": 22875,
+      "distinct_candidate_UIDs": 401,
+      "candidate_return_fraction": {
+        "estimate": 0.0034079033064235193,
+        "half_width": 0.0007446096196428152,
+        "first_last_change": 0.0008275463354413455,
+        "passed_data": true
+      },
+      "candidate_signed_work_eV": {
+        "estimate": 13.749413812991497,
+        "half_width": 1.047526567509552,
+        "first_last_change": 0.12395419743551095,
+        "passed_data": true
+      },
+      "fraction_tolerance": 0.005,
+      "work_tolerance_eV": 1.3749413812991498,
+      "fraction_passed": true,
+      "work_passed": true,
+      "passed": true,
+      "note": "Fractions are among detected complete powered-side round trips, not a density fraction. Block/40-RF estimates include dependence heuristically; rare-tail/model/grid error is separate."
+    },
+    "indicators": {
+      "mean_density_e": {
+        "relative_uncertainty_indicator": 0.0014631071220961326,
+        "first_last_half_relative_change": 0.00140032945191399,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 2.691998725781809e+16,
+        "half_width": 39386825083650.78
+      },
+      "density_profile_e": {
+        "relative_uncertainty_indicator": 0.0031724304866894717,
+        "first_last_half_relative_change": 0.0026144037092576313,
+        "tolerance": 0.03,
+        "passed": true
+      },
+      "mean_power_e": {
+        "relative_uncertainty_indicator": 0.003971473213210101,
+        "first_last_half_relative_change": 7.611513644099836e-06,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 19690.807970069043,
+        "half_width": 78.20151639959317
+      },
+      "heating_map_e": {
+        "relative_uncertainty_indicator": 0.028558876890194804,
+        "first_last_half_relative_change": 0.018733974284080118,
+        "tolerance": 0.05,
+        "passed": true
+      },
+      "mean_density_i": {
+        "relative_uncertainty_indicator": 0.0014560616154142563,
+        "first_last_half_relative_change": 0.0013957375578930108,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 2.7379593944747396e+16,
+        "half_width": 39866375788575.28
+      },
+      "density_profile_i": {
+        "relative_uncertainty_indicator": 0.006545385617856564,
+        "first_last_half_relative_change": 0.004777168848530377,
+        "tolerance": 0.03,
+        "passed": true
+      },
+      "mean_power_i": {
+        "relative_uncertainty_indicator": 0.0017077629754408607,
+        "first_last_half_relative_change": 0.0017482073934261067,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 50253.03120584429,
+        "half_width": 85.82026609701506
+      },
+      "heating_map_i": {
+        "relative_uncertainty_indicator": 0.0044135147713734784,
+        "first_last_half_relative_change": 0.0031469598384848145,
+        "tolerance": 0.05,
+        "passed": true
+      }
+    },
+    "reason": "criteria_satisfied",
+    "note": "Exploratory block uncertainty and first/last-half drift. No certified total-error or sequential confidence guarantee; EEDF tails and discretization need separate checks."
+  },
+  "all_fieldwork_eV": 8089951.501792711,
+  "sample_fieldwork_eV": 502758.79018929304,
+  "all_kicks": 846056742278,
+  "sample_kicks": 52963665395,
+  "hist_total_samples": 21151418643,
+  "hist_E_overflow_samples": 0,
+  "max_energy_ledger_error_eV": 1.5226930827338947e-11,
+  "powered_side_returns": 132046,
+  "distinct_return_UIDs": 22875,
+  "candidate_returns": 450,
+  "distinct_candidate_UIDs": 401,
+  "candidate_return_fraction": 0.0034079033064235193,
+  "candidate_mean_signed_work_eV": 13.749413812991497,
+  "candidate_mean_parent_collision_dK_eV": -8.27944002078828,
+  "candidate_mean_net_dK_eV": 5.4699737922023,
+  "all_return_mean_signed_work_eV": 3.340240144638275,
+  "candidate_signed_fieldwork_sum_eV": 6187.236215846174,
+  "sample_inclusion_probability": 0.0625,
+  "selection": "Both sheaths; same-side outward reference crossings, upper side only for primary statistics. abs(tau_RF-1)<=0.10 for >=2 consecutive returns, regardless of energy sign.",
+  "scope": "Complete observed intervals only, censored at beginning/end of global measurement epoch; intervals crossing internal 20-RF boundaries retained. Collision-induced reversals alone do not qualify. This is a detected-return event fraction, not a whole-plasma BRH density fraction.",
+  "verdict": "탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.",
+  "candidate_fieldwork_power_per_area_Wm2_estimate": 4.844775541752439
+}

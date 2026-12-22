@@ -2,9 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-60MHz-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261218_BRH_gap10_step5_V250/README.md)
 
-**계산 중** · 실행일 2026-12-18 (한국 시각) · 변경 조건: **BRH · 250 V · 10 mm부터 5 mm 간격** · 보고서 갱신 2026-12-20T06:03:23+09:00
+**측정 완료·통계 기준 별도** · 실행일 2026-12-18 (한국 시각) · 변경 조건: **BRH · 250 V · 10 mm부터 5 mm 간격** · 보고서 갱신 2026-12-22T18:10:53+09:00
 
-60 MHz, 250 V에서 15 mm까지 종료된 조건을 정리했습니다. 계산 중인 조건은 결과 표에서 제외합니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다.
+60 MHz, 250 V에서 20 mm까지 종료된 조건을 정리했습니다. 15 mm 이후 20 mm에서 관측값이 처음 낮아져 스캔을 종료했습니다. 첫 측정점이 가장 높은 경계 사례입니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다.
 
 ## 실행 조건
 
@@ -12,11 +12,11 @@
 |---|---|
 | 기체 / 압력 / 온도 | Ar / 20 mTorr / 350 K |
 | 인가 파형 / 주파수 | 정현파 / 60 MHz |
-| 전압 / gap | 250 V peak / [10, 15] mm |
+| 전압 / gap | 250 V peak / [10, 15, 20] mm |
 | 전극 연결 | 상부 x=L RF / 하부 x=0 접지 |
 | 면적 / 형상 | 1D3V 동일 면적 평판, 환산 면적 1 cm²; 실제 지름·측벽 제외 |
 | 표면 / 충돌 모델 | 흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음 |
-| 격자 / 시간간격 / 입자 가중치 | 10 mm (161), 15 mm (721)점 / RF당 8000 전자 step / 112000 |
+| 격자 / 시간간격 / 입자 가중치 | 10 mm (161), 15 mm (721), 20 mm (961)점 / RF당 8000 전자 step / 112000 |
 | 코드 | 60 MHz BRH · 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단 |
 | 소스 이력 | control SHA256 051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조 |
 | 초기·재시작 상태 | 13.56 MHz의 40 mm·250 V 기준 입자에서 분포 재표본·x 변환·시간 stagger 변환. gap별 초기 물리 밀도와 가중치 고정. 과도구간은 정상 측정에서 제외. |
@@ -45,6 +45,7 @@
 |---:|---|---|---|---|
 | [10](../10mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |
 | [15](../15mm/README.md) | 통계 기준 충족 | 2901–3120 (220 RF) | 충족 | 충족 |
+| [20](../20mm/README.md) | 통계 기준 충족 | 3152–3371 (220 RF) | 충족 | 충족 |
 
 배경 기준 충족과 BRH 통계 기준 충족은 별도입니다. 상한 종료를 수렴 완료로 표시하지 않습니다. 소멸·미측정 gap은 비교 그래프에서 0으로 채우지 않습니다.
 
@@ -58,27 +59,27 @@
 
 ## RF heating
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 전위·전기장
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 평균 에너지·이온화
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 에너지 분포
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 전극 flux·손실
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 전력 전달·손실
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## Gap별 BRH 후보 비교
 
@@ -93,6 +94,7 @@
 | Gap mm | 검출 왕복 UID | 후보 보유 UID | 후보 왕복 사건 | 후보 episode | 후보 사건/보유 UID 평균 | UID당 최대 사건 | 최대 연속 1T 왕복 |
 |---:|---:|---:|---:|---:|---:|---:|---:|
 | 15 | 20050 | 2392 | 3113 | 2643 | 1.301 | 6 | 6 |
+| 20 | 22875 | 401 | 450 | 410 | 1.122 | 5 | 4 |
 
 후보 사건은 연속 두 번째 왕복부터 집계합니다. 예: 연속5회 왕복은 후보4사건·episode1개입니다. 떨어진 후보 episode가 같은 UID에서 반복될 수 있습니다. 분모는 약1/16 해시 표본 중 완전한 상부 기준 왕복이 검출된 UID입니다. 전체 전자나 벽에 도달한 모든 전자가 아닙니다. 관측 시작/끝·검출 경계로 잘린 사건이 있고, 장수명 전자는 관측 기회가 더 많습니다. 이 수치만으로 “전자당 평생 BRH 횟수”를 정할 수 없습니다.
 
@@ -116,6 +118,10 @@
 
 15 mm, UID 52338: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
+![20 mm, UID 184295: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_20mm.png)
+
+20 mm, UID 184295: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
+
 ## 읽는 기준
 
 - 위상 그림의 가로축은 RF 위상 t/T, 세로축은 위치 x입니다. 전극 방향은 위 조건표를 따릅니다. 위상 0은 cos 인가 전압의 양의 최댓값입니다.
@@ -127,10 +133,11 @@
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
-| gap별 파라미터 CSV | [gap_parameters.csv](data/gap_parameters.csv) | 1.9 KiB |
-| 계획 gap 전체 상태 CSV | [gap_status.csv](data/gap_status.csv) | 170 B |
-| 전자별 횟수·episode 에너지·선택 궤적 CSV 모음 | [261218_BRH_comparison.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261218_BRH_gap10_step5_V250/comparison/261218_BRH_comparison.zip) | 1.87 MiB |
-| 원자료 구간·SHA·에너지 장부 검증 | [analysis_provenance.json](analysis_provenance.json) | 1.9 KiB |
+| gap별 파라미터 CSV | [gap_parameters.csv](data/gap_parameters.csv) | 2.6 KiB |
+| 계획 gap 전체 상태 CSV | [gap_status.csv](data/gap_status.csv) | 219 B |
+| 전자별 횟수·episode 에너지·선택 궤적 CSV 모음 | [261218_BRH_comparison.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261218_BRH_gap10_step5_V250/comparison/261218_BRH_comparison.zip) | 2.31 MiB |
+| 원자료 구간·SHA·에너지 장부 검증 | [analysis_provenance.json](analysis_provenance.json) | 3.2 KiB |
 | 15 mm 전자 UID별 관측 횟수 | [15mm_uid_counts.csv.gz](data/15mm_uid_counts.csv.gz) | 80.8 KiB |
+| 20 mm 전자 UID별 관측 횟수 | [20mm_uid_counts.csv.gz](data/20mm_uid_counts.csv.gz) | 86.4 KiB |
 
 [전체 파일 목록·SHA256](files.json)

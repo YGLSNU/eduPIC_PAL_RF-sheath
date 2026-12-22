@@ -2,9 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-60MHz-topRF)
 
-**계산 중** · 실행일 2026-12-18 (한국 시각) · 변경 조건: **BRH · 250 V · 10 mm부터 5 mm 간격** · 보고서 갱신 2026-12-20T06:03:23+09:00
+**측정 완료·통계 기준 별도** · 실행일 2026-12-18 (한국 시각) · 변경 조건: **BRH · 250 V · 10 mm부터 5 mm 간격** · 보고서 갱신 2026-12-22T18:10:53+09:00
 
-60 MHz, 250 V에서 15 mm까지 종료된 조건을 정리했습니다. 계산 중인 조건은 결과 표에서 제외합니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다.
+60 MHz, 250 V에서 20 mm까지 종료된 조건을 정리했습니다. 15 mm 이후 20 mm에서 관측값이 처음 낮아져 스캔을 종료했습니다. 첫 측정점이 가장 높은 경계 사례입니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다.
 
 ## 실행 조건
 
@@ -12,11 +12,11 @@
 |---|---|
 | 기체 / 압력 / 온도 | Ar / 20 mTorr / 350 K |
 | 인가 파형 / 주파수 | 정현파 / 60 MHz |
-| 전압 / gap | 250 V peak / [10, 15] mm |
+| 전압 / gap | 250 V peak / [10, 15, 20] mm |
 | 전극 연결 | 상부 x=L RF / 하부 x=0 접지 |
 | 면적 / 형상 | 1D3V 동일 면적 평판, 환산 면적 1 cm²; 실제 지름·측벽 제외 |
 | 표면 / 충돌 모델 | 흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음 |
-| 격자 / 시간간격 / 입자 가중치 | 10 mm (161), 15 mm (721)점 / RF당 8000 전자 step / 112000 |
+| 격자 / 시간간격 / 입자 가중치 | 10 mm (161), 15 mm (721), 20 mm (961)점 / RF당 8000 전자 step / 112000 |
 | 코드 | 60 MHz BRH · 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단 |
 | 소스 이력 | control SHA256 051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조 |
 | 초기·재시작 상태 | 13.56 MHz의 40 mm·250 V 기준 입자에서 분포 재표본·x 변환·시간 stagger 변환. gap별 초기 물리 밀도와 가중치 고정. 과도구간은 정상 측정에서 제외. |
@@ -32,6 +32,7 @@
 |---:|---|---:|---:|---:|---|
 | 10 | 전자 소멸 | 106 | 0 | — | [그림·다운로드](10mm/README.md) |
 | 15 | 통계 기준 충족 | 3120 | 220 | 2.591e+16 | [그림·다운로드](15mm/README.md) |
+| 20 | 통계 기준 충족 | 3371 | 220 | 2.692e+16 | [그림·다운로드](20mm/README.md) |
 
 ## 자료 범위
 
@@ -72,49 +73,49 @@
 
 gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
 
-조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md)
+조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md) · [20 mm](20mm/README.md)
 
 ## RF heating
 
 gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
 
-조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md)
+조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md) · [20 mm](20mm/README.md)
 
 ## 전위·전기장
 
 gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
 
-조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md)
+조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md) · [20 mm](20mm/README.md)
 
 ## 평균 에너지·이온화
 
 gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
 
-조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md)
+조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md) · [20 mm](20mm/README.md)
 
 ## 에너지 분포
 
 gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
 
-조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md)
+조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md) · [20 mm](20mm/README.md)
 
 ## 전극 flux·손실
 
 gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
 
-조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md)
+조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md) · [20 mm](20mm/README.md)
 
 ## 전력 전달·손실
 
 gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측정인 조건은 사유를 표시합니다.
 
-조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md)
+조건별 상세 보고서: [10 mm](10mm/README.md) · [15 mm](15mm/README.md) · [20 mm](20mm/README.md)
 
 ## BRH 왕복·위상·에너지 진단
 
 왕복 진단의 자료·그림·사건 통계는 조건별 상세 보고서에서 제공합니다.
 
-[10 mm](10mm/README.md#brh-왕복위상에너지-진단) · [15 mm](15mm/README.md#brh-왕복위상에너지-진단)
+[10 mm](10mm/README.md#brh-왕복위상에너지-진단) · [15 mm](15mm/README.md#brh-왕복위상에너지-진단) · [20 mm](20mm/README.md#brh-왕복위상에너지-진단)
 
 ## 기본1T 반복 후보·EEDF의 gap 비교
 
@@ -124,9 +125,14 @@ gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측�
 
 검출 왕복 사건 중 기본1T 후보의 비율과 signed field work. 전체 전자의 BRH 밀도 분율이 아닙니다. 검은×는 전체 검출 왕복의 평균입니다.
 
+![각gap의 실제 측정 RF를 범례에 표시했습니다. 중앙10%, E<500eV로 정규화한 원시 counts 기반 비교입니다.](figures/eepf_gap_compare.png)
+
+각gap의 실제 측정 RF를 범례에 표시했습니다. 중앙10%, E<500eV로 정규화한 원시 counts 기반 비교입니다.
+
 | Gap mm | 상태 | 측정 RF | 왕복 / 1T후보 | 후보 UID | 후보 % | 후보 field work eV/왕복 |
 |---:|---|---|---:|---:|---:|---:|
 | 15 | criteria_met | 2901–3120 (220RF) | 168779 / 3113 | 2392 | 1.844 | 3.584 |
+| 20 | criteria_met | 3152–3371 (220RF) | 132046 / 450 | 401 | 0.341 | 13.75 |
 
 
 ## 읽는 기준
@@ -140,16 +146,16 @@ gap별 상세 보고서의 실제 측정 구간을 따릅니다. 아직 미측�
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
-| 조건별 진행 요약 CSV | [summary.csv](summary.csv) | 446 B |
-| 공통 설정 | [config.json](config.json) | 2.3 KiB |
+| 조건별 진행 요약 CSV | [summary.csv](summary.csv) | 662 B |
+| 공통 설정 | [config.json](config.json) | 2.4 KiB |
 | 수렴·중단 기준 | [criteria.json](criteria.json) | 2.3 KiB |
 | 수동 진단·재시작 검증 | [diagnostics_validated.json](diagnostics_validated.json) | 1.3 KiB |
 | 새 gap에서 진단 비간섭·수치 안정성 확인 | [new_gap_validation.json](new_gap_validation.json) | 1.5 KiB |
-| gap별 BRH 사건·에너지·불확실도 요약 CSV | [brh_gap_summary.csv](brh_gap_summary.csv) | 366 B |
+| gap별 BRH 사건·에너지·불확실도 요약 CSV | [brh_gap_summary.csv](brh_gap_summary.csv) | 509 B |
 | 실행 소스·진단·설정·원본40mm 기준 입자 | [261218_BRH_source.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261218_BRH_gap10_step5_V250/261218_BRH_source.zip) | 2.90 MiB |
-| 간극별 무충돌 왕복·전력·전자 밀도 | [collisionfree_gap_summary.csv](collisionfree_review/collisionfree_gap_summary.csv) | 1.9 KiB |
-| 자동 종료 판정과 조건별 기록 | [scan.json](scan.json) | 2.0 KiB |
-| 전자 밀도·에너지·전력·이온화율 | [scan.csv](research_report/scan.csv) | 1.2 KiB |
-| 무충돌 왕복 통계 | [gap.csv](beam_review/data/gap.csv) | 1021 B |
+| 간극별 무충돌 왕복·전력·전자 밀도 | [collisionfree_gap_summary.csv](collisionfree_review/collisionfree_gap_summary.csv) | 2.5 KiB |
+| 자동 종료 판정과 조건별 기록 | [scan.json](scan.json) | 3.6 KiB |
+| 전자 밀도·에너지·전력·이온화율 | [scan.csv](research_report/scan.csv) | 1.7 KiB |
+| 무충돌 왕복 통계 | [gap.csv](beam_review/data/gap.csv) | 1.4 KiB |
 
 [전체 파일 목록·SHA256](files.json)
