@@ -582,11 +582,12 @@
       ],
       "gap_mm": [
         10,
+        12,
         15,
         20
       ],
       "steps_per_RF": 8000,
-      "grid_points": "10 mm (161), 15 mm (721), 20 mm (961)",
+      "grid_points": "10 mm (161), 12 mm (577), 15 mm (721), 20 mm (961)",
       "weight": 112000,
       "electrodes": "상부 x=L RF / 하부 x=0 접지",
       "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
@@ -600,6 +601,15 @@
         "measurement_rf": 0,
         "ne_mean_m3": null,
         "path": "10mm/README.md"
+      },
+      {
+        "gap_mm": 12,
+        "voltage_V": 250,
+        "status": "measurement_complete",
+        "total_rf": 3020,
+        "measurement_rf": 120,
+        "ne_mean_m3": 2031535621515849.2,
+        "path": "12mm/README.md"
       },
       {
         "gap_mm": 15,
@@ -622,6 +632,6 @@
     ],
     "scan_parameter": "gap_mm",
     "comparison_path": "comparison/README.md",
-    "summary": "계획 11개 중 3개 조건의 종료 기록입니다. 이전 실행에서 10, 15, 20 mm 기록을 가져왔습니다. 남은 간극은 11, 12, 13, 14, 16, 17, 18, 19 mm입니다. 소멸한 방전은 결측으로 표시합니다. 탐색을 마쳐도 순가열 최대점을 확정할 수 없습니다."
+    "summary": "계획 11개 중 4개 조건의 종료 기록입니다. 이전 실행에서 10, 15, 20 mm 기록을 가져왔습니다. 이번 실행에서 12 mm 계산을 마쳤습니다. 남은 간극은 11, 13, 14, 16, 17, 18, 19 mm입니다. 지금까지 배경 기준을 통과한 자료에서 무충돌 연속 왕복 빈도는 15 mm에서 가장 높습니다. 소멸한 방전은 결측으로 표시합니다. 탐색을 마쳐도 순가열 최대점을 확정할 수 없습니다."
   }
 ]
