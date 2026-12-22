@@ -2,6 +2,32 @@
   "analysis_script_sha256": "1c97f2d488eed451db5302e3a1c0630a2e04113cb9ed2cd7e73cff3c538aa08f",
   "snapshots": [
     {
+      "gap_mm": 12,
+      "summary_sha256": "610f8a948e722a49f906cf3df9c1aad41a214851020d78a1fd1956450c809e70",
+      "measurement_summary_path": "12mm/brh_pooled_RF003020/summary.json",
+      "native_path": "12mm/pooled_epoch1_RF003020",
+      "RF_first": 2901,
+      "RF_last": 3020,
+      "measured_RF": 120,
+      "measurement_blocks": [
+        "12mm/measurement_epoch1/RF002901-002920",
+        "12mm/measurement_epoch1/RF002921-002940",
+        "12mm/measurement_epoch1/RF002941-002960",
+        "12mm/measurement_epoch1/RF002961-002980",
+        "12mm/measurement_epoch1/RF002981-003000",
+        "12mm/measurement_epoch1/RF003001-003020"
+      ],
+      "validation": {
+        "matched_start_energies": 10006,
+        "reconstructed_start_energies": 40,
+        "maximum_endpoint_discrepancy_eV": 1.000088900582341e-10,
+        "episode_nodes": 524,
+        "ledger_and_candidate_counts_passed": true
+      },
+      "reused_from_run": null,
+      "execution_date": "2026-12-22"
+    },
+    {
       "gap_mm": 15,
       "summary_sha256": "297252ea59edf2dc2528c4894ed2fe0f65178a042aab7f775d2123bc3526ba05",
       "measurement_summary_path": "../261218_BRH_gap10_step5_V250/15mm/brh_pooled_RF003120/summary.json",
@@ -74,11 +100,12 @@
     ],
     "gap_mm": [
       10,
+      12,
       15,
       20
     ],
     "steps_per_RF": 8000,
-    "grid_points": "10 mm 161, 15 mm 721, 20 mm 961",
+    "grid_points": "10 mm 161, 12 mm 577, 15 mm 721, 20 mm 961",
     "weight": 112000,
     "electrodes": "상부 x=L RF / 하부 x=0 접지",
     "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"

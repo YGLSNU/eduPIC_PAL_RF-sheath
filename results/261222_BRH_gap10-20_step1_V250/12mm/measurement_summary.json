@@ -1,0 +1,163 @@
+{
+  "measurement_blocks": [
+    "12mm/measurement_epoch1/RF002901-002920",
+    "12mm/measurement_epoch1/RF002921-002940",
+    "12mm/measurement_epoch1/RF002941-002960",
+    "12mm/measurement_epoch1/RF002961-002980",
+    "12mm/measurement_epoch1/RF002981-003000",
+    "12mm/measurement_epoch1/RF003001-003020"
+  ],
+  "pooled_data_path": "12mm/brh_pooled_RF003020",
+  "first_RF": 2901,
+  "last_RF": 3020,
+  "measured_RF": 120,
+  "duration_s": 2.000000002850416e-06,
+  "background_and_BRH_assessment": {
+    "passed": false,
+    "measurement_cycles": 120,
+    "completed_blocks": 6,
+    "particle_count_stationarity": {
+      "e": {
+        "block_mean_span": 0.0026647638537100216,
+        "fitted_drift": 0.00485606392660774,
+        "passed": true
+      },
+      "i": {
+        "block_mean_span": 0.0023100943913866015,
+        "fitted_drift": 0.004232962076861888,
+        "passed": true
+      },
+      "passed": true
+    },
+    "ready": true,
+    "background_passed": true,
+    "BRH": {
+      "powered_side_returns": 10046,
+      "candidate_returns": 191,
+      "distinct_return_UIDs": 2290,
+      "distinct_candidate_UIDs": 158,
+      "candidate_return_fraction": {
+        "estimate": 0.01901254230539518,
+        "half_width": 0.007631733712636812,
+        "first_last_change": 0.008621192255611972,
+        "passed_data": true
+      },
+      "candidate_signed_work_eV": {
+        "estimate": 2.5300788490308825,
+        "half_width": 2.0773598466756713,
+        "first_last_change": 2.119289942704399,
+        "passed_data": true
+      },
+      "fraction_tolerance": 0.005,
+      "work_tolerance_eV": 0.2530078849030883,
+      "fraction_passed": false,
+      "work_passed": false,
+      "passed": false,
+      "note": "Fractions are among detected complete powered-side round trips, not a density fraction. Block/40-RF estimates include dependence heuristically; rare-tail/model/grid error is separate."
+    },
+    "indicators": {
+      "mean_density_e": {
+        "relative_uncertainty_indicator": 0.0028105540697125233,
+        "first_last_half_relative_change": 0.0032639567044605087,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 2031535621516384.5,
+        "half_width": 5709740708818.835
+      },
+      "density_profile_e": {
+        "relative_uncertainty_indicator": 0.008351429359398423,
+        "first_last_half_relative_change": 0.007063497441778918,
+        "tolerance": 0.03,
+        "passed": true
+      },
+      "mean_power_e": {
+        "relative_uncertainty_indicator": 0.00597069844619765,
+        "first_last_half_relative_change": 0.0019404126004961334,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 11181.108054404476,
+        "half_width": 66.75902448720083
+      },
+      "heating_map_e": {
+        "relative_uncertainty_indicator": 0.051292477609661234,
+        "first_last_half_relative_change": 0.045447392089397916,
+        "tolerance": 0.08,
+        "passed": true
+      },
+      "mean_density_i": {
+        "relative_uncertainty_indicator": 0.002511463972291438,
+        "first_last_half_relative_change": 0.0032442589753618745,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 2545441227645327.0,
+        "half_width": 6392783936816.528
+      },
+      "density_profile_i": {
+        "relative_uncertainty_indicator": 0.025839465173255277,
+        "first_last_half_relative_change": 0.022688733161151223,
+        "tolerance": 0.03,
+        "passed": true
+      },
+      "mean_power_i": {
+        "relative_uncertainty_indicator": 0.005051272793485068,
+        "first_last_half_relative_change": 0.0063992178926865545,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 32963.81626648281,
+        "half_width": 166.50922827632516
+      },
+      "heating_map_i": {
+        "relative_uncertainty_indicator": 0.013977029211750642,
+        "first_last_half_relative_change": 0.012508007349335082,
+        "tolerance": 0.08,
+        "passed": true
+      }
+    },
+    "reason": "continue_sampling",
+    "note": "Exploratory block uncertainty and first/last-half drift. No certified total-error or sequential confidence guarantee; EEDF tails and discretization need separate checks.",
+    "strict_no_collision": {
+      "measured_RF": 120,
+      "runs": 9,
+      "uids": 9,
+      "strict_singles": 235,
+      "second_plus": 10,
+      "net_work_eV": -20.002102883752,
+      "per_1000_RF": 75.0,
+      "by_20_RF": [
+        1,
+        3,
+        2,
+        2,
+        1,
+        0
+      ],
+      "relative_width": 0.8278059963803791,
+      "half_change": 0.6666666666666666,
+      "rare": true,
+      "allocation": "assign once by end of second consecutive qualifying roundtrip; retain internal boundaries"
+    },
+    "stage_stop_passed": true
+  },
+  "all_fieldwork_eV": 1504072.4669371757,
+  "sample_fieldwork_eV": 91892.66073746292,
+  "all_kicks": 20895794963,
+  "sample_kicks": 1296963000,
+  "hist_total_samples": 522394830,
+  "hist_E_overflow_samples": 0,
+  "max_energy_ledger_error_eV": 6.124878382252064e-12,
+  "powered_side_returns": 10046,
+  "distinct_return_UIDs": 2290,
+  "candidate_returns": 191,
+  "distinct_candidate_UIDs": 158,
+  "candidate_return_fraction": 0.01901254230539518,
+  "candidate_mean_signed_work_eV": 2.530078849030883,
+  "candidate_mean_parent_collision_dK_eV": -3.505716030013578,
+  "candidate_mean_net_dK_eV": -0.9756371809820572,
+  "all_return_mean_signed_work_eV": 5.625128531540407,
+  "candidate_signed_fieldwork_sum_eV": 483.24506016489863,
+  "sample_inclusion_probability": 0.0625,
+  "selection": "Both sheaths; same-side outward reference crossings, upper side only for primary statistics. abs(tau_RF-1)<=0.10 for >=2 consecutive returns, regardless of energy sign.",
+  "scope": "Complete observed intervals only, censored at beginning/end of global measurement epoch; intervals crossing internal 20-RF boundaries retained. Collision-induced reversals alone do not qualify. This is a detected-return event fraction, not a whole-plasma BRH density fraction.",
+  "verdict": "탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.",
+  "candidate_fieldwork_power_per_area_Wm2_estimate": 0.6937225666768188
+}

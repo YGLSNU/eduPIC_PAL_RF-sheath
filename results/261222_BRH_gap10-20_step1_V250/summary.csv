@@ -1,4 +1,5 @@
 gap_mm,V_peak,status,phase,completed_RF,measured_RF,electrons,ions,last_seconds_per_RF,reason
 10,250,extinguished,warmup,106,0,0,3195,0.12911450899991905,No electrons remain. Steady-discharge EEDF/BRH diagnostics are undefined.
+12,250,measurement_complete,measurement,3020,120,21846,27376,11.726241671098979,탐색 측정 완료. 배경 기준 충족. 무충돌 연속 왕복이 30구간 미만이므로 희소 사건으로 구분합니다.
 15,250,criteria_met,measurement,3120,220,347786,356495,117.33894777245004,Background and exploratory BRH fraction/signed-work stopping criteria passed twice. Grid/seed/diagnostic sensitivity checks remain separate.
 20,250,criteria_met,measurement,3371,220,481339,489521,193.87650458950083,Background and exploratory BRH fraction/signed-work stopping criteria passed twice. Grid/seed/diagnostic sensitivity checks remain separate.
