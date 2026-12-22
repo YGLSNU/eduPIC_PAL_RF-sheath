@@ -511,7 +511,7 @@
     "branch": "results/20mTorr-60MHz-topRF",
     "date": "2026-12-18",
     "title": "60 MHz BRH · 250 V · 간극 스캔",
-    "status": "running",
+    "status": "measurement_complete",
     "changed_conditions": "BRH · 250 V · 10 mm부터 5 mm 간격",
     "conditions": {
       "gas": "Ar",
@@ -523,10 +523,11 @@
       ],
       "gap_mm": [
         10,
-        15
+        15,
+        20
       ],
       "steps_per_RF": 8000,
-      "grid_points": "10 mm (161), 15 mm (721)",
+      "grid_points": "10 mm (161), 15 mm (721), 20 mm (961)",
       "weight": 112000,
       "electrodes": "상부 x=L RF / 하부 x=0 접지",
       "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
@@ -549,10 +550,19 @@
         "measurement_rf": 220,
         "ne_mean_m3": 2.5907764023426724e+16,
         "path": "15mm/README.md"
+      },
+      {
+        "gap_mm": 20,
+        "voltage_V": 250,
+        "status": "criteria_met",
+        "total_rf": 3371,
+        "measurement_rf": 220,
+        "ne_mean_m3": 2.6919987257833664e+16,
+        "path": "20mm/README.md"
       }
     ],
     "scan_parameter": "gap_mm",
     "comparison_path": "comparison/README.md",
-    "summary": "60 MHz, 250 V에서 15 mm까지 종료된 조건을 정리했습니다. 계산 중인 조건은 결과 표에서 제외합니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다."
+    "summary": "60 MHz, 250 V에서 20 mm까지 종료된 조건을 정리했습니다. 15 mm 이후 20 mm에서 관측값이 처음 낮아져 스캔을 종료했습니다. 첫 측정점이 가장 높은 경계 사례입니다. 전자 소멸은 측정값이 없어 분율과 왕복 수를 비워 둡니다. 측정 상한 종료와 통계 기준 충족은 따로 표시합니다."
   }
 ]
