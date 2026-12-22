@@ -1,0 +1,87 @@
+{
+  "analysis_script_sha256": "1c97f2d488eed451db5302e3a1c0630a2e04113cb9ed2cd7e73cff3c538aa08f",
+  "snapshots": [
+    {
+      "gap_mm": 15,
+      "summary_sha256": "297252ea59edf2dc2528c4894ed2fe0f65178a042aab7f775d2123bc3526ba05",
+      "measurement_summary_path": "../261218_BRH_gap10_step5_V250/15mm/brh_pooled_RF003120/summary.json",
+      "native_path": "../261218_BRH_gap10_step5_V250/15mm/pooled_epoch1_RF003120",
+      "RF_first": 2901,
+      "RF_last": 3120,
+      "measured_RF": 220,
+      "measurement_blocks": [
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF002901-002920",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF002921-002940",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF002941-002960",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF002961-002980",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF002981-003000",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF003001-003020",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF003021-003040",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF003041-003060",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF003061-003080",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF003081-003100",
+        "../261218_BRH_gap10_step5_V250/15mm/measurement_epoch1/RF003101-003120"
+      ],
+      "validation": {
+        "matched_start_energies": 168632,
+        "reconstructed_start_energies": 147,
+        "maximum_endpoint_discrepancy_eV": 1.000159954855917e-10,
+        "episode_nodes": 8367,
+        "ledger_and_candidate_counts_passed": true
+      },
+      "reused_from_run": "261218_BRH_gap10_step5_V250",
+      "execution_date": "2026-12-18"
+    },
+    {
+      "gap_mm": 20,
+      "summary_sha256": "4285a92109872715a39c26254df74792fe7c2456feeb082df4feffd45596dbb3",
+      "measurement_summary_path": "../261218_BRH_gap10_step5_V250/20mm/brh_pooled_RF003371/summary.json",
+      "native_path": "../261218_BRH_gap10_step5_V250/20mm/pooled_epoch1_RF003371",
+      "RF_first": 3152,
+      "RF_last": 3371,
+      "measured_RF": 220,
+      "measurement_blocks": [
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003152-003171",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003172-003191",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003192-003211",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003212-003231",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003232-003251",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003252-003271",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003272-003291",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003292-003311",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003312-003331",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003332-003351",
+        "../261218_BRH_gap10_step5_V250/20mm/measurement_epoch1/RF003352-003371"
+      ],
+      "validation": {
+        "matched_start_energies": 131907,
+        "reconstructed_start_energies": 139,
+        "maximum_endpoint_discrepancy_eV": 1.000159954855917e-10,
+        "episode_nodes": 1264,
+        "ledger_and_candidate_counts_passed": true
+      },
+      "reused_from_run": "261218_BRH_gap10_step5_V250",
+      "execution_date": "2026-12-18"
+    }
+  ],
+  "conditions": {
+    "gas": "Ar",
+    "pressure_mTorr": 20,
+    "temperature_K": 350,
+    "frequency_MHz": 60.0,
+    "voltage_peak_V": [
+      250
+    ],
+    "gap_mm": [
+      10,
+      15,
+      20
+    ],
+    "steps_per_RF": 8000,
+    "grid_points": "10 mm 161, 15 mm 721, 20 mm 961",
+    "weight": 112000,
+    "electrodes": "상부 x=L RF / 하부 x=0 접지",
+    "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
+  },
+  "control_source_SHA256": "051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8"
+}
