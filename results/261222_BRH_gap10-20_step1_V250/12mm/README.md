@@ -1,12 +1,124 @@
-# 261222_BRH_gap10-20_step1_V250 · BRH · gap 12 mm · 250 V
+# BRH · gap 12 mm · 250 V
 
-[전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-60MHz-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261222_BRH_gap10-20_step1_V250/README.md)
+[연구 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [실행 요약](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261222_BRH_gap10-20_step1_V250/README.md) · [원자료](#파일과-재시작)
 
-**측정 완료·통계 기준 별도** · 실행일 2026-12-22 (한국 시각) · 변경 조건: **BRH gap 12 mm** · 보고서 갱신 2026-12-23T07:49:14+09:00
+**탐색 측정 완료**　Ar 20 mTorr · 350 K · 60 MHz · 상부 RF 250 V peak · 하부 접지
+　· 실행일 2026-12-22 (KST)
 
-탐색 측정 완료. 배경 기준 충족. 무충돌 연속 왕복이 30구간 미만이므로 희소 사건으로 구분합니다. 검출된 상부 기준 왕복 10046개, 고유 UID 2290개. 위상 반복 후보 191개(고유 UID 158개). 검출 왕복 중 후보 비율 1.901%. 후보의 평균 signed field work 2.53 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 -0.9756 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다. 무충돌 연속 왕복은 30구간 미만입니다. 희소 사건으로 분류합니다.
+Measurement RF 2901–3020 (120 RF)
 
-## 실행 조건
+**[그래프별 복사 · Excel 다운로드용 보고서](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/main/reports/eduPIC-report.zip)**　ZIP을 풀고 `eduPIC.html`을 열어 주세요.
+
+[BRH 진단·판정 기준](../METHOD.md)
+
+## BRH 왕복·위상·에너지 진단
+
+검출된 상부 기준 왕복 10046개, 고유 UID 2290개. 위상 반복 후보 191개(고유 UID 158개). 검출 왕복 중 후보 비율 1.901%. 후보의 평균 signed field work 2.53 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 -0.9756 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.
+
+![BRH 왕복·위상·에너지 진단](figures/brh_returns.png)
+
+RF 2901–3020 (120 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조.
+
+![BRH 왕복·위상·에너지 진단](figures/phase_persistence.png)
+
+RF 2901–3020 (120 RF); exploratory diagnostics; 실제 전기장 회전 시각의 위상 재현성과 연속 왕복 횟수. 기준면 재도착 위상과 구분합니다.
+
+![BRH 왕복·위상·에너지 진단](figures/trajectories.png)
+
+첫 측정 블록의 처음5RF, 해시 추출 UID 중 기록이 긴 최대12개 궤적 예시. 집단 전체의 BRH 증거로 단독 사용하지 않습니다.
+
+## 핵심 수치
+
+| 항목 | 값 |
+|---|---:|
+| 저장 체크포인트 | RF 3020 |
+| 정상 측정 누적 | 120 RF |
+| 현재 단계 | measurement |
+| 진행 상태 갱신 | 2026-12-23T07:48:50.532029+09:00 |
+| 실제 격자 간격 | 20.83 µm |
+| 무충돌 1T 연속 구간 | 9 |
+| 해당 전자 UID | 9 |
+| 1,000 RF당 연속 구간 | 75.000 |
+| 전체 전자 순전력 | 134.9 W/m² |
+
+<details>
+<summary>방전과 전자 분포</summary>
+
+## 밀도 공간분포
+
+![밀도 공간분포](figures/density.png)
+
+Measurement RF 2901–3020 (120 RF)
+
+## RF heating
+
+![RF heating](figures/heating.png)
+
+Measurement RF 2901–3020 (120 RF)
+
+## 전위·전기장
+
+![전위·전기장](figures/fields.png)
+
+Measurement RF 2901–3020 (120 RF)
+
+## 평균 에너지·이온화
+
+![평균 에너지·이온화](figures/ionization.png)
+
+Measurement RF 2901–3020 (120 RF)
+
+## 에너지 분포
+
+![에너지 분포](figures/distributions.png)
+
+Last native block RF 3001–3020 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
+
+## 위치별 EEPF·Ex 및 위상별 EEDF
+
+![위치별 EEPF·Ex 및 위상별 EEDF](figures/eepf_positions.png)
+
+RF 2901–3020 (120 RF); exploratory diagnostics; 전체 E와 Ex를 구분합니다. 각 위치에서 E<500eV 사건으로 정규화.
+
+![위치별 EEPF·Ex 및 위상별 EEDF](figures/phase_eedf.png)
+
+RF 2901–3020 (120 RF); exploratory diagnostics; 중앙10%의 위상별 EEDF.
+
+## 순간 전기장 일 지도
+
+![순간 전기장 일 지도](figures/instantaneous_work.png)
+
+RF 2901–3020 (120 RF); exploratory diagnostics; 순간 kick 에너지의 평균. 표준 heating의 <j>×<E>와 다릅니다.
+
+
+</details>
+
+<details>
+<summary>수렴과 전력·입자 수지</summary>
+
+## 수렴·입자 수지
+
+![수렴·입자 수지](figures/convergence.png)
+
+저장된 이력 RF1–3020. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.
+
+## 전극 flux·손실
+
+![전극 flux·손실](figures/walls.png)
+
+Measurement RF 2901–3020 (120 RF)
+
+## 전력 전달·손실
+
+![전력 전달·손실](figures/power.png)
+
+Measurement RF 2901–3020 (120 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
+
+
+</details>
+
+<details>
+<summary>실행 조건 · 수치 기준 · 출처</summary>
 
 | 항목 | 값 |
 |---|---|
@@ -22,24 +134,9 @@
 | 초기·재시작 상태 | 60 MHz 15 mm RF 3120에서 양쪽 벽 부근을 보존하고 벌크를 변환했습니다. 초기 입자 SHA256 dac88d53c19f665a8c99cc86903b6e1d1d2ce06c4b332cb87a39d422293b6a65. |
 | 측정 구간 | Measurement RF 2901–3020 (120 RF) |
 
-상태와 그래프는 마지막 저장 자료이며 실시간 CPU 실행 화면은 아닙니다.
+탐색 측정 완료. 배경 기준 충족. 무충돌 연속 왕복이 30구간 미만이므로 희소 사건으로 구분합니다. 검출된 상부 기준 왕복 10046개, 고유 UID 2290개. 위상 반복 후보 191개(고유 UID 158개). 검출 왕복 중 후보 비율 1.901%. 후보의 평균 signed field work 2.53 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 -0.9756 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다. 무충돌 연속 왕복은 30구간 미만입니다. 희소 사건으로 분류합니다.
 
-[BRH 진단·판정 기준](../METHOD.md)
-
-## 핵심 수치
-
-| 물리량 | 값 |
-|---|---|
-| 저장 체크포인트 | RF 3020 |
-| 정상 측정 누적 | 120 RF |
-| 현재 단계 | measurement |
-| 안정성 확인 | {"e": {"block_mean_span": 0.012125347762773695, "fitted_drift": 0.017421443071165908, "passed": true}, "i": {"block_mean_span": 0.010137277920026748, "fitted_drift": 0.014198681530035853, "passed": true}, "passed": true, "balance": {"passed": true, "first_RF": 2699, "last_RF": 2898, "e_imbalance": 0.0011894731625117709, "i_imbalance": 0.0014372800713683897, "power_drift": 0.005016347868399085, "ionizations": 60531}} |
-| 진행 상태 갱신 | 2026-12-23T07:48:50.532029+09:00 |
-| 실제 격자 간격 | 20.83 µm |
-| 무충돌 1T 연속 구간 | 9 |
-| 해당 전자 UID | 9 |
-| 1,000 RF당 연속 구간 | 75.000 |
-| 전체 전자 순전력 | 134.9 W/m² |
+보고서 갱신 2026-12-23T07:49:14+09:00
 
 ## 자료 범위
 
@@ -54,106 +151,6 @@
 | 전극 flux·손실 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
 | 전력 전달·손실 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
 
-## 수렴·입자 수지
-
-
-
-![저장된 이력 RF1–3020. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.](figures/convergence.png)
-
-저장된 이력 RF1–3020. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.
-
-## 밀도 공간분포
-
-
-
-![Measurement RF 2901–3020 (120 RF)](figures/density.png)
-
-Measurement RF 2901–3020 (120 RF)
-
-## RF heating
-
-
-
-![Measurement RF 2901–3020 (120 RF)](figures/heating.png)
-
-Measurement RF 2901–3020 (120 RF)
-
-## 전위·전기장
-
-
-
-![Measurement RF 2901–3020 (120 RF)](figures/fields.png)
-
-Measurement RF 2901–3020 (120 RF)
-
-## 평균 에너지·이온화
-
-
-
-![Measurement RF 2901–3020 (120 RF)](figures/ionization.png)
-
-Measurement RF 2901–3020 (120 RF)
-
-## 에너지 분포
-
-
-
-![Last native block RF 3001–3020 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](figures/distributions.png)
-
-Last native block RF 3001–3020 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
-
-## 전극 flux·손실
-
-
-
-![Measurement RF 2901–3020 (120 RF)](figures/walls.png)
-
-Measurement RF 2901–3020 (120 RF)
-
-## 전력 전달·손실
-
-
-
-![Measurement RF 2901–3020 (120 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](figures/power.png)
-
-Measurement RF 2901–3020 (120 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
-
-## BRH 왕복·위상·에너지 진단
-
-검출된 상부 기준 왕복 10046개, 고유 UID 2290개. 위상 반복 후보 191개(고유 UID 158개). 검출 왕복 중 후보 비율 1.901%. 후보의 평균 signed field work 2.53 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 -0.9756 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.
-
-![RF 2901–3020 (120 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조.](figures/brh_returns.png)
-
-RF 2901–3020 (120 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조.
-
-![RF 2901–3020 (120 RF); exploratory diagnostics; 실제 전기장 회전 시각의 위상 재현성과 연속 왕복 횟수. 기준면 재도착 위상과 구분합니다.](figures/phase_persistence.png)
-
-RF 2901–3020 (120 RF); exploratory diagnostics; 실제 전기장 회전 시각의 위상 재현성과 연속 왕복 횟수. 기준면 재도착 위상과 구분합니다.
-
-![첫 측정 블록의 처음5RF, 해시 추출 UID 중 기록이 긴 최대12개 궤적 예시. 집단 전체의 BRH 증거로 단독 사용하지 않습니다.](figures/trajectories.png)
-
-첫 측정 블록의 처음5RF, 해시 추출 UID 중 기록이 긴 최대12개 궤적 예시. 집단 전체의 BRH 증거로 단독 사용하지 않습니다.
-
-## 위치별 EEPF·Ex 및 위상별 EEDF
-
-
-
-![RF 2901–3020 (120 RF); exploratory diagnostics; 전체 E와 Ex를 구분합니다. 각 위치에서 E<500eV 사건으로 정규화.](figures/eepf_positions.png)
-
-RF 2901–3020 (120 RF); exploratory diagnostics; 전체 E와 Ex를 구분합니다. 각 위치에서 E<500eV 사건으로 정규화.
-
-![RF 2901–3020 (120 RF); exploratory diagnostics; 중앙10%의 위상별 EEDF.](figures/phase_eedf.png)
-
-RF 2901–3020 (120 RF); exploratory diagnostics; 중앙10%의 위상별 EEDF.
-
-## 순간 전기장 일 지도
-
-
-
-![RF 2901–3020 (120 RF); exploratory diagnostics; 순간 kick 에너지의 평균. 표준 heating의 <j>×<E>와 다릅니다.](figures/instantaneous_work.png)
-
-RF 2901–3020 (120 RF); exploratory diagnostics; 순간 kick 에너지의 평균. 표준 heating의 <j>×<E>와 다릅니다.
-
 ## 읽는 기준
 
 - 위상 그림의 가로축은 RF 위상 t/T, 세로축은 위치 x입니다. 전극 방향은 위 조건표를 따릅니다. 위상 0은 cos 인가 전압의 양의 최댓값입니다.
@@ -161,7 +158,12 @@ RF 2901–3020 (120 RF); exploratory diagnostics; 순간 kick 에너지의 평�
 - 통계 중단 기준은 전체 물리·격자 오차나 모든 픽셀의 오차를 보증하지 않습니다. 소멸·미완료·짧은 진단을 정상 방전 측정과 구분합니다.
 - 전력 표시는 W/m² 또는 W/m³입니다. 실제 전극 면적·회로 없이 발생기 총 W와 동일시하지 않습니다.
 
+</details>
+
 ## 파일과 재시작
+
+<details>
+<summary>수치 자료와 체크포인트 (10개)</summary>
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
@@ -177,3 +179,5 @@ RF 2901–3020 (120 RF); exploratory diagnostics; 순간 kick 에너지의 평�
 | 종료 상태와 측정값 | [completed_result.json](completed_result.json) | 1.8 KiB |
 
 [전체 파일 목록·SHA256](files.json)
+
+</details>

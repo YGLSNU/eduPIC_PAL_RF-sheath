@@ -1,12 +1,161 @@
-# 261126_PSR_gap15_f60_V150 · PSR·VI harmonics · gap15 mm · 60MHz · 150V
+# PSR · 60 MHz · 15 mm · 1–64차 고조파
 
-[전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-60MHz-topRF)
+[연구 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [원자료](#파일과-재시작)
 
-**측정 상한·기준 미충족** · 실행일 2026-11-26 (한국 시각) · 변경 조건: **PSR/VI · 15 mm · 60 MHz · 150 V peak** · 보고서 갱신 2026-12-17T17:22:40+09:00
+**측정 상한 · 미충족**　Ar 20 mTorr · 350 K · 60 MHz · 상부 RF 150 V peak · 하부 접지
+　· 실행일 2026-11-26 (KST)
 
-누적 RF 4,022, 측정 1,000 RF. 측정 1,000 RF 상한에서 종료했습니다. 지정한 수렴 조건이 모두 충족되지는 않았습니다. 전자 순전력은 165.624 W/m², 2–64차 복소 평균 전류의 THD는 5.924%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다.
+RF 3023–4022에서 전자 순전력은 165.624 W/m², 전류 THD는 5.924%입니다. 고조파가 검출됐고 PSR에 의한 가열 증가는 미확정입니다.
 
-## 실행 조건
+**[그래프별 복사 · Excel 다운로드용 보고서](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/main/reports/eduPIC-report.zip)**　ZIP을 풀고 `eduPIC.html`을 열어 주세요.
+
+[차수별 분석](PSR_review.md) · [측정 기준](METHOD.md) · [독립 실행 코드](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/simulation/psr-vi/scripts/psr_vi)
+
+## 차수별 전류·쉬스·전력 해석
+
+[1–64차 전체 표와 PSR 해석](PSR_review.md) · [CSV](data/orders_current_voltage_power.csv)
+
+상부 RF 전극에서 플라즈마로 흐르는 전류밀도가 양입니다. 복소 평균한 전류밀도의 기본파 진폭은 **123.322 A/m²**, 3차는 **6.100 A/m²**, 7차는 **2.453 A/m²**입니다. 2차는 0.0332 A/m²이고 변동 지표는 0.0175 A/m²입니다. 단자 전류에서 개별적으로 식별된 짝수차는 없습니다. 잡음 아래의 성분까지 0으로 두지 않았습니다.
+
+각 블록에서 구한 2차 전압 진폭의 평균은 상부 쉬스 7.919 V, 하부 쉬스 7.918 V입니다. 두 전압의 최단 위상차는 평균 179.933°이고, 두 복소 전압을 더한 뒤 크기를 구하면 평균 0.0160 V만 남습니다. 각 쉬스는 짝수차에 응답하지만 두 전압이 거의 반대 위상으로 상쇄됩니다. 상부·벌크·하부를 더하면 인가 전압이 되는 부호 규약입니다.
+
+![차수별 전류·쉬스·전력 해석](figures/PSR_review.png)
+
+RF 3023–4022. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.
+
+## 핵심 수치
+
+| 항목 | 값 |
+|---|---:|
+| 저장 RF | 4022 |
+| 측정 RF | 1000 |
+| PSR 판정 | 미확정; peak·LC 추정·선택대역 전력은 단독 증거가 아님 |
+| 실험 비교 | 데이터 미제공; 전류밀도/정규화만 제공 |
+
+<details>
+<summary>방전과 전자 분포</summary>
+
+## 밀도 공간분포
+
+![밀도 공간분포](figures/density.png)
+
+Last validated native block RF 4003–4022; native energy distributions are this block only
+
+## RF heating
+
+마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.
+
+![RF heating](figures/PSR_power.png)
+
+마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.
+
+## 전위·전기장
+
+![전위·전기장](figures/fields.png)
+
+Last validated native block RF 4003–4022; native energy distributions are this block only
+
+## 평균 에너지·이온화
+
+![평균 에너지·이온화](figures/ionization.png)
+
+Last validated native block RF 4003–4022; native energy distributions are this block only
+
+## 에너지 분포
+
+![에너지 분포](figures/distributions.png)
+
+Last validated native block RF 4003–4022; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
+
+
+</details>
+
+<details>
+<summary>수렴과 전력·입자 수지</summary>
+
+## 수렴·입자 수지
+
+실제 저장 RF의 입자 수·체적 평균 밀도. 과도구간을 포함합니다.
+
+![수렴·입자 수지](figures/convergence.png)
+
+실제 저장 RF의 입자 수·체적 평균 밀도. 과도구간을 포함합니다.
+
+![수렴·입자 수지](figures/power_history.png)
+
+주기별 전자·이온 field-kick 전력. 배경 안정화 입자 수와 함께 확인하며 과도구간은 정상 통계에서 제외합니다.
+
+## 전극 flux·손실
+
+![전극 flux·손실](figures/walls.png)
+
+Last validated native block RF 4003–4022; native energy distributions are this block only
+
+## 전력 전달·손실
+
+![전력 전달·손실](figures/power.png)
+
+Last validated native block RF 4003–4022; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
+
+
+</details>
+
+<details>
+<summary>왕복과 고조파 분석</summary>
+
+## VI 고조파
+
+단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
+
+![VI 고조파](figures/VI_waveforms.png)
+
+단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
+
+![VI 고조파](figures/harmonics.png)
+
+단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
+
+![VI 고조파](figures/harmonic_block_statistics.png)
+
+단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
+
+## 쉬스 비선형성
+
+공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.
+
+![쉬스 비선형성](figures/sheath_QV.png)
+
+공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.
+
+## PSR·전자 전력흡수
+
+원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.
+
+![PSR·전자 전력흡수](figures/PSR_synchronized.png)
+
+원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.
+
+![PSR·전자 전력흡수](figures/PSR_power.png)
+
+원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.
+
+## 실험 비교
+
+자료 없음 · 실험 VI 파일·기준면·면적·위상/DC 정보가 제공되지 않았습니다. 빈 비교 CSV와 입력 템플릿을 제공합니다.
+
+## 수치 검증·민감도
+
+다중 고조파 진공 해석해와 동일한 과도 체크포인트의 dt·격자·입자 수·stride 검증. 오른쪽 차이는 기본파 전류로 정규화한 값이며 약한 고차 자체의 상대오차율이 아닙니다. 짧은 과도 시험의 전자 순전력은 149.41–158.19 W/m²로 달랐고 확률 충돌 변동을 포함합니다. 정상 수렴이나 PSR 발생을 증명하는 결과가 아닙니다.
+
+![수치 검증·민감도](figures/resolution_checks.png)
+
+다중 고조파 진공 해석해와 동일한 과도 체크포인트의 dt·격자·입자 수·stride 검증. 오른쪽 차이는 기본파 전류로 정규화한 값이며 약한 고차 자체의 상대오차율이 아닙니다. 짧은 과도 시험의 전자 순전력은 149.41–158.19 W/m²로 달랐고 확률 충돌 변동을 포함합니다. 정상 수렴이나 PSR 발생을 증명하는 결과가 아닙니다.
+
+
+</details>
+
+<details>
+<summary>실행 조건 · 수치 기준 · 출처</summary>
 
 | 항목 | 값 |
 |---|---|
@@ -22,19 +171,9 @@
 | 초기·재시작 상태 | Fresh preionized spatially paired uniform electron/ion positions, Maxwellian electron3eV/ion350K; not a breakdown threshold test. Changed-condition transients excluded. |
 | 측정 구간 | 누적 RF 1–4022. RF 3022에서 초기 안정성 기준을 충족했습니다. 통계는 RF 3023–4022의 50개 20 RF 블록입니다. 마지막 블록의 공간 분포·EEPF·벽 진단은 RF 4003–4022입니다. 이력에는 안정화 구간도 포함합니다. |
 
-상태와 그래프는 마지막 저장 자료이며 실시간 CPU 실행 화면은 아닙니다.
+누적 RF 4,022, 측정 1,000 RF. 측정 1,000 RF 상한에서 종료했습니다. 지정한 수렴 조건이 모두 충족되지는 않았습니다. 전자 순전력은 165.624 W/m², 2–64차 복소 평균 전류의 THD는 5.924%입니다. 고조파와 위상별 쉬스 응답은 확인했으며 PSR 발생과 그에 따른 순가열 증가는 미확정입니다.
 
-[PSR 해석과 1–64차 전체 표](PSR_review.md) · [분석·부호·한계·실행 방법](METHOD.md) · [독립 실행 코드](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/simulation/psr-vi/scripts/psr_vi)
-
-## 핵심 수치
-
-| 물리량 | 값 |
-|---|---|
-| 저장 RF | 4022 |
-| 측정 RF | 1000 |
-| 단자 전류 정의 | RF→plasma (-x); continuum/path charge deposition + displacement; surface-charge/Ramo cross-check |
-| PSR 판정 | 미확정; peak·LC 추정·선택대역 전력은 단독 증거가 아님 |
-| 실험 비교 | 데이터 미제공; 전류밀도/정규화만 제공 |
+보고서 갱신 2026-12-17T17:22:40+09:00
 
 ## 자료 범위
 
@@ -49,134 +188,6 @@
 | 전극 flux·손실 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
 | 전력 전달·손실 | 자료 있음 | 실제 저장된 RF 구간; 아래 그림 설명 참조 |
 
-## 차수별 전류·쉬스·전력 해석
-
-[1–64차 전체 표와 PSR 해석](PSR_review.md) · [CSV](data/orders_current_voltage_power.csv)
-
-상부 RF 전극에서 플라즈마로 흐르는 전류밀도가 양입니다. 복소 평균한 전류밀도의 기본파 진폭은 **123.322 A/m²**, 3차는 **6.100 A/m²**, 7차는 **2.453 A/m²**입니다. 2차는 0.0332 A/m²이고 변동 지표는 0.0175 A/m²입니다. 단자 전류에서 개별적으로 식별된 짝수차는 없습니다. 잡음 아래의 성분까지 0으로 두지 않았습니다.
-
-각 블록에서 구한 2차 전압 진폭의 평균은 상부 쉬스 7.919 V, 하부 쉬스 7.918 V입니다. 두 전압의 최단 위상차는 평균 179.933°이고, 두 복소 전압을 더한 뒤 크기를 구하면 평균 0.0160 V만 남습니다. 각 쉬스는 짝수차에 응답하지만 두 전압이 거의 반대 위상으로 상쇄됩니다. 상부·벌크·하부를 더하면 인가 전압이 되는 부호 규약입니다.
-
-![RF 3023–4022. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.](figures/PSR_review.png)
-
-RF 3023–4022. 단자 전류는 복소 평균의 크기이고 영역별 전압은 블록 진폭의 평균입니다. 식별된 차수의 수렴 지표와 국소 전력의 상쇄를 함께 봅니다.
-
-## 수렴·입자 수지
-
-실제 저장 RF의 입자 수·체적 평균 밀도. 과도구간을 포함합니다.
-
-![실제 저장 RF의 입자 수·체적 평균 밀도. 과도구간을 포함합니다.](figures/convergence.png)
-
-실제 저장 RF의 입자 수·체적 평균 밀도. 과도구간을 포함합니다.
-
-![주기별 전자·이온 field-kick 전력. 배경 안정화 입자 수와 함께 확인하며 과도구간은 정상 통계에서 제외합니다.](figures/power_history.png)
-
-주기별 전자·이온 field-kick 전력. 배경 안정화 입자 수와 함께 확인하며 과도구간은 정상 통계에서 제외합니다.
-
-## 밀도 공간분포
-
-
-
-![Last validated native block RF 4003–4022; native energy distributions are this block only](figures/density.png)
-
-Last validated native block RF 4003–4022; native energy distributions are this block only
-
-## RF heating
-
-마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.
-
-![마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.](figures/PSR_power.png)
-
-마지막 검증 블록: 순간 jeE를 먼저 계산한 뒤 위상 평균. 음의 기여를 보존하고 쉬스 경계를 표시합니다.
-
-## 전위·전기장
-
-
-
-![Last validated native block RF 4003–4022; native energy distributions are this block only](figures/fields.png)
-
-Last validated native block RF 4003–4022; native energy distributions are this block only
-
-## 평균 에너지·이온화
-
-
-
-![Last validated native block RF 4003–4022; native energy distributions are this block only](figures/ionization.png)
-
-Last validated native block RF 4003–4022; native energy distributions are this block only
-
-## 에너지 분포
-
-
-
-![Last validated native block RF 4003–4022; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](figures/distributions.png)
-
-Last validated native block RF 4003–4022; native energy distributions are this block only; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
-
-## 전극 flux·손실
-
-
-
-![Last validated native block RF 4003–4022; native energy distributions are this block only](figures/walls.png)
-
-Last validated native block RF 4003–4022; native energy distributions are this block only
-
-## 전력 전달·손실
-
-
-
-![Last validated native block RF 4003–4022; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](figures/power.png)
-
-Last validated native block RF 4003–4022; native energy distributions are this block only; 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
-
-## VI 고조파
-
-단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
-
-![단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.](figures/VI_waveforms.png)
-
-단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
-
-![단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.](figures/harmonics.png)
-
-단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
-
-![단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.](figures/harmonic_block_statistics.png)
-
-단자 양의 방향은 상부RF→플라즈마. 마지막 블록과 전체 RF가중 복소 평균을 구분합니다. 진폭·위상·차수별 전력·블록 변동은 CSV 참조. 오차 막대는 2.3SE 변동 지표이며 총 오차나 수렴 보장이 아닙니다. 한 블록에서는 변동 지표가 없습니다. 이상적 정현파에서 V(n>1)=0은 경계조건입니다.
-
-## 쉬스 비선형성
-
-공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.
-
-![공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.](figures/sheath_QV.png)
-
-공간 쉬스 전하/면적과 전압강하의 RF위상 궤적. 전극 표면전하와 구분합니다. 적분 경계가 유효하지 않은 시점은 NaN; 정적 다항식은 근사이며 hysteresis를 포함할 수 있습니다.
-
-## PSR·전자 전력흡수
-
-원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.
-
-![원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.](figures/PSR_synchronized.png)
-
-원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.
-
-![원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.](figures/PSR_power.png)
-
-원전류와 고주파 재구성, bulk전압, 순간 전자 가열. 고조파 peak·필터 ringing·근사 LC주파수만으로 PSR을 확정하거나 PSR 가열 증가분으로 명명하지 않습니다. 기본 전력그림의 legacy <j><E>와 새 순간 jeE는 구분합니다.
-
-## 실험 비교
-
-**자료 없음:** 실험 VI 파일·기준면·면적·위상/DC 정보가 제공되지 않았습니다. 빈 비교 CSV와 입력 템플릿을 제공합니다.
-
-## 수치 검증·민감도
-
-다중 고조파 진공 해석해와 동일한 과도 체크포인트의 dt·격자·입자 수·stride 검증. 오른쪽 차이는 기본파 전류로 정규화한 값이며 약한 고차 자체의 상대오차율이 아닙니다. 짧은 과도 시험의 전자 순전력은 149.41–158.19 W/m²로 달랐고 확률 충돌 변동을 포함합니다. 정상 수렴이나 PSR 발생을 증명하는 결과가 아닙니다.
-
-![다중 고조파 진공 해석해와 동일한 과도 체크포인트의 dt·격자·입자 수·stride 검증. 오른쪽 차이는 기본파 전류로 정규화한 값이며 약한 고차 자체의 상대오차율이 아닙니다. 짧은 과도 시험의 전자 순전력은 149.41–158.19 W/m²로 달랐고 확률 충돌 변동을 포함합니다. 정상 수렴이나 PSR 발생을 증명하는 결과가 아닙니다.](figures/resolution_checks.png)
-
-다중 고조파 진공 해석해와 동일한 과도 체크포인트의 dt·격자·입자 수·stride 검증. 오른쪽 차이는 기본파 전류로 정규화한 값이며 약한 고차 자체의 상대오차율이 아닙니다. 짧은 과도 시험의 전자 순전력은 149.41–158.19 W/m²로 달랐고 확률 충돌 변동을 포함합니다. 정상 수렴이나 PSR 발생을 증명하는 결과가 아닙니다.
-
 ## 읽는 기준
 
 - 위상 그림의 가로축은 RF 위상 t/T, 세로축은 위치 x입니다. 전극 방향은 위 조건표를 따릅니다. 위상 0은 cos 인가 전압의 양의 최댓값입니다.
@@ -184,7 +195,12 @@ Last validated native block RF 4003–4022; native energy distributions are this
 - 통계 중단 기준은 전체 물리·격자 오차나 모든 픽셀의 오차를 보증하지 않습니다. 소멸·미완료·짧은 진단을 정상 방전 측정과 구분합니다.
 - 전력 표시는 W/m² 또는 W/m³입니다. 실제 전극 면적·회로 없이 발생기 총 W와 동일시하지 않습니다.
 
+</details>
+
 ## 파일과 재시작
+
+<details>
+<summary>수치 자료와 체크포인트 (242개)</summary>
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
@@ -432,3 +448,5 @@ Last validated native block RF 4003–4022; native energy distributions are this
 | 사용 소스·분석·설정·검증·라이선스 | [261126_PSR_gap15_f60_V150_source.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261126_PSR_gap15_f60_V150/261126_PSR_gap15_f60_V150_source.zip) | 126.6 KiB |
 
 [전체 파일 목록·SHA256](files.json)
+
+</details>
