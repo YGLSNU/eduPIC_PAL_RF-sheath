@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "id": "261222_BRH_gap10-20_step1_V250",
+  "branch": "results/20mTorr-60MHz-topRF",
+  "date": "2026-12-22",
+  "report_updated": "2026-12-23T10:37:56+09:00",
+  "conditions": {
+    "gas": "Ar",
+    "pressure_mTorr": 20,
+    "temperature_K": 350,
+    "frequency_MHz": 60.0,
+    "voltage_peak_V": [
+      250
+    ],
+    "gap_mm": 14,
+    "steps_per_RF": 8000,
+    "grid_points": 673,
+    "weight": 112000,
+    "electrodes": "상부 x=L RF / 하부 x=0 접지",
+    "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
+  },
+  "source": {
+    "description": "60 MHz BRH · 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단",
+    "revision": "control SHA256 051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조",
+    "initialization": "60 MHz 15 mm RF 3120에서 양쪽 벽 부근을 보존하고 벌크를 변환했습니다. 초기 입자 SHA256 3650724cc3f7d62560a4c4e746c26e0d530279fd72d9c62cbebbca9e53af04d4."
+  },
+  "related_links": [
+    {
+      "label": "BRH 진단·판정 기준",
+      "url": "../METHOD.md"
+    }
+  ],
+  "title": "BRH · gap 14 mm · 250 V",
+  "status": "measurement_complete",
+  "changed_conditions": "BRH gap 14 mm",
+  "report_directory": "results/261222_BRH_gap10-20_step1_V250/14mm",
+  "summary": "탐색 측정 완료. 배경 기준 충족. 무충돌 연속 왕복 수와 블록별 변동 기준 충족. 검출된 상부 기준 왕복 60803개, 고유 UID 9364개. 위상 반복 후보 1365개(고유 UID 1064개). 검출 왕복 중 후보 비율 2.245%. 후보의 평균 signed field work 2.273 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 1.578 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.",
+  "measurement_note": "Measurement RF 603–682 (80 RF)",
+  "sections": [
+    {
+      "id": "convergence",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/convergence.png",
+          "caption": "저장된 이력 RF1–682. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다."
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/density.png",
+          "caption": "Measurement RF 603–682 (80 RF)"
+        }
+      ]
+    },
+    {
+      "id": "heating",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/heating.png",
+          "caption": "Measurement RF 603–682 (80 RF)"
+        }
+      ]
+    },
+    {
+      "id": "fields",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/fields.png",
+          "caption": "Measurement RF 603–682 (80 RF)"
+        }
+      ]
+    },
+    {
+      "id": "ionization",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/ionization.png",
+          "caption": "Measurement RF 603–682 (80 RF)"
+        }
+      ]
+    },
+    {
+      "id": "distributions",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/distributions.png",
+          "caption": "Last native block RF 663–682 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다."
+        }
+      ]
+    },
+    {
+      "id": "walls",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/walls.png",
+          "caption": "Measurement RF 603–682 (80 RF)"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/power.png",
+          "caption": "Measurement RF 603–682 (80 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다."
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "검출된 상부 기준 왕복 60803개, 고유 UID 9364개. 위상 반복 후보 1365개(고유 UID 1064개). 검출 왕복 중 후보 비율 2.245%. 후보의 평균 signed field work 2.273 eV/왕복. 충돌을 합친 후보의 순 운동에너지 변화 1.578 eV/왕복. 전체 전자의 BRH 밀도 분율이 아닙니다. 탐색 진단. 반복 위상와 signed work를 gap 간 비교하고 격자·seed·정의 민감도를 확인하기 전 BRH 확정으로 해석하지 않습니다.",
+      "images": [
+        {
+          "path": "figures/brh_returns.png",
+          "caption": "RF 603–682 (80 RF); exploratory diagnostics; 에너지 부호와 독립적으로 정한 반복 위상 후보. 충돌/경계 검출 조건은 METHOD 참조."
+        },
+        {
+          "path": "figures/phase_persistence.png",
+          "caption": "RF 603–682 (80 RF); exploratory diagnostics; 실제 전기장 회전 시각의 위상 재현성과 연속 왕복 횟수. 기준면 재도착 위상과 구분합니다."
+        },
+        {
+          "path": "figures/trajectories.png",
+          "caption": "첫 측정 블록의 처음5RF, 해시 추출 UID 중 기록이 긴 최대12개 궤적 예시. 집단 전체의 BRH 증거로 단독 사용하지 않습니다."
+        }
+      ],
+      "title": "BRH 왕복·위상·에너지 진단"
+    },
+    {
+      "id": "spatial_eepf",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/eepf_positions.png",
+          "caption": "RF 603–682 (80 RF); exploratory diagnostics; 전체 E와 Ex를 구분합니다. 각 위치에서 E<500eV 사건으로 정규화."
+        },
+        {
+          "path": "figures/phase_eedf.png",
+          "caption": "RF 603–682 (80 RF); exploratory diagnostics; 중앙10%의 위상별 EEDF."
+        }
+      ],
+      "title": "위치별 EEPF·Ex 및 위상별 EEDF"
+    },
+    {
+      "id": "instantaneous_work",
+      "data_status": "available",
+      "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
+      "text": "",
+      "images": [
+        {
+          "path": "figures/instantaneous_work.png",
+          "caption": "RF 603–682 (80 RF); exploratory diagnostics; 순간 kick 에너지의 평균. 표준 heating의 <j>×<E>와 다릅니다."
+        }
+      ],
+      "title": "순간 전기장 일 지도"
+    }
+  ],
+  "downloads": [
+    {
+      "label": "저장된 실행 상태·실제 RF·종료 사유",
+      "path": "status.json",
+      "bytes": 7939,
+      "sha256": "17152be1f2a6e7f9911e230728a5e44a8f232c63212211ffcb80ec67c6f8b705",
+      "git_blob": "0e91caf5836f5506c999f7ec0a5f00c2aa48989d"
+    },
+    {
+      "label": "초기 입자 상태와 변환 기록",
+      "path": "261222_14mm_initial.zip",
+      "bytes": 19318906,
+      "sha256": "56e036609cc25a81373994ed4b057fcd837ad88159c9f81a5da80c0c2de8efa2",
+      "git_blob": "a6742b710556179bfd9a3a2118b2d159dd38a796"
+    },
+    {
+      "label": "표준 진단 원시 수치·이력: Measurement RF 603–682 (80 RF)",
+      "path": "261222_14mm_core.zip",
+      "bytes": 7719961,
+      "sha256": "9fc6f4154b0d718f712bd917d42629a51dcd35a94f6db97344a261600d2a8604",
+      "git_blob": "acbf3b31a2fa4a942e3fe3fd48c628ca84413c00"
+    },
+    {
+      "label": "입자 수 이력 CSV",
+      "path": "history.csv",
+      "bytes": 12205,
+      "sha256": "d5cfb5c89ad648454665849933c7f01a50ef94a9f41f830deaa9f544e452cd44",
+      "git_blob": "c5f7edff535c14f0eafc503c38279938bf8dfa95"
+    },
+    {
+      "label": "재시작 입자·동반 상태 (저장 RF 682; 보고서의 최신 RF와 다를 수 있음)",
+      "path": "261222_14mm_restart.zip",
+      "bytes": 25059858,
+      "sha256": "122b31b1aa4b1e36bd532f17fc48e164667848ce490364ab78073a89cda8eeee",
+      "git_blob": "3f1c54cefc17bc3efe658ebeeccebcf40166f566"
+    },
+    {
+      "label": "재시작 파일 provenance",
+      "path": "restart_manifest.json",
+      "bytes": 188,
+      "sha256": "50b45eabd70126ad37e99311f40168c18a8a0d361471b157f96e34dabc593b31",
+      "git_blob": "059e2d3514d562a1ff91e80af91256d98dc4e6d2"
+    },
+    {
+      "label": "BRH 사건·원시 energy counts·probe·일 지도 (1/2; 분할 시 모두 받기)",
+      "path": "261222_14mm_BRH_data_p01.zip",
+      "bytes": 49809401,
+      "sha256": "0d0e8f4edd63fd2430f783a4ad4ea9543f031af8be63f912ce9cc9b78959ea46",
+      "git_blob": "e145f11fead8a5712e204695feb0a0b5b76453e7"
+    },
+    {
+      "label": "BRH 사건·원시 energy counts·probe·일 지도 (2/2; 분할 시 모두 받기)",
+      "path": "261222_14mm_BRH_data_p02.zip",
+      "bytes": 10290881,
+      "sha256": "dbc74e7c1c081c9dacda225b8c007d8ab5768feb00a0687edf135e184de7005b",
+      "git_blob": "c8e20df1a1336b2f7793562d9ded4f2d3c1b76d1"
+    },
+    {
+      "label": "BRH 수치·표본 수·해석 범위",
+      "path": "measurement_summary.json",
+      "bytes": 6189,
+      "sha256": "058514ce84607a5469528489be22d1465b2d4078b76eb06065453feabab1ece0",
+      "git_blob": "8b810da3e2fbc821a5558e7c982150ab9c8cbfe4"
+    },
+    {
+      "label": "위치별 EEPF CSV (raw count 포함)",
+      "path": "data/position_eepf.csv",
+      "bytes": 307602,
+      "sha256": "5d0aeac022ea819705326bfe38c29633978722e246d2ab84cf3dba1a0836cffd",
+      "git_blob": "617f9f344d6c29f89c6543de67012d27a12417db"
+    },
+    {
+      "label": "종료 상태와 측정값",
+      "path": "completed_result.json",
+      "bytes": 1878,
+      "sha256": "2f4ac53afc7d3355f3a1041b81bd4103f8e2b6493fb71476b0b555e1641bc64a",
+      "git_blob": "032adad89ce2a25c1b25feb1830af2e3a49747dd"
+    }
+  ],
+  "metrics": [
+    [
+      "저장 체크포인트",
+      "RF 682"
+    ],
+    [
+      "정상 측정 누적",
+      "80 RF"
+    ],
+    [
+      "현재 단계",
+      "measurement"
+    ],
+    [
+      "안정성 확인",
+      "{\"e\": {\"block_mean_span\": 0.006687858638674545, \"fitted_drift\": 0.004241196519965908, \"passed\": true}, \"i\": {\"block_mean_span\": 0.006709483377542051, \"fitted_drift\": 0.004526458902485102, \"passed\": true}, \"passed\": true, \"balance\": {\"passed\": true, \"first_RF\": 401, \"last_RF\": 600, \"e_imbalance\": 0.011591570905219652, \"i_imbalance\": 0.011954785984907788, \"power_drift\": 0.0012043602360754548, \"ionizations\": 159685}}"
+    ],
+    [
+      "진행 상태 갱신",
+      "2026-12-23T10:37:34.815710+09:00"
+    ],
+    [
+      "실제 격자 간격",
+      "20.83 µm"
+    ],
+    [
+      "무충돌 1T 연속 구간",
+      "484"
+    ],
+    [
+      "해당 전자 UID",
+      "479"
+    ],
+    [
+      "1,000 RF당 연속 구간",
+      "6050.000"
+    ],
+    [
+      "전체 전자 순전력",
+      "355.8 W/m²"
+    ]
+  ]
+}

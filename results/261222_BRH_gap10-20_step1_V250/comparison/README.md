@@ -2,9 +2,9 @@
 
 [전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-60MHz-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-60MHz-topRF/results/261222_BRH_gap10-20_step1_V250/README.md)
 
-**계산 중** · 실행일 2026-12-22 (한국 시각) · 변경 조건: **BRH · 250 V · 10–20 mm 1 mm 탐색** · 보고서 갱신 2026-12-23T08:01:01+09:00
+**계산 중** · 실행일 2026-12-22 (한국 시각) · 변경 조건: **BRH · 250 V · 10–20 mm 1 mm 탐색** · 보고서 갱신 2026-12-23T10:37:56+09:00
 
-계획 11개 중 5개 조건의 종료 기록입니다. 이전 실행에서 10, 15, 20 mm 기록을 가져왔습니다. 이번 실행에서 11, 12 mm 계산을 마쳤습니다. 남은 간극은 13, 14, 16, 17, 18, 19 mm입니다. 지금까지 배경 기준을 통과한 자료에서 무충돌 연속 왕복 빈도는 15 mm에서 가장 높습니다. 소멸한 방전은 결측으로 표시합니다. 탐색을 마쳐도 순가열 최대점을 확정할 수 없습니다.
+계획 11개 중 6개 조건의 종료 기록입니다. 이전 실행에서 10, 15, 20 mm 기록을 가져왔습니다. 이번 실행에서 11, 12, 14 mm 계산을 마쳤습니다. 남은 간극은 13, 16, 17, 18, 19 mm입니다. 지금까지 배경 기준을 통과한 자료에서 무충돌 연속 왕복 빈도는 14 mm에서 가장 높습니다. 소멸한 방전은 결측으로 표시합니다. 탐색을 마쳐도 순가열 최대점을 확정할 수 없습니다.
 
 ## 실행 조건
 
@@ -12,11 +12,11 @@
 |---|---|
 | 기체 / 압력 / 온도 | Ar / 20 mTorr / 350 K |
 | 인가 파형 / 주파수 | 정현파 / 60 MHz |
-| 전압 / gap | 250 V peak / [10, 11, 12, 15, 20] mm |
+| 전압 / gap | 250 V peak / [10, 11, 12, 14, 15, 20] mm |
 | 전극 연결 | 상부 x=L RF / 하부 x=0 접지 |
 | 면적 / 형상 | 1D3V 동일 면적 평판, 환산 면적 1 cm²; 실제 지름·측벽 제외 |
 | 표면 / 충돌 모델 | 흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음 |
-| 격자 / 시간간격 / 입자 가중치 | 10 mm (161), 11 mm (529), 12 mm (577), 15 mm (721), 20 mm (961)점 / RF당 8000 전자 step / 112000 |
+| 격자 / 시간간격 / 입자 가중치 | 10 mm (161), 11 mm (529), 12 mm (577), 14 mm (673), 15 mm (721), 20 mm (961)점 / RF당 8000 전자 step / 112000 |
 | 코드 | 60 MHz BRH · 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단 |
 | 소스 이력 | control SHA256 051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조 |
 | 초기·재시작 상태 | 60 MHz에서 정상화한 인접 간극의 입자 상태를 변환한 뒤 안정화를 다시 확인합니다. 정밀 측정에서는 같은 간극의 탐색 결과를 이어갑니다. 기존 조건의 초기화 방식은 원 보고서에 기록했습니다. |
@@ -46,6 +46,7 @@
 | [10](../10mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |
 | [11](../11mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |
 | [12](../12mm/README.md) | 탐색 측정 완료 | 2901–3020 (120 RF) | 충족 | 미충족 |
+| [14](../14mm/README.md) | 탐색 측정 완료 | 603–682 (80 RF) | 충족 | 미충족 |
 | [15](../15mm/README.md) | 통계 기준 충족 | 2901–3120 (220 RF) | 충족 | 충족 |
 | [20](../20mm/README.md) | 통계 기준 충족 | 3152–3371 (220 RF) | 충족 | 충족 |
 
@@ -61,27 +62,27 @@
 
 ## RF heating
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 전위·전기장
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 평균 에너지·이온화
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 에너지 분포
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 전극 flux·손실
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## 전력 전달·손실
 
-조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
+조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [20 mm](../20mm/README.md)
 
 ## Gap별 BRH 후보 비교
 
@@ -96,6 +97,7 @@
 | Gap mm | 검출 왕복 UID | 후보 보유 UID | 후보 왕복 사건 | 후보 episode | 후보 사건/보유 UID 평균 | UID당 최대 사건 | 최대 연속 1T 왕복 |
 |---:|---:|---:|---:|---:|---:|---:|---:|
 | 12 | 2290 | 158 | 191 | 168 | 1.209 | 4 | 5 |
+| 14 | 9364 | 1064 | 1365 | 1129 | 1.283 | 6 | 7 |
 | 15 | 20050 | 2392 | 3113 | 2643 | 1.301 | 6 | 6 |
 | 20 | 22875 | 401 | 450 | 410 | 1.122 | 5 | 4 |
 
@@ -121,6 +123,10 @@
 
 12 mm, UID 31010: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
+![14 mm, UID 339608: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_14mm.png)
+
+14 mm, UID 339608: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
+
 ![15 mm, UID 52338: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_15mm.png)
 
 15 mm, UID 52338: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
@@ -140,11 +146,12 @@
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
-| gap별 파라미터 CSV | [gap_parameters.csv](data/gap_parameters.csv) | 3.4 KiB |
-| 계획 gap 전체 상태 CSV | [gap_status.csv](data/gap_status.csv) | 303 B |
-| 전자별 횟수·episode 에너지·선택 궤적 CSV 모음 | [261222_BRH_comparison.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261222_BRH_gap10-20_step1_V250/comparison/261222_BRH_comparison.zip) | 2.43 MiB |
-| 원자료 구간·SHA·에너지 장부 검증 | [analysis_provenance.json](analysis_provenance.json) | 5.0 KiB |
+| gap별 파라미터 CSV | [gap_parameters.csv](data/gap_parameters.csv) | 4.2 KiB |
+| 계획 gap 전체 상태 CSV | [gap_status.csv](data/gap_status.csv) | 357 B |
+| 전자별 횟수·episode 에너지·선택 궤적 CSV 모음 | [261222_BRH_comparison.zip](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/raw/refs/heads/results/20mTorr-60MHz-topRF/results/261222_BRH_gap10-20_step1_V250/comparison/261222_BRH_comparison.zip) | 3.30 MiB |
+| 원자료 구간·SHA·에너지 장부 검증 | [analysis_provenance.json](analysis_provenance.json) | 5.9 KiB |
 | 12 mm 전자 UID별 관측 횟수 | [12mm_uid_counts.csv.gz](data/12mm_uid_counts.csv.gz) | 8.8 KiB |
+| 14 mm 전자 UID별 관측 횟수 | [14mm_uid_counts.csv.gz](data/14mm_uid_counts.csv.gz) | 37.9 KiB |
 | 15 mm 전자 UID별 관측 횟수 | [15mm_uid_counts.csv.gz](data/15mm_uid_counts.csv.gz) | 80.8 KiB |
 | 20 mm 전자 UID별 관측 횟수 | [20mm_uid_counts.csv.gz](data/20mm_uid_counts.csv.gz) | 86.4 KiB |
 
