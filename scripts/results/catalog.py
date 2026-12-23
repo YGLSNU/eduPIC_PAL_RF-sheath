@@ -78,7 +78,7 @@ def condition_rows(c):
             ('표면 / 충돌 모델',c.get('surface_model','흡수 경계, SEE·전자 반사 없음; ground-state Ar MCC')),
             ('격자 / 시간간격 / 입자 가중치',f'{c.get("grid_points","원본 참조")}점 / RF당 {c.get("steps_per_RF",4000)} 전자 step / {c.get("weight","원본 참조")}')]
 
-def render_report(m):
+def full_report(m):
     validate(m);c=m['conditions'];s=m['source']
     execution_date=(f'원 실행일 {m["original_execution_date"]} · 이번 스캔 등록일 {m["date"]}'
                     if m.get('reused_from_run') else f'실행일 {m["date"]}')
@@ -147,38 +147,127 @@ def render_report(m):
 def record(m):
     return {k:m[k] for k in ['id','branch','date','title','status','changed_conditions','conditions','cases','scan_parameter','comparison_path','summary'] if k in m}
 
+REPORT_ZIP='https://raw.githubusercontent.com/'+REPO+'/refs/heads/main/reports/eduPIC-report.zip'
+PRIMARY={
+    '261222_BRH_gap10-20_step1_V250':'BRH · 60 MHz · 10–20 mm · 1 mm 간격',
+    '261218_BRH_gap10_step5_V250':'BRH · 60 MHz · 10·15·20 mm',
+    '261124_BRH_gap20-80_step5':'BRH · 13.56 MHz · 20–80 mm · 5 mm 간격',
+    '261126_PSR_gap15_f60_V150':'PSR · 60 MHz · 15 mm · 1–64차 고조파',
+}
+def folded(title,parts):
+    return ['<details>',f'<summary>{escape(title)}</summary>','',*parts,'','</details>',''] if parts else []
+
+def concise_status(status):
+    return {'measurement_complete':'탐색 측정 완료','criteria_met':'기준 충족','measurement_limit_reached':'측정 상한 · 미충족','extinguished':'소멸'}.get(status,label(status))
+
+def report_cta():
+    return [f'**[그래프별 복사 · Excel 다운로드용 보고서]({REPORT_ZIP})**　ZIP을 풀고 `eduPIC.html`을 열어 주세요.','']
+
+def render_report(m):
+    """Keep the full scientific record in collapsible sections with real links."""
+    key=m['id']
+    if key not in PRIMARY and '_precision_V250' not in key:return full_report(m)
+    full=full_report(m)
+    c=m['conditions'];parent=not m.get('report_directory')
+    title=PRIMARY.get(key,m['title']) if parent else m['title']
+    original=m.get('original_execution_date',m['date'])
+    conditions=f"{c.get('gas','Ar')} {c['pressure_mTorr']:g} mTorr · {c.get('temperature_K',350)} K · {c['frequency_MHz']:g} MHz"
+    peak=c['voltage_peak_V']
+    if isinstance(peak,list):peak=peak[0]
+    conditions+=f' · 상부 RF {peak:g} V peak · 하부 접지'
+    nav=[f'[연구 목록]({WEB})']
+    if not parent:nav.append(f'[실행 요약]({blob(m["branch"],"results/"+key+"/README.md")})')
+    if m.get('cases'):nav.append('[간극별 결과](#조건별-결과)')
+    nav.append('[원자료](#파일과-재시작)')
+    label1=concise_status(m['status'])
+    if 'precision' in key and m['status']=='measurement_complete':label1='측정 완료 · 판정 별도'
+    if key=='261218_BRH_gap10_step5_V250' and m['status']=='measurement_complete':label1='측정 종료'
+    lines=['# '+title,'',' · '.join(nav),'',f'**{label1}**　{conditions}',f'　· 실행일 {original} (KST)'+(' · 기존 측정 재사용' if m.get('reused_from_run') else ''),'']
+    summary=m.get('summary','')
+    if parent and key=='261124_BRH_gap20-80_step5':
+        summary='20·25 mm에서 전자가 소멸했습니다. 30–80 mm는 각 1,000 RF를 측정하고 상한에서 종료했습니다. 무충돌 연속 왕복은 50 mm에서 63구간으로 가장 많았습니다. 순가열 최대점은 미확정입니다.'
+    elif parent and key=='261126_PSR_gap15_f60_V150':
+        summary='RF 3023–4022에서 전자 순전력은 165.624 W/m², 전류 THD는 5.924%입니다. 고조파가 검출됐고 PSR에 의한 가열 증가는 미확정입니다.'
+    elif not parent and len(summary)>190:
+        summary=m.get('measurement_note','')
+    if summary:lines.extend([summary,''])
+    if key in PRIMARY:lines.extend(report_cta())
+    links=[]
+    for x in m.get('related_links',[]):
+        if x['url'].endswith('source.zip'):continue
+        short={'research_report/README.md':'물리 분석','beam_review/README.md':'빔·왕복','comparison/README.md':'간극 비교','METHOD.md':'측정 기준','origin/README.md':'기존 Excel 모음','PSR_review.md':'차수별 분석'}.get(x['url'],x['label'])
+        links.append(f'[{short}]({x["url"]})')
+    if links:lines+=[' · '.join(links),'']
+    if m.get('setup_image'):lines += [f'![전극 연결]({m["setup_image"]})','']
+    def segment(start,end):
+        return full.split(start,1)[1].split(end,1)[0].strip() if start in full else ''
+    def section(sec):
+        heading=sec.get('title',dict(STANDARD_SECTIONS).get(sec['id'],sec['id']))
+        body=sec.get('text','').strip()
+        if sec.get('data_status')=='unavailable':body='자료 없음 · '+sec['reason']
+        if not body and not sec.get('images') and not sec.get('table'):
+            body=sec.get('availability') or '저장 자료 없음'
+            if m.get('cases'):
+                body+='\n\n[조건별 결과에서 간극 선택](#조건별-결과) · '+' · '.join(f'[{case["gap_mm"]} mm]({case["path"]})' for case in m['cases'])
+        out=['## '+heading,'']
+        if body:out+=[body,'']
+        for im in sec.get('images',[]):
+            caption=im.get('caption',heading)
+            out += [f'![{heading}]({im["path"]})','',caption,'']
+        if sec.get('table'):out += [sec['table'],'']
+        return out
+    main_id='collisionfree' if key.startswith(('261222','261218')) or 'precision' in key else ('collisionfree_1T_review' if 'BRH' in key else 'interpretation')
+    if not parent:main_id='density' if 'comparison' in m.get('report_directory','') else 'bounce'
+    includes=set()
+    for sec in m['sections']:
+        if sec['id']==main_id and sec.get('images'):
+            lines+=section(sec);includes.add(main_id);break
+    if m.get('cases'):
+        body=segment('## 조건별 결과\n','## 자료 범위')
+        body=body.replace('측정 완료·통계 기준 별도','탐색 완료').replace('측정 상한·기준 미충족','상한 · 미충족')
+        lines+=['## 조건별 결과','',body,'']
+    if m.get('metrics'):
+        small=[a for a in m['metrics'] if len(str(a[1]))<80][:10]
+        if small:lines+=['## 핵심 수치','','| 항목 | 값 |','|---|---:|',*[f'| {escape(k)} | {escape(v)} |' for k,v in small],'']
+    rest=[s for s in m['sections'] if s['id'] not in includes]
+    groups=[('방전과 전자 분포',{'density','heating','fields','ionization','distributions','spatial_eepf','instantaneous_work'}),
+            ('수렴과 전력·입자 수지',{'convergence','walls','power'}),('왕복과 고조파 분석' if 'PSR' in key else '왕복·에너지 상세 분석',None)]
+    for title1,pool in groups:
+        picked=[s for s in rest if pool is None or s['id'] in pool]
+        rest=[s for s in rest if s not in picked]
+        if picked:lines+=folded(title1,[line for s in picked for line in section(s)])
+    config=segment('## 실행 조건\n','상태와 그래프는')
+    detail=[config,'',m.get('summary','') if summary!=m.get('summary','') else '', '']
+    if m.get('report_updated'):detail.append('보고서 갱신 '+m['report_updated'])
+    detail+=['','## 자료 범위','',segment('## 자료 범위\n','\n## '),'','## 읽는 기준','',segment('## 읽는 기준\n','## 파일과 재시작')]
+    lines+=folded('실행 조건 · 수치 기준 · 출처',detail)
+    lines+=['## 파일과 재시작','']
+    downloads=full.split('## 파일과 재시작\n',1)[1].strip()
+    lines+=folded(f'수치 자료와 체크포인트 ({len(m.get("downloads",[]))}개)',[downloads])
+    return '\n'.join(lines).rstrip()+'\n'
+
 def render_catalog(records,branch):
-    all_records=sorted(records,key=lambda m:(m['date'],m['id']),reverse=True)
-    visible=[m for m in all_records if m['branch']==branch] if branch.startswith('results/') else all_records
-    lines=['# eduPIC 연구 결과 · 실행 목록','',
-           '**이 페이지를 북마크하면 실행일·변경 조건으로 결과와 다운로드를 찾을 수 있습니다.**','',
-           f'[전체 목록]({WEB}) · [75 mTorr 기본 조건]({WEB}/tree/results/75mTorr) · [20 mTorr 상부 RF]({WEB}/tree/results/20mTorr-topRF) · [실행 코드]({WEB}/tree/{CODE_BRANCH})','']
-    if branch=='results/75mTorr':
-        lines += ['공통 조건: Ar **75.006 mTorr (원본 10 Pa)**, 350 K, 13.56 MHz, 250 V peak, gap 25 mm. **하부 x=0 RF / 상부 x=L 접지**. 이 조건들은 실행 이름에서 생략합니다.','']
-    elif branch=='results/20mTorr-topRF':
-        lines += ['공통 조건: Ar **20 mTorr**, 350 K, 13.56 MHz, **상부 RF / 하부 접지**. gap·전압 등 변경한 조건은 각 실행 이름에 표시합니다. 압력 대조 진단은 개별 보고서의 실제 압력을 따릅니다.','']
-    elif branch==CODE_BRANCH:
-        lines += ['이 브랜치는 **시뮬레이션을 실행·관리하는 코드 작업 브랜치**입니다. 이전 이름의 voltage scan은 전압을 바꿔 독립 계산한다는 뜻입니다.', '',
-                  '`C/eduPIC.cc` 계열을 C++11로 컴파일하며, 기존 `scripts/voltage_scan/`과 `C/eduPIC.cc`는 25 mm 전압 스캔용입니다. BRH는 `C/eduPIC_brh.cc`와 `scripts/brh_scan/`에서 gap별로 별도 컴파일합니다. 실제 실행 조건과 보관 소스는 각 결과의 run.json·source ZIP을 따릅니다.', '',
-                  '[컴파일·전압별 실행 설명](scripts/voltage_scan/README.md) · [결과 등록 방법](docs/RESULTS_GUIDE.md)', '']
-    else:
-        lines += ['`main`은 원본 코드와 전체 결과의 입구, `simulation/*`은 실행 코드, `results/*`은 공통 조건별 결과 보관입니다. GitHub는 저장·열람 장소이며 계산은 클라우드 실행 환경에서 수행합니다.','']
-    brh=[m for m in all_records if '_BRH_' in m['id']]
-    if brh:
-        latest=brh[0]
-        lines += [f'**BRH (bounce resonance heating):** [gap 스캔 진행·결과]({blob(latest["branch"],"results/"+latest["id"]+"/README.md")}) · [진단·실행 설명]({blob(CODE_BRANCH,"scripts/brh_scan/README.md")})','']
-        if latest.get('comparison_path'):
-            lines += [f'[Gap별 플라즈마 파라미터·전자별 반복 가열 요약]({blob(latest["branch"],"results/"+latest["id"]+"/"+latest["comparison_path"])})','']
-    lines += ['## 실행 기록','','| 실행일 KST | 실행 / 바꾼 조건 | 주요 조건 | 상태 | 결과 |','|---|---|---|---|---|']
-    for m in visible:
-        c=m['conditions'];p=c.get('pressure_mTorr');p=f'{p:g}' if isinstance(p,(float,int)) else str(p)
-        v=c.get('voltage_peak_V',[]);v=v if isinstance(v,list) else [v]
-        conditions=f'{p} mTorr · {c.get("gap_mm","—")} mm · {"/".join(str(x) for x in v)} V peak'
-        lines.append(f'| {m["date"]} | **{m["id"]}**<br>{escape(m["changed_conditions"])} | {conditions} | {label(m["status"])} | [보고서·그림·파일]({blob(m["branch"],"results/"+m["id"]+"/README.md")}) |')
-    if not visible:lines += ['| — | 등록된 실행 없음 | — | — | — |']
-    lines += ['', '각 보고서 첫 화면에서 조건표·평균 구간·종료 이유를 확인할 수 있습니다. 소멸·미완료는 정상 방전의 통계 수렴과 다르게 표시합니다.','',
-              '## 이후 결과 추가','','새 실행은 `results/YYMMDD_바꾼조건/run.json`과 그래프·자료를 함께 등록합니다. 등록 도구가 보고서와 목록을 갱신하며, GitHub Actions도 결과 push 뒤 전체 목록을 동기화합니다.', '',
-              '[파일 이름·보고서·업로드 기준](docs/RESULTS_GUIDE.md) · [전체 결과 점검 기록](docs/RESULT_AUDIT.md) · [브랜치·이름 변경 이력](docs/MIGRATION.md) · [eduPIC 원본 소개·논문·라이선스](docs/UPSTREAM.md)', '']
+    visible=[x for x in sorted(records,key=lambda m:(m['date'],m['id']),reverse=True) if not branch.startswith('results/') or x['branch']==branch]
+    lines=['# eduPIC · 플라즈마 시뮬레이션','',
+           f'[전체]({WEB}) · [60 MHz]({WEB}/tree/results/20mTorr-60MHz-topRF) · [13.56 MHz]({WEB}/tree/results/20mTorr-topRF) · [75 mTorr]({WEB}/tree/results/75mTorr) · [코드]({WEB}/tree/{CODE_BRANCH})','']
+    if branch==CODE_BRANCH:lines+=['상부 RF 시뮬레이션 코드와 실행 관리 도구를 보관하는 브랜치입니다.','']
+    if branch!='results/75mTorr':lines+=report_cta()
+    def table(group):
+        lines=['| 실행일 (KST) | 연구 조건과 보고서 | 상태 |','|---|---|---|']
+        for m in group:
+            title=PRIMARY.get(m['id'],m['title'])
+            if m['id']=='261123_BRH_gap25-120':title+=' · 25–120 mm'
+            if m['id'] in PRIMARY:title+=' · '+('150 V' if 'PSR' in m['id'] else '250 V')
+            url=blob(m['branch'],'results/'+m['id']+'/README.md')
+            short=label(m['status']).replace('측정 완료·통계 기준 별도','측정 종료')
+            lines.append(f'| {m["date"]} | [{escape(title)}]({url}) | {short} |')
+        return lines
+    active=[x for x in visible if x['id'] in PRIMARY and not x['id'].startswith('261218') or '_precision_' in x['id']]
+    older=[x for x in visible if x not in active]
+    if active:lines+=['## 주요 결과','']+table(active)+['']
+    if older:
+        lines+=folded(f'이전 계산과 검증 기록 ({len(older)}개)',table(older)) if active else table(older)+['']
+    lines += ['[결과 등록 안내](docs/RESULTS_GUIDE.md) · [점검 이력](docs/RESULT_AUDIT.md) · [브랜치 이력](docs/MIGRATION.md) · [원본 코드와 논문](docs/UPSTREAM.md)','']
     return '\n'.join(lines)
 
 def load_local(root):
