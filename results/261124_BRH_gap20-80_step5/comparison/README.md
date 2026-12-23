@@ -1,45 +1,94 @@
-# 261124_BRH_gap20-80_step5 · Gap별 플라즈마 파라미터·전자별 BRH 후보 요약
+# Gap별 플라즈마 파라미터·전자별 BRH 후보 요약
 
-[전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md)
+[연구 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [실행 요약](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md) · [원자료](#파일과-재시작)
 
-**측정 완료·통계 기준 별도** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap20–80 mm 비교** · 보고서 갱신 2026-12-21T15:30:04+09:00
+**탐색 측정 완료**　Ar 20 mTorr · 350 K · 13.56 MHz · 상부 RF 250 V peak · 하부 접지
+　· 실행일 2026-11-24 (KST)
 
-**[간극 비교·빔 분석 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)
+아래 gap별 RF 구간 표. 원래 측정 epoch만 사용; warmup·pilot·폐기된 epoch 제외.
 
-13개 계획 조건의 실제 상태와 확보된 측정만 비교합니다. 실행일은 원 계산 시작일이며 보고서 갱신일과 구분합니다. 기존 조건 재사용은 CSV의 reused_from_run·execution_date와 개별 보고서에 표시합니다. 20·25 mm는 전자 소멸, 30–80 mm는 각각 측정 1,000 RF 상한 종료입니다. 계산 종료와 전체 수렴·BRH 확정은 구분합니다.
-
-## 실행 조건
-
-| 항목 | 값 |
-|---|---|
-| 기체 / 압력 / 온도 | Ar / 20 mTorr / 350 K |
-| 인가 파형 / 주파수 | 정현파 / 13.56 MHz |
-| 전압 / gap | 250 V peak / [20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80] mm |
-| 전극 연결 | 상부 x=L RF / 하부 x=0 접지 |
-| 면적 / 형상 | 1D3V 동일 면적 평판, 환산 면적 1 cm²; 실제 지름·측벽 제외 |
-| 표면 / 충돌 모델 | 흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음 |
-| 격자 / 시간간격 / 입자 가중치 | 321–1281 (dx ≤62.5 µm)점 / RF당 8000 전자 step / 112000 |
-| 코드 | 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단 |
-| 소스 이력 | control SHA256 734ca36277917791d6e48860de1d6b084194a8649fec382170da8f2fd26412a1; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조 |
-| 초기·재시작 상태 | 40mm·250V RF2001 저장 입자에서 분포 재표본·x 변환·시간 stagger 변환. gap별 초기 물리 밀도와 가중치 고정. 과도구간은 정상 측정에서 제외. |
-| 측정 구간 | 아래 gap별 RF 구간 표. 원래 측정 epoch만 사용; warmup·pilot·폐기된 epoch 제외. |
-
-상태와 그래프는 마지막 저장 자료이며 실시간 CPU 실행 화면은 아닙니다.
+**[그래프별 복사 · Excel 다운로드용 보고서](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/main/reports/eduPIC-report.zip)**　ZIP을 풀고 `eduPIC.html`을 열어 주세요.
 
 [전체 gap 진행·개별 결과](../README.md) · [진단 정의·수렴 기준](../METHOD.md)
 
-## 자료 범위
+## 밀도 공간분포
 
-| 진단 | 제공 상태 | 저장·해석 범위 |
-|---|---|---|
-| 수렴·입자 수지 | 부분 자료 | 13개 조건의 실제 종료 상태와 입자 수 이력입니다. 30–80 mm는 상한 종료이며 전체 수렴을 뜻하지 않습니다. |
-| 밀도 공간분포 | 자료 있음 | 30–80 mm 각 1,000 RF의 gap별 파라미터 비교입니다. 20·25 mm는 소멸로 정상 측정이 없습니다. 아래 정의와 CSV의 평균 구간을 따릅니다. |
-| RF heating | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
-| 전위·전기장 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
-| 평균 에너지·이온화 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
-| 에너지 분포 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
-| 전극 flux·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
-| 전력 전달·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+전자 밀도는 체적 평균과 중앙10%를 구분합니다. Te_eff=2〈E〉/3는 입자 수로 가중한 에너지 환산 온도(eV)이며, 비맥스웰 분포의 단일 열역학 온도나 drift를 뺀 온도가 아닙니다. Eout은 유효 쉬스 전기장 반사 후 x/L=0.75(상부),0.25(하부) 기준면에서 벌크 방향으로 나오는 전자의 전체 에너지이며 각 검출 반사 사건을 동일 가중합니다. 단일 beam 에너지나 PROES 궤적 에너지와 동일시하지 않습니다. Ex·중앙값·P10/P90도 CSV에 있습니다. 전력은 순간 이산 field work의 합/시간/면적이며 발생기 총 전력과 다릅니다.
+
+30–80 mm 항목별 상세: [30 mm](../30mm/README.md#밀도-공간분포) · [35 mm](../35mm/README.md#밀도-공간분포) · [40 mm](../40mm/README.md#밀도-공간분포) · [45 mm](../45mm/README.md#밀도-공간분포) · [50 mm](../50mm/README.md#밀도-공간분포) · [55 mm](../55mm/README.md#밀도-공간분포) · [60 mm](../60mm/README.md#밀도-공간분포) · [65 mm](../65mm/README.md#밀도-공간분포) · [70 mm](../70mm/README.md#밀도-공간분포) · [75 mm](../75mm/README.md#밀도-공간분포) · [80 mm](../80mm/README.md#밀도-공간분포)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#밀도-공간분포) · [25 mm 기록](../25mm/README.md#밀도-공간분포).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Plasma` · `ExitEnergy` · `PowerIon`
+
+![밀도 공간분포](figures/gap_parameters.png)
+
+실제 측정 epoch의 평균. 채운 점은 배경 기준 충족, 빈 점은 미충족. Eout P90은 분포의 90백분위수이며 오차막대가 아닙니다.
+
+<details>
+<summary>방전과 전자 분포</summary>
+
+## RF heating
+
+50 mm의 기존 진단 그림을 표시합니다.
+
+30–80 mm 항목별 상세: [30 mm](../30mm/README.md#rf-heating) · [35 mm](../35mm/README.md#rf-heating) · [40 mm](../40mm/README.md#rf-heating) · [45 mm](../45mm/README.md#rf-heating) · [50 mm](../50mm/README.md#rf-heating) · [55 mm](../55mm/README.md#rf-heating) · [60 mm](../60mm/README.md#rf-heating) · [65 mm](../65mm/README.md#rf-heating) · [70 mm](../70mm/README.md#rf-heating) · [75 mm](../75mm/README.md#rf-heating) · [80 mm](../80mm/README.md#rf-heating)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#rf-heating) · [25 mm 기록](../25mm/README.md#rf-heating).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Heat_e` · `Heat_i` · `Grid`
+
+![RF heating](figures/example_50mm_heating.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
+
+## 전위·전기장
+
+50 mm의 기존 진단 그림을 표시합니다.
+
+30–80 mm 항목별 상세: [30 mm](../30mm/README.md#전위전기장) · [35 mm](../35mm/README.md#전위전기장) · [40 mm](../40mm/README.md#전위전기장) · [45 mm](../45mm/README.md#전위전기장) · [50 mm](../50mm/README.md#전위전기장) · [55 mm](../55mm/README.md#전위전기장) · [60 mm](../60mm/README.md#전위전기장) · [65 mm](../65mm/README.md#전위전기장) · [70 mm](../70mm/README.md#전위전기장) · [75 mm](../75mm/README.md#전위전기장) · [80 mm](../80mm/README.md#전위전기장)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#전위전기장) · [25 mm 기록](../25mm/README.md#전위전기장).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Potential` · `E_Field` · `Grid`
+
+![전위·전기장](figures/example_50mm_fields.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
+
+## 평균 에너지·이온화
+
+50 mm의 기존 진단 그림을 표시합니다.
+
+30–80 mm 항목별 상세: [30 mm](../30mm/README.md#평균-에너지이온화) · [35 mm](../35mm/README.md#평균-에너지이온화) · [40 mm](../40mm/README.md#평균-에너지이온화) · [45 mm](../45mm/README.md#평균-에너지이온화) · [50 mm](../50mm/README.md#평균-에너지이온화) · [55 mm](../55mm/README.md#평균-에너지이온화) · [60 mm](../60mm/README.md#평균-에너지이온화) · [65 mm](../65mm/README.md#평균-에너지이온화) · [70 mm](../70mm/README.md#평균-에너지이온화) · [75 mm](../75mm/README.md#평균-에너지이온화) · [80 mm](../80mm/README.md#평균-에너지이온화)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#평균-에너지이온화) · [25 mm 기록](../25mm/README.md#평균-에너지이온화).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `MeanEnergy` · `Ionization` · `Grid`
+
+![평균 에너지·이온화](figures/example_50mm_ionization.png)
+
+50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
+
+## 에너지 분포
+
+50 mm의 기존 진단 그림을 표시합니다.
+
+30–80 mm 항목별 상세: [30 mm](../30mm/README.md#에너지-분포) · [35 mm](../35mm/README.md#에너지-분포) · [40 mm](../40mm/README.md#에너지-분포) · [45 mm](../45mm/README.md#에너지-분포) · [50 mm](../50mm/README.md#에너지-분포) · [55 mm](../55mm/README.md#에너지-분포) · [60 mm](../60mm/README.md#에너지-분포) · [65 mm](../65mm/README.md#에너지-분포) · [70 mm](../70mm/README.md#에너지-분포) · [75 mm](../75mm/README.md#에너지-분포) · [80 mm](../80mm/README.md#에너지-분포)
+
+20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#에너지-분포) · [25 mm 기록](../25mm/README.md#에너지-분포).
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `EEPF` · `IonEnergy`
+
+![에너지 분포](figures/example_50mm_distributions.png)
+
+50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
+
+
+</details>
+
+<details>
+<summary>수렴과 전력·입자 수지</summary>
 
 ## 수렴·입자 수지
 
@@ -67,79 +116,9 @@
 
 [Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `RF_density` · `RF_ratio`
 
-![전체 gap의 기존 입자 수·체적 평균 밀도 이력. 안정화 과도구간을 포함합니다.](figures/overview_progress.png)
+![수렴·입자 수지](figures/overview_progress.png)
 
 전체 gap의 기존 입자 수·체적 평균 밀도 이력. 안정화 과도구간을 포함합니다.
-
-## 밀도 공간분포
-
-전자 밀도는 체적 평균과 중앙10%를 구분합니다. Te_eff=2〈E〉/3는 입자 수로 가중한 에너지 환산 온도(eV)이며, 비맥스웰 분포의 단일 열역학 온도나 drift를 뺀 온도가 아닙니다. Eout은 유효 쉬스 전기장 반사 후 x/L=0.75(상부),0.25(하부) 기준면에서 벌크 방향으로 나오는 전자의 전체 에너지이며 각 검출 반사 사건을 동일 가중합니다. 단일 beam 에너지나 PROES 궤적 에너지와 동일시하지 않습니다. Ex·중앙값·P10/P90도 CSV에 있습니다. 전력은 순간 이산 field work의 합/시간/면적이며 발생기 총 전력과 다릅니다.
-
-30–80 mm 항목별 상세: [30 mm](../30mm/README.md#밀도-공간분포) · [35 mm](../35mm/README.md#밀도-공간분포) · [40 mm](../40mm/README.md#밀도-공간분포) · [45 mm](../45mm/README.md#밀도-공간분포) · [50 mm](../50mm/README.md#밀도-공간분포) · [55 mm](../55mm/README.md#밀도-공간분포) · [60 mm](../60mm/README.md#밀도-공간분포) · [65 mm](../65mm/README.md#밀도-공간분포) · [70 mm](../70mm/README.md#밀도-공간분포) · [75 mm](../75mm/README.md#밀도-공간분포) · [80 mm](../80mm/README.md#밀도-공간분포)
-
-20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#밀도-공간분포) · [25 mm 기록](../25mm/README.md#밀도-공간분포).
-
-[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Plasma` · `ExitEnergy` · `PowerIon`
-
-![실제 측정 epoch의 평균. 채운 점은 배경 기준 충족, 빈 점은 미충족. Eout P90은 분포의 90백분위수이며 오차막대가 아닙니다.](figures/gap_parameters.png)
-
-실제 측정 epoch의 평균. 채운 점은 배경 기준 충족, 빈 점은 미충족. Eout P90은 분포의 90백분위수이며 오차막대가 아닙니다.
-
-## RF heating
-
-50 mm의 기존 진단 그림을 표시합니다.
-
-30–80 mm 항목별 상세: [30 mm](../30mm/README.md#rf-heating) · [35 mm](../35mm/README.md#rf-heating) · [40 mm](../40mm/README.md#rf-heating) · [45 mm](../45mm/README.md#rf-heating) · [50 mm](../50mm/README.md#rf-heating) · [55 mm](../55mm/README.md#rf-heating) · [60 mm](../60mm/README.md#rf-heating) · [65 mm](../65mm/README.md#rf-heating) · [70 mm](../70mm/README.md#rf-heating) · [75 mm](../75mm/README.md#rf-heating) · [80 mm](../80mm/README.md#rf-heating)
-
-20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#rf-heating) · [25 mm 기록](../25mm/README.md#rf-heating).
-
-[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Heat_e` · `Heat_i` · `Grid`
-
-![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](figures/example_50mm_heating.png)
-
-50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
-
-## 전위·전기장
-
-50 mm의 기존 진단 그림을 표시합니다.
-
-30–80 mm 항목별 상세: [30 mm](../30mm/README.md#전위전기장) · [35 mm](../35mm/README.md#전위전기장) · [40 mm](../40mm/README.md#전위전기장) · [45 mm](../45mm/README.md#전위전기장) · [50 mm](../50mm/README.md#전위전기장) · [55 mm](../55mm/README.md#전위전기장) · [60 mm](../60mm/README.md#전위전기장) · [65 mm](../65mm/README.md#전위전기장) · [70 mm](../70mm/README.md#전위전기장) · [75 mm](../75mm/README.md#전위전기장) · [80 mm](../80mm/README.md#전위전기장)
-
-20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#전위전기장) · [25 mm 기록](../25mm/README.md#전위전기장).
-
-[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Potential` · `E_Field` · `Grid`
-
-![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](figures/example_50mm_fields.png)
-
-50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
-
-## 평균 에너지·이온화
-
-50 mm의 기존 진단 그림을 표시합니다.
-
-30–80 mm 항목별 상세: [30 mm](../30mm/README.md#평균-에너지이온화) · [35 mm](../35mm/README.md#평균-에너지이온화) · [40 mm](../40mm/README.md#평균-에너지이온화) · [45 mm](../45mm/README.md#평균-에너지이온화) · [50 mm](../50mm/README.md#평균-에너지이온화) · [55 mm](../55mm/README.md#평균-에너지이온화) · [60 mm](../60mm/README.md#평균-에너지이온화) · [65 mm](../65mm/README.md#평균-에너지이온화) · [70 mm](../70mm/README.md#평균-에너지이온화) · [75 mm](../75mm/README.md#평균-에너지이온화) · [80 mm](../80mm/README.md#평균-에너지이온화)
-
-20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#평균-에너지이온화) · [25 mm 기록](../25mm/README.md#평균-에너지이온화).
-
-[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `MeanEnergy` · `Ionization` · `Grid`
-
-![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](figures/example_50mm_ionization.png)
-
-50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
-
-## 에너지 분포
-
-50 mm의 기존 진단 그림을 표시합니다.
-
-30–80 mm 항목별 상세: [30 mm](../30mm/README.md#에너지-분포) · [35 mm](../35mm/README.md#에너지-분포) · [40 mm](../40mm/README.md#에너지-분포) · [45 mm](../45mm/README.md#에너지-분포) · [50 mm](../50mm/README.md#에너지-분포) · [55 mm](../55mm/README.md#에너지-분포) · [60 mm](../60mm/README.md#에너지-분포) · [65 mm](../65mm/README.md#에너지-분포) · [70 mm](../70mm/README.md#에너지-분포) · [75 mm](../75mm/README.md#에너지-분포) · [80 mm](../80mm/README.md#에너지-분포)
-
-20·25 mm는 전자 소멸로 정상 측정이 없습니다. [20 mm 기록](../20mm/README.md#에너지-분포) · [25 mm 기록](../25mm/README.md#에너지-분포).
-
-[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `EEPF` · `IonEnergy`
-
-![50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.](figures/example_50mm_distributions.png)
-
-50 mm 표시 예시 · Last native block RF 2332–2351 only (20 RF); pooled EEDF uses raw new histogram counts; 정규화된 서로 다른 블록 EEPF는 임의로 합치지 않습니다.
 
 ## 전극 flux·손실
 
@@ -151,7 +130,7 @@
 
 [Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `WallFlux`
 
-![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)](figures/example_50mm_walls.png)
+![전극 flux·손실](figures/example_50mm_walls.png)
 
 50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF)
 
@@ -165,9 +144,15 @@
 
 [Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/50mm/BRH_50mm.xlsx)  ·  `Power`
 
-![50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.](figures/example_50mm_power.png)
+![전력 전달·손실](figures/example_50mm_power.png)
 
 50 mm 표시 예시 · Measurement RF 1352–2351 (1000 RF); 이산 field work와 벽 운동에너지 유출. 전체 전력 폐합은 아닙니다.
+
+
+</details>
+
+<details>
+<summary>왕복·에너지 상세 분석</summary>
 
 ## Gap별 BRH 후보 비교
 
@@ -175,7 +160,7 @@
 
 [Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Candidate` · `CandidateWork` · `CandidateUID`
 
-![오차막대는 기존20/40RF 블록의 탐색적 불확실도입니다. 수치/모델 오차와 반복 중단의 신뢰수준을 보증하지 않습니다.](figures/gap_brh.png)
+![Gap별 BRH 후보 비교](figures/gap_brh.png)
 
 오차막대는 기존20/40RF 블록의 탐색적 불확실도입니다. 수치/모델 오차와 반복 중단의 신뢰수준을 보증하지 않습니다.
 
@@ -199,7 +184,7 @@
 
 [Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `UID_counts` · `UID_episodes`
 
-![0회인 UID를 포함한 분포. 관측 창이 서로 다르며 전자 수명 전체의 횟수가 아닙니다.](figures/uid_counts.png)
+![전자 UID별 반복 횟수](figures/uid_counts.png)
 
 0회인 UID를 포함한 분포. 관측 창이 서로 다르며 전자 수명 전체의 횟수가 아닙니다.
 
@@ -209,7 +194,7 @@
 
 [Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Episode_dK` · `Episode_W` · `Episode_C` · `Episode_N`
 
-![누적 전기장 일과 실제 순 에너지 변화를 분리합니다. k가 클수록 남는 episode가 적으므로 서로 다른 생존 집단의 평균입니다.](figures/episode_energy.png)
+![반복 횟수에 따른 집단 에너지](figures/episode_energy.png)
 
 누적 전기장 일과 실제 순 에너지 변화를 분리합니다. k가 클수록 남는 episode가 적으므로 서로 다른 생존 집단의 평균입니다.
 
@@ -221,45 +206,84 @@
 
 [Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)  ·  `Trace_30mm` – `Trace_75mm`
 
-![30 mm, UID 120194: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_30mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_30mm.png)
 
 30 mm, UID 120194: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![35 mm, UID 1097: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_35mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_35mm.png)
 
 35 mm, UID 1097: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![40 mm, UID 49508: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_40mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_40mm.png)
 
 40 mm, UID 49508: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![45 mm, UID 99038: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_45mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_45mm.png)
 
 45 mm, UID 99038: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![50 mm, UID 5794: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_50mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_50mm.png)
 
 50 mm, UID 5794: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![55 mm, UID 155516: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_55mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_55mm.png)
 
 55 mm, UID 155516: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![60 mm, UID 9845: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_60mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_60mm.png)
 
 60 mm, UID 9845: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![65 mm, UID 50907: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_65mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_65mm.png)
 
 65 mm, UID 50907: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![70 mm, UID 43584: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_70mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_70mm.png)
 
 70 mm, UID 43584: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
 
-![75 mm, UID 104020: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.](figures/energy_trace_75mm.png)
+![개별 전자의 반복 가열·충돌 이력](figures/energy_trace_75mm.png)
 
 75 mm, UID 104020: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다.
+
+
+</details>
+
+<details>
+<summary>실행 조건 · 수치 기준 · 출처</summary>
+
+| 항목 | 값 |
+|---|---|
+| 기체 / 압력 / 온도 | Ar / 20 mTorr / 350 K |
+| 인가 파형 / 주파수 | 정현파 / 13.56 MHz |
+| 전압 / gap | 250 V peak / [20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80] mm |
+| 전극 연결 | 상부 x=L RF / 하부 x=0 접지 |
+| 면적 / 형상 | 1D3V 동일 면적 평판, 환산 면적 1 cm²; 실제 지름·측벽 제외 |
+| 표면 / 충돌 모델 | 흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음 |
+| 격자 / 시간간격 / 입자 가중치 | 321–1281 (dx ≤62.5 µm)점 / RF당 8000 전자 step / 112000 |
+| 코드 | 40mm 기준 C/eduPIC.cc 계열을 C++11로 컴파일; 8k step/RF, 동일 optical-depth MCC, 수동 BRH 입자 진단 |
+| 소스 이력 | control SHA256 734ca36277917791d6e48860de1d6b084194a8649fec382170da8f2fd26412a1; 진단 소스·헤더 SHA는 검증 기록/ZIP 참조 |
+| 초기·재시작 상태 | 40mm·250V RF2001 저장 입자에서 분포 재표본·x 변환·시간 stagger 변환. gap별 초기 물리 밀도와 가중치 고정. 과도구간은 정상 측정에서 제외. |
+| 측정 구간 | 아래 gap별 RF 구간 표. 원래 측정 epoch만 사용; warmup·pilot·폐기된 epoch 제외. |
+
+**[간극 비교·빔 분석 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/BRH_20-80mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)
+
+13개 계획 조건의 실제 상태와 확보된 측정만 비교합니다. 실행일은 원 계산 시작일이며 보고서 갱신일과 구분합니다. 기존 조건 재사용은 CSV의 reused_from_run·execution_date와 개별 보고서에 표시합니다. 20·25 mm는 전자 소멸, 30–80 mm는 각각 측정 1,000 RF 상한 종료입니다. 계산 종료와 전체 수렴·BRH 확정은 구분합니다.
+
+보고서 갱신 2026-12-21T15:30:04+09:00
+
+## 자료 범위
+
+| 진단 | 제공 상태 | 저장·해석 범위 |
+|---|---|---|
+| 수렴·입자 수지 | 부분 자료 | 13개 조건의 실제 종료 상태와 입자 수 이력입니다. 30–80 mm는 상한 종료이며 전체 수렴을 뜻하지 않습니다. |
+| 밀도 공간분포 | 자료 있음 | 30–80 mm 각 1,000 RF의 gap별 파라미터 비교입니다. 20·25 mm는 소멸로 정상 측정이 없습니다. 아래 정의와 CSV의 평균 구간을 따릅니다. |
+| RF heating | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 전위·전기장 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 평균 에너지·이온화 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 에너지 분포 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 전극 flux·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
+| 전력 전달·손실 | 부분 자료 | 30–80 mm는 각 1,000 RF 측정 자료가 있습니다. 아래는 50 mm 표시 예시이며 그림별 원래 평균 구간을 유지합니다. 20·25 mm는 소멸 종료로 정상 측정이 없습니다. |
 
 ## 읽는 기준
 
@@ -268,7 +292,12 @@
 - 통계 중단 기준은 전체 물리·격자 오차나 모든 픽셀의 오차를 보증하지 않습니다. 소멸·미완료·짧은 진단을 정상 방전 측정과 구분합니다.
 - 전력 표시는 W/m² 또는 W/m³입니다. 실제 전극 면적·회로 없이 발생기 총 W와 동일시하지 않습니다.
 
+</details>
+
 ## 파일과 재시작
+
+<details>
+<summary>수치 자료와 체크포인트 (15개)</summary>
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
@@ -289,3 +318,5 @@
 | 80 mm 전자 UID별 관측 횟수 | [80mm_uid_counts.csv.gz](data/80mm_uid_counts.csv.gz) | 64.4 KiB |
 
 [전체 파일 목록·SHA256](files.json)
+
+</details>

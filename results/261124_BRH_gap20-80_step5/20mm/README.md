@@ -1,14 +1,86 @@
-# 261124_BRH_gap20-80_step5 · BRH · gap 20 mm · 250 V
+# BRH · gap 20 mm · 250 V
 
-[전체 실행 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [이 조건군](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/tree/results/20mTorr-topRF) · [실행 비교](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md)
+[연구 목록](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath) · [실행 요약](https://github.com/YGLSNU/eduPIC_PAL_RF-sheath/blob/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/README.md) · [원자료](#파일과-재시작)
 
-**전자 소멸** · 실행일 2026-11-24 (한국 시각) · 변경 조건: **BRH gap 20 mm** · 보고서 갱신 2026-12-21T15:30:04+09:00
+**소멸**　Ar 20 mTorr · 350 K · 13.56 MHz · 상부 RF 250 V peak · 하부 접지
+　· 실행일 2026-11-24 (KST)
 
-**[20 mm 그래프 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)
+아직 phase 측정 없음
 
-RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니다. 정상 EEDF/BRH를 정의하지 않습니다. 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.
+**[그래프별 복사 · Excel 다운로드용 보고서](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/main/reports/eduPIC-report.zip)**　ZIP을 풀고 `eduPIC.html`을 열어 주세요.
 
-## 실행 조건
+[BRH 진단·판정 기준](../METHOD.md)
+
+## 핵심 수치
+
+| 항목 | 값 |
+|---|---:|
+| 저장 체크포인트 | RF 95 |
+| 정상 측정 누적 | 0 RF |
+| 현재 단계 | warmup |
+| 안정성 확인 | {"passed": false, "available_RF": 49, "required_RF": 600} |
+| 진행 상태 갱신 | 2026-11-24T14:54:15.045116+09:00 |
+
+<details>
+<summary>방전과 전자 분포</summary>
+
+## 밀도 공간분포
+
+자료 없음 · 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
+
+## RF heating
+
+자료 없음 · 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
+
+## 전위·전기장
+
+자료 없음 · 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
+
+## 평균 에너지·이온화
+
+자료 없음 · 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
+
+## 에너지 분포
+
+자료 없음 · 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
+
+
+</details>
+
+<details>
+<summary>수렴과 전력·입자 수지</summary>
+
+## 수렴·입자 수지
+
+[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)  ·  `Particles` · `MeanDensity`
+
+![수렴·입자 수지](figures/convergence.png)
+
+저장된 이력 RF1–95. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.
+
+## 전극 flux·손실
+
+자료 없음 · 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
+
+## 전력 전달·손실
+
+자료 없음 · 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
+
+
+</details>
+
+<details>
+<summary>왕복·에너지 상세 분석</summary>
+
+## BRH 왕복·위상·에너지 진단
+
+자료 없음 · 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.
+
+
+</details>
+
+<details>
+<summary>실행 조건 · 수치 기준 · 출처</summary>
 
 | 항목 | 값 |
 |---|---|
@@ -24,19 +96,11 @@ RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니�
 | 초기·재시작 상태 | 40mm·250V RF2001 저장 입자에서 분포 재표본·x 변환·시간 stagger 변환. gap별 초기 물리 밀도와 가중치 고정. 과도구간은 정상 측정에서 제외. |
 | 측정 구간 | 아직 phase 측정 없음 |
 
-상태와 그래프는 마지막 저장 자료이며 실시간 CPU 실행 화면은 아닙니다.
+**[20 mm 그래프 데이터 다운로드 (.xlsx)](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)** · [파일 목록과 사용법](../origin/README.md)
 
-[BRH 진단·판정 기준](../METHOD.md)
+RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니다. 정상 EEDF/BRH를 정의하지 않습니다. 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.
 
-## 핵심 수치
-
-| 물리량 | 값 |
-|---|---|
-| 저장 체크포인트 | RF 95 |
-| 정상 측정 누적 | 0 RF |
-| 현재 단계 | warmup |
-| 안정성 확인 | {"passed": false, "available_RF": 49, "required_RF": 600} |
-| 진행 상태 갱신 | 2026-11-24T14:54:15.045116+09:00 |
+보고서 갱신 2026-12-21T15:30:04+09:00
 
 ## 자료 범위
 
@@ -51,46 +115,6 @@ RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니�
 | 전극 flux·손실 | 자료 없음 | 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다. |
 | 전력 전달·손실 | 자료 없음 | 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다. |
 
-## 수렴·입자 수지
-
-[Excel 다운로드](https://raw.githubusercontent.com/YGLSNU/eduPIC_PAL_RF-sheath/refs/heads/results/20mTorr-topRF/results/261124_BRH_gap20-80_step5/20mm/BRH_20mm.xlsx)  ·  `Particles` · `MeanDensity`
-
-![저장된 이력 RF1–95. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.](figures/convergence.png)
-
-저장된 이력 RF1–95. 체적 평균은 입자 수에서 계산한 값이며 공간분포와 다릅니다.
-
-## 밀도 공간분포
-
-**자료 없음:** 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
-
-## RF heating
-
-**자료 없음:** 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
-
-## 전위·전기장
-
-**자료 없음:** 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
-
-## 평균 에너지·이온화
-
-**자료 없음:** 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
-
-## 에너지 분포
-
-**자료 없음:** 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
-
-## 전극 flux·손실
-
-**자료 없음:** 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
-
-## 전력 전달·손실
-
-**자료 없음:** 해당 RF 진단을 아직 측정하지 않았습니다. 안정화 중 자료는 정상 측정과 구분합니다.
-
-## BRH 왕복·위상·에너지 진단
-
-**자료 없음:** 아직 BRH 왕복 진단 측정 전입니다. 입자 수 안정화나 EEDF만으로 BRH 발생을 판정하지 않습니다.
-
 ## 읽는 기준
 
 - 위상 그림의 가로축은 RF 위상 t/T, 세로축은 위치 x입니다. 전극 방향은 위 조건표를 따릅니다. 위상 0은 cos 인가 전압의 양의 최댓값입니다.
@@ -98,7 +122,12 @@ RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니�
 - 통계 중단 기준은 전체 물리·격자 오차나 모든 픽셀의 오차를 보증하지 않습니다. 소멸·미완료·짧은 진단을 정상 방전 측정과 구분합니다.
 - 전력 표시는 W/m² 또는 W/m³입니다. 실제 전극 면적·회로 없이 발생기 총 W와 동일시하지 않습니다.
 
+</details>
+
 ## 파일과 재시작
+
+<details>
+<summary>수치 자료와 체크포인트 (5개)</summary>
 
 | 자료 | 다운로드 | 크기 |
 |---|---|---:|
@@ -109,3 +138,5 @@ RF95에서 전자 수 0으로 종료. 잔류 이온은 존재할 수 있습니�
 | 재시작 파일 provenance | [restart_manifest.json](restart_manifest.json) | 188 B |
 
 [전체 파일 목록·SHA256](files.json)
+
+</details>
