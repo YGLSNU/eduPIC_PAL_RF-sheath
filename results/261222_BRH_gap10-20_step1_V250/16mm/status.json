@@ -1,0 +1,241 @@
+{
+  "gap_mm": 16,
+  "grid_points": 769,
+  "dx_m": 2.0833333333333333e-05,
+  "weight": 112000.0,
+  "compile_command": [
+    "g++",
+    "-std=c++11",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-DEDUPIC_GAP_M=0.016000000",
+    "-DEDUPIC_GRID_POINTS=769",
+    "-DEDUPIC_WEIGHT=112000.0",
+    "source_control.cc",
+    "-o",
+    "16mm/solver_warm"
+  ],
+  "initial_SHA256": "3effe6c01bcca52f7b5f69ad1edcc47b53461756fc012f85cf6f847e4264974b",
+  "initial_e": 385817,
+  "initial_i": 394526,
+  "status": "measurement_complete",
+  "phase": "measurement",
+  "checkpoint_cycle": 1300,
+  "measured_RF": 100,
+  "elapsed_solver_seconds": 106945.39742538903,
+  "source_SHA256": "051d6e833c7c5b08d1ab1ebd42999d427ab8fad776e4eb5145dcc532972826b8",
+  "frequency_Hz": 60000000.0,
+  "initialization": {
+    "parent_gap_mm": 15,
+    "parent_RF": 3120,
+    "parent_sha256": "f5c87de4a3fb0451135966db4777c747ca66324d9008bada73f935271d6171b4",
+    "seed": 261222016,
+    "wall_layer_mm": 3.75,
+    "added_pairs": 38031,
+    "excess_ions_before": 8709,
+    "excess_ions_after": 8709,
+    "max_abs_E_old": 156829.6492937319,
+    "max_abs_E_new": 156796.11763324143,
+    "original_peak_V": 269.24993381740285,
+    "initial_peak_V": 269.2900369602099,
+    "source_grid_points": 721,
+    "grid_points": 769,
+    "frequency_Hz": 60000000,
+    "parent_run_id": "261218_BRH_gap10_step5_V250",
+    "initial_SHA256": "3effe6c01bcca52f7b5f69ad1edcc47b53461756fc012f85cf6f847e4264974b"
+  },
+  "mode": "screen",
+  "started_at_Asia_Seoul": "2026-12-22T20:16:48.313873+09:00",
+  "updated_at_Asia_Seoul": "2026-12-24T02:00:48.784445+09:00",
+  "stationarity": {
+    "e": {
+      "block_mean_span": 0.014420057019172976,
+      "fitted_drift": 0.02127080384934241,
+      "passed": true
+    },
+    "i": {
+      "block_mean_span": 0.014142685615664861,
+      "fitted_drift": 0.02085671968716186,
+      "passed": true
+    },
+    "passed": true,
+    "balance": {
+      "passed": true,
+      "first_RF": 999,
+      "last_RF": 1198,
+      "e_imbalance": 0.011724537782645107,
+      "i_imbalance": 0.011666559299104555,
+      "power_drift": 0.006391619015824977,
+      "ionizations": 155230
+    }
+  },
+  "checkpoint_path": "16mm/measurement_epoch1/RF001281-001300/picdata.bin",
+  "electrons": 360001,
+  "ions": 368654,
+  "last_block_seconds": 3638.4571048039943,
+  "last_RF_seconds": 181.9228552401997,
+  "last_diagnostic_path": "16mm/warmup/RF001100-001100",
+  "measurement_start_RF": 1201,
+  "history_filled": true,
+  "measurement_start_time_s": 1.9999999996753426e-05,
+  "measurement_blocks": [
+    "16mm/measurement_epoch1/RF001201-001220",
+    "16mm/measurement_epoch1/RF001221-001240",
+    "16mm/measurement_epoch1/RF001241-001260",
+    "16mm/measurement_epoch1/RF001261-001280",
+    "16mm/measurement_epoch1/RF001281-001300"
+  ],
+  "assessment": {
+    "passed": false,
+    "measurement_cycles": 100,
+    "completed_blocks": 5,
+    "particle_count_stationarity": {
+      "e": {
+        "block_mean_span": 0.012070646396599266,
+        "fitted_drift": 0.018050580834706325,
+        "passed": true
+      },
+      "i": {
+        "block_mean_span": 0.01182002008784561,
+        "fitted_drift": 0.017688575582585412,
+        "passed": true
+      },
+      "passed": true
+    },
+    "ready": true,
+    "background_passed": true,
+    "BRH": {
+      "powered_side_returns": 69309,
+      "candidate_returns": 1022,
+      "distinct_return_UIDs": 11573,
+      "distinct_candidate_UIDs": 846,
+      "candidate_return_fraction": {
+        "estimate": 0.014745559739716342,
+        "half_width": 0.0027361120439398042,
+        "first_last_change": 0.0031526518675589477,
+        "passed_data": true
+      },
+      "candidate_signed_work_eV": {
+        "estimate": 5.579658026782938,
+        "half_width": 0.6828028462834203,
+        "first_last_change": 0.6438046023750967,
+        "passed_data": true
+      },
+      "fraction_tolerance": 0.005,
+      "work_tolerance_eV": 0.5579658026782938,
+      "fraction_passed": true,
+      "work_passed": false,
+      "passed": false,
+      "note": "Fractions are among detected complete powered-side round trips, not a density fraction. Block/40-RF estimates include dependence heuristically; rare-tail/model/grid error is separate."
+    },
+    "indicators": {
+      "mean_density_e": {
+        "relative_uncertainty_indicator": 0.0007416121987524471,
+        "first_last_half_relative_change": 0.000875061395126467,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 2.5191370760190056e+16,
+        "half_width": 18682227859052.652
+      },
+      "density_profile_e": {
+        "relative_uncertainty_indicator": 0.004328841594466992,
+        "first_last_half_relative_change": 0.003733439109892698,
+        "tolerance": 0.03,
+        "passed": true
+      },
+      "mean_power_e": {
+        "relative_uncertainty_indicator": 0.010988954126492692,
+        "first_last_half_relative_change": 0.0035582145868271195,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 21758.551932711795,
+        "half_width": 239.1037290474788
+      },
+      "heating_map_e": {
+        "relative_uncertainty_indicator": 0.04560359596507143,
+        "first_last_half_relative_change": 0.0372460810137898,
+        "tolerance": 0.08,
+        "passed": true
+      },
+      "mean_density_i": {
+        "relative_uncertainty_indicator": 0.0007180245464957002,
+        "first_last_half_relative_change": 0.0008477337530117012,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 2.579454215696679e+16,
+        "half_width": 18521114434320.3
+      },
+      "density_profile_i": {
+        "relative_uncertainty_indicator": 0.008998299713909322,
+        "first_last_half_relative_change": 0.007662464926208833,
+        "tolerance": 0.03,
+        "passed": true
+      },
+      "mean_power_i": {
+        "relative_uncertainty_indicator": 0.001308651946724242,
+        "first_last_half_relative_change": 0.0013885886175315112,
+        "tolerance": 0.03,
+        "passed": true,
+        "estimate": 66385.28834407638,
+        "half_width": 86.8752368253257
+      },
+      "heating_map_i": {
+        "relative_uncertainty_indicator": 0.006580852341734821,
+        "first_last_half_relative_change": 0.006015056016860514,
+        "tolerance": 0.08,
+        "passed": true
+      }
+    },
+    "reason": "continue_sampling",
+    "note": "Exploratory block uncertainty and first/last-half drift. No certified total-error or sequential confidence guarantee; EEDF tails and discretization need separate checks.",
+    "strict_no_collision": {
+      "measured_RF": 100,
+      "runs": 210,
+      "uids": 207,
+      "strict_singles": 3131,
+      "second_plus": 237,
+      "net_work_eV": 308.0299291256611,
+      "per_1000_RF": 2100.0,
+      "by_20_RF": [
+        32,
+        46,
+        47,
+        39,
+        46
+      ],
+      "relative_width": 0.19044906593187555,
+      "half_change": 0.08333333333333333,
+      "rare": false,
+      "allocation": "assign once by end of second consecutive qualifying roundtrip; retain internal boundaries"
+    },
+    "stage_stop_passed": true
+  },
+  "consecutive_passes": 0,
+  "reason": "탐색 측정 완료. 배경 기준 충족. 무충돌 연속 왕복 수와 블록별 변동 기준 충족.",
+  "strict_stats": {
+    "measured_RF": 100,
+    "runs": 210,
+    "uids": 207,
+    "strict_singles": 3131,
+    "second_plus": 237,
+    "net_work_eV": 308.0299291256611,
+    "per_1000_RF": 2100.0,
+    "by_20_RF": [
+      32,
+      46,
+      47,
+      39,
+      46
+    ],
+    "relative_width": 0.19044906593187555,
+    "half_change": 0.08333333333333333,
+    "rare": false,
+    "allocation": "assign once by end of second consecutive qualifying roundtrip; retain internal boundaries"
+  },
+  "data_invalidation_reason": null,
+  "pooled_native_path": "16mm/pooled_epoch1_RF001300",
+  "measurement_summary_path": "16mm/brh_pooled_RF001300/summary.json",
+  "pooled_note": "Measurement RF 1201–1300 (100 RF)",
+  "ne_mean_m3": 2.5191370760190056e+16
+}

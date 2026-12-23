@@ -3,7 +3,7 @@
   "id": "261222_BRH_gap10-20_step1_V250",
   "branch": "results/20mTorr-60MHz-topRF",
   "date": "2026-12-22",
-  "report_updated": "2026-12-23T17:26:25+09:00",
+  "report_updated": "2026-12-24T02:01:11+09:00",
   "conditions": {
     "gas": "Ar",
     "pressure_mTorr": 20,
@@ -18,11 +18,12 @@
       12,
       14,
       15,
+      16,
       19,
       20
     ],
     "steps_per_RF": 8000,
-    "grid_points": "10 mm (161), 11 mm (529), 12 mm (577), 14 mm (673), 15 mm (721), 19 mm (913), 20 mm (961)",
+    "grid_points": "10 mm (161), 11 mm (529), 12 mm (577), 14 mm (673), 15 mm (721), 16 mm (769), 19 mm (913), 20 mm (961)",
     "weight": 112000,
     "electrodes": "상부 x=L RF / 하부 x=0 접지",
     "surface_model": "흡수 벽, SEE·물질 반사 없음; ground-state Ar optical-depth MCC (탄성·여기·이온화); binary Coulomb 충돌 없음"
@@ -46,13 +47,13 @@
   "status": "running",
   "changed_conditions": "BRH · 250 V · 10–20 mm 1 mm 탐색",
   "report_directory": "results/261222_BRH_gap10-20_step1_V250/comparison",
-  "summary": "계획 11개 중 7개 조건의 종료 기록입니다. 이전 실행에서 10, 15, 20 mm 기록을 가져왔습니다. 이번 실행에서 11, 12, 14, 19 mm 계산을 마쳤습니다. 남은 간극은 13, 16, 17, 18 mm입니다. 지금까지 배경 기준을 통과한 자료에서 무충돌 연속 왕복 빈도는 14 mm에서 가장 높습니다. 소멸한 방전은 결측으로 표시합니다. 탐색을 마쳐도 순가열 최대점을 확정할 수 없습니다.",
+  "summary": "계획 11개 중 8개 조건의 종료 기록입니다. 이전 실행에서 10, 15, 20 mm 기록을 가져왔습니다. 이번 실행에서 11, 12, 14, 16, 19 mm 계산을 마쳤습니다. 남은 간극은 13, 17, 18 mm입니다. 지금까지 배경 기준을 통과한 자료에서 무충돌 연속 왕복 빈도는 14 mm에서 가장 높습니다. 소멸한 방전은 결측으로 표시합니다. 탐색을 마쳐도 순가열 최대점을 확정할 수 없습니다.",
   "measurement_note": "아래 gap별 RF 구간 표. 원래 측정 epoch만 사용; warmup·pilot·폐기된 epoch 제외.",
   "sections": [
     {
       "id": "convergence",
       "data_status": "partial",
-      "text": "| Gap mm | 상태 | 측정 RF 구간 | 배경 기준 | BRH 포함 전체 기준 |\n|---:|---|---|---|---|\n| [10](../10mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |\n| [11](../11mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |\n| [12](../12mm/README.md) | 탐색 측정 완료 | 2901–3020 (120 RF) | 충족 | 미충족 |\n| [14](../14mm/README.md) | 탐색 측정 완료 | 603–682 (80 RF) | 충족 | 미충족 |\n| [15](../15mm/README.md) | 통계 기준 충족 | 2901–3120 (220 RF) | 충족 | 충족 |\n| [19](../19mm/README.md) | 탐색 측정 완료 | 603–682 (80 RF) | 충족 | 미충족 |\n| [20](../20mm/README.md) | 통계 기준 충족 | 3152–3371 (220 RF) | 충족 | 충족 |\n\n배경 기준 충족과 BRH 통계 기준 충족은 별도입니다. 상한 종료를 수렴 완료로 표시하지 않습니다. 소멸·미측정 gap은 비교 그래프에서 0으로 채우지 않습니다.",
+      "text": "| Gap mm | 상태 | 측정 RF 구간 | 배경 기준 | BRH 포함 전체 기준 |\n|---:|---|---|---|---|\n| [10](../10mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |\n| [11](../11mm/README.md) | 전자 소멸 | 측정 전 / 정의 불가 | — | — |\n| [12](../12mm/README.md) | 탐색 측정 완료 | 2901–3020 (120 RF) | 충족 | 미충족 |\n| [14](../14mm/README.md) | 탐색 측정 완료 | 603–682 (80 RF) | 충족 | 미충족 |\n| [15](../15mm/README.md) | 통계 기준 충족 | 2901–3120 (220 RF) | 충족 | 충족 |\n| [16](../16mm/README.md) | 탐색 측정 완료 | 1201–1300 (100 RF) | 충족 | 미충족 |\n| [19](../19mm/README.md) | 탐색 측정 완료 | 603–682 (80 RF) | 충족 | 미충족 |\n| [20](../20mm/README.md) | 통계 기준 충족 | 3152–3371 (220 RF) | 충족 | 충족 |\n\n배경 기준 충족과 BRH 통계 기준 충족은 별도입니다. 상한 종료를 수렴 완료로 표시하지 않습니다. 소멸·미측정 gap은 비교 그래프에서 0으로 채우지 않습니다.",
       "images": []
     },
     {
@@ -70,37 +71,37 @@
     {
       "id": "heating",
       "data_status": "partial",
-      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [16 mm](../16mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
       "images": []
     },
     {
       "id": "fields",
       "data_status": "partial",
-      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [16 mm](../16mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
       "images": []
     },
     {
       "id": "ionization",
       "data_status": "partial",
-      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [16 mm](../16mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
       "images": []
     },
     {
       "id": "distributions",
       "data_status": "partial",
-      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [16 mm](../16mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
       "images": []
     },
     {
       "id": "walls",
       "data_status": "partial",
-      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [16 mm](../16mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
       "images": []
     },
     {
       "id": "power",
       "data_status": "partial",
-      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
+      "text": "조건별 원자료·공간/위상 지도: [10 mm](../10mm/README.md) · [11 mm](../11mm/README.md) · [12 mm](../12mm/README.md) · [14 mm](../14mm/README.md) · [15 mm](../15mm/README.md) · [16 mm](../16mm/README.md) · [19 mm](../19mm/README.md) · [20 mm](../20mm/README.md)",
       "images": []
     },
     {
@@ -120,7 +121,7 @@
       "id": "uid_statistics",
       "data_status": "available",
       "availability": "실제 저장된 RF 구간; 아래 그림 설명 참조",
-      "text": "| Gap mm | 검출 왕복 UID | 후보 보유 UID | 후보 왕복 사건 | 후보 episode | 후보 사건/보유 UID 평균 | UID당 최대 사건 | 최대 연속 1T 왕복 |\n|---:|---:|---:|---:|---:|---:|---:|---:|\n| 12 | 2290 | 158 | 191 | 168 | 1.209 | 4 | 5 |\n| 14 | 9364 | 1064 | 1365 | 1129 | 1.283 | 6 | 7 |\n| 15 | 20050 | 2392 | 3113 | 2643 | 1.301 | 6 | 6 |\n| 19 | 10949 | 179 | 196 | 180 | 1.095 | 3 | 4 |\n| 20 | 22875 | 401 | 450 | 410 | 1.122 | 5 | 4 |\n\n후보 사건은 연속 두 번째 왕복부터 집계합니다. 예: 연속5회 왕복은 후보4사건·episode1개입니다. 떨어진 후보 episode가 같은 UID에서 반복될 수 있습니다. 분모는 약1/16 해시 표본 중 완전한 상부 기준 왕복이 검출된 UID입니다. 전체 전자나 벽에 도달한 모든 전자가 아닙니다. 관측 시작/끝·검출 경계로 잘린 사건이 있고, 장수명 전자는 관측 기회가 더 많습니다. 이 수치만으로 “전자당 평생 BRH 횟수”를 정할 수 없습니다.",
+      "text": "| Gap mm | 검출 왕복 UID | 후보 보유 UID | 후보 왕복 사건 | 후보 episode | 후보 사건/보유 UID 평균 | UID당 최대 사건 | 최대 연속 1T 왕복 |\n|---:|---:|---:|---:|---:|---:|---:|---:|\n| 12 | 2290 | 158 | 191 | 168 | 1.209 | 4 | 5 |\n| 14 | 9364 | 1064 | 1365 | 1129 | 1.283 | 6 | 7 |\n| 15 | 20050 | 2392 | 3113 | 2643 | 1.301 | 6 | 6 |\n| 16 | 11573 | 846 | 1022 | 887 | 1.208 | 4 | 5 |\n| 19 | 10949 | 179 | 196 | 180 | 1.095 | 3 | 4 |\n| 20 | 22875 | 401 | 450 | 410 | 1.122 | 5 | 4 |\n\n후보 사건은 연속 두 번째 왕복부터 집계합니다. 예: 연속5회 왕복은 후보4사건·episode1개입니다. 떨어진 후보 episode가 같은 UID에서 반복될 수 있습니다. 분모는 약1/16 해시 표본 중 완전한 상부 기준 왕복이 검출된 UID입니다. 전체 전자나 벽에 도달한 모든 전자가 아닙니다. 관측 시작/끝·검출 경계로 잘린 사건이 있고, 장수명 전자는 관측 기회가 더 많습니다. 이 수치만으로 “전자당 평생 BRH 횟수”를 정할 수 없습니다.",
       "images": [
         {
           "path": "figures/uid_counts.png",
@@ -161,6 +162,10 @@
           "caption": "15 mm, UID 52338: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다."
         },
         {
+          "path": "figures/energy_trace_16mm.png",
+          "caption": "16 mm, UID 62542: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다."
+        },
+        {
           "path": "figures/energy_trace_19mm.png",
           "caption": "19 mm, UID 413899: 최대 지속 길이→작은 UID 순으로 선택. 모든 전자의 대표값이 아닙니다."
         },
@@ -176,30 +181,30 @@
     {
       "label": "gap별 파라미터 CSV",
       "path": "data/gap_parameters.csv",
-      "bytes": 5058,
-      "sha256": "bdb351a653279cd311de984af07fd430c71763bc5dacd467bd0a63688cab586b",
-      "git_blob": "6475e7c58047a4f89a63f06b56cc0aef9d4f779c"
+      "bytes": 5824,
+      "sha256": "c88d89ba8ab04b837900c35645da77b0fd540b54f513588f2c0a6d9510a8c116",
+      "git_blob": "161fea749b9dfe45f18e56d72f78b3467ec7c37c"
     },
     {
       "label": "계획 gap 전체 상태 CSV",
       "path": "data/gap_status.csv",
-      "bytes": 411,
-      "sha256": "e0b42e79ad165129e74d5a06eeac10151584334bf8b357ae90da8da7668e2c91",
-      "git_blob": "ad4528a13af405f154b34ea9746b5b00fe647955"
+      "bytes": 469,
+      "sha256": "9c1049a3cb86f1ee7659d9fb1e39f9550e0ee6b649290026998c4a199abf3f19",
+      "git_blob": "892674f2320ce5135b39bda5b94255d166f89053"
     },
     {
       "label": "전자별 횟수·episode 에너지·선택 궤적 CSV 모음",
       "path": "261222_BRH_comparison.zip",
-      "bytes": 3693048,
-      "sha256": "adba23aef7f958a05344a5b3083fd6e68f677093f984ee1207971ec249fdfd4b",
-      "git_blob": "326da7c464d5d4ff3225e47d56d8d3059093706b"
+      "bytes": 4386746,
+      "sha256": "97ee0bc6a9638cdaf26e0cfaa0ed0a5f7b43ca5789f6d01cd6c45542952507de",
+      "git_blob": "548313121888ffc49c4bc5c61c65ee327b7905dd"
     },
     {
       "label": "원자료 구간·SHA·에너지 장부 검증",
       "path": "analysis_provenance.json",
-      "bytes": 6987,
-      "sha256": "101e967e6fe672a72b4b0f5950ebdb66ae73f8d3bb0563381b889dc8ee652d88",
-      "git_blob": "571787cff5ee401efcc3b29d4bc6115c73336c36"
+      "bytes": 7959,
+      "sha256": "47ef445d51da81fa693c2eba7e7178a46c248670ff8c7c4d0123d952d07cb7c5",
+      "git_blob": "8461eb3914b2e532af62e09620988d27cd218f3c"
     },
     {
       "label": "12 mm 전자 UID별 관측 횟수",
@@ -221,6 +226,13 @@
       "bytes": 82720,
       "sha256": "2158e97c1d9c7e1cfd105b8e8bf6d30ca6a07efd290c20096aae29918623b234",
       "git_blob": "868d1de31a281713c21941080e318ca9b8f38e0b"
+    },
+    {
+      "label": "16 mm 전자 UID별 관측 횟수",
+      "path": "data/16mm_uid_counts.csv.gz",
+      "bytes": 46978,
+      "sha256": "df51b1b4b64596280f025468baff720583496c80d2197d9e61e7f3a574d04e2f",
+      "git_blob": "d1af0f5c098d6881a8cde231b15a1c5a2cc059fc"
     },
     {
       "label": "19 mm 전자 UID별 관측 횟수",
