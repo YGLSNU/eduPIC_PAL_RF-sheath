@@ -3,7 +3,7 @@
   "id": "261222_BRH_gap10-20_step1_V250",
   "branch": "results/20mTorr-60MHz-topRF",
   "date": "2026-12-22",
-  "report_updated": "2026-12-23T10:37:56+09:00",
+  "report_updated": "2026-12-23T15:16:17+09:00",
   "conditions": {
     "gas": "Ar",
     "pressure_mTorr": 20,
@@ -257,9 +257,9 @@
     {
       "label": "실행 소스·진단·설정·기존 40 mm 기준 입자",
       "path": "261222_BRH_source.zip",
-      "bytes": 3048001,
-      "sha256": "730636641d4b194f314b8f96ad787b6ccb089246a3462e3e632af2e3605513b1",
-      "git_blob": "0f218b153fe8c6cbc32884a1d88d2c346c11ed35"
+      "bytes": 3052343,
+      "sha256": "ea2bf12f0b12a9ea47a3594bcbca7716a41e0eea4d3b342b50ff5a6c4e4ef019",
+      "git_blob": "efafef9a598689769f37b2c5095829dcbe463325"
     },
     {
       "label": "간극별 무충돌 왕복·전력·전자 밀도",
@@ -288,6 +288,13 @@
       "bytes": 2118,
       "sha256": "ae61d9010547c842bee3c404bd133568074815d02454f0b32a5e557f2fa69e06",
       "git_blob": "65c0e00450547d25796315f7c1ed91503e78c903"
+    },
+    {
+      "label": "그래프별 데이터와 좌표",
+      "path": "plot-data.json",
+      "bytes": 835647,
+      "sha256": "a28c5594a7208cc361d0b4978a863cf2384336723dace0cce8cf8d65affa3f12",
+      "git_blob": "f04c0fef6906e72c6b326b968a902ea4620f439a"
     }
   ],
   "comparison_path": "comparison/README.md"
